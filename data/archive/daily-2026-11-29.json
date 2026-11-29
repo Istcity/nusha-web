@@ -1,121 +1,118 @@
 {
-  "id": "1a5c75a0-45ed-446d-9d47-2ec7d011db20",
+  "id": "01d98520-5c9f-497a-b0a5-3a4f67ebc204",
   "date": "2026-11-29",
-  "number": 33445,
+  "number": 32700,
   "is_duplicate": false,
-  "source_url": "https://www.resmigazete.gov.tr",
-  "item_count": 5,
+  "source_url": "https://www.resmigazete.gov.tr/29.11.2026",
+  "item_count": 3,
   "items": [
     {
-      "id": "93af7071-b174-430a-b780-24b4a96c6a85",
-      "issue_id": "1a5c75a0-45ed-446d-9d47-2ec7d011db20",
+      "id": "ae2b3ddd-2475-4179-8224-b48cb503f200",
+      "issue_id": "01d98520-5c9f-497a-b0a5-3a4f67ebc204",
       "section": "YÜRÜTME VE İDARE BÖLÜMÜ",
-      "type": "YÖNETMELİK",
-      "title": "Mersin Büyükşehir Belediyesi İmar Yönetmeliği",
-      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261129-1.htm",
-      "full_text": null,
-      "text_extraction_status": "failed",
-      "ai_title": "Mersin Büyükşehir Belediyesi İmar Yönetmeliği",
-      "ai_summary": "Mersin Büyükşehir Belediyesi İmar Yönetmeliği yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "type": "Tebliğ",
+      "title": "Katma Değer Vergisi Genel Uygulama Tebliğinde Değişiklik Yapılmasına Dair Tebliğ (Seri No: 52)",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261020-1.htm",
+      "full_text": "MADDE 1 – Katma Değer Vergisi beyanname verme süresi takip eden ayın 26 ncı gününden 28 inci gününe uzatılmıştır.\nMADDE 2 – Bu Tebliğ yayımı tarihinde yürürlüğe girer.",
+      "text_extraction_status": "success",
+      "ai_title": "KDV Beyanname Verme Süreleri 2 Gün Uzatıldı",
+      "ai_summary": "Katma Değer Vergisi beyannamelerinin verilme süresi takip eden ayın 26'sından 28'inci gününe kadar uzatıldı. Mali müşavir ve KDV mükelleflerinin iş yükünü hafifletmektedir.",
+      "diff_summary": {
+        "has_diff": true,
+        "old_rule": "Beyanname süresi: Takip eden ayın 26. günü",
+        "new_rule": "Beyanname süresi: Takip eden ayın 28. günü",
+        "comparison_text": "Eski: Takip eden ayın 26. günü -> Yeni: Takip eden ayın 28. günü (+2 gün ilave süre)"
+      },
+      "effective_date": "2026-11-29",
+      "importance": 5,
+      "content_hash": "sample_hash_kdv_52",
+      "tags": [
+        {
+          "slug": "vergi",
+          "name_tr": "Vergi",
+          "confidence": 1.0,
+          "reason": null
+        },
+        {
+          "slug": "esnaf",
+          "name_tr": "Esnaf / KOBİ",
+          "confidence": 0.9,
+          "reason": null
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-11-29T01:55:35.762003"
+    },
+    {
+      "id": "41dd832f-fe28-4173-b711-75d9571a1486",
+      "issue_id": "01d98520-5c9f-497a-b0a5-3a4f67ebc204",
+      "section": "YÜRÜTME VE İDARE BÖLÜMÜ",
+      "type": "Yönetmelik",
+      "title": "Sosyal Sigorta İşlemleri Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261020-2.htm",
+      "full_text": "MADDE 1 – İşyeri bildirgesi verme süresi 15 günden 30 güne çıkarılmıştır.\nMADDE 2 – Bu Yönetmelik 01.11.2026 tarihinde yürürlüğe girer.",
+      "text_extraction_status": "success",
+      "ai_title": "İşyeri Bildirgesi Verme Süresi 30 Güne Çıkarıldı",
+      "ai_summary": "İşverenlerin SGK işyeri bildirgesi verme yükümlülüğü süresi 15 günden 30 güne yükseltildi. İdari para cezası riskini azaltmaktadır.",
+      "diff_summary": {
+        "has_diff": true,
+        "old_rule": "İşyeri bildirim süresi: 15 gün",
+        "new_rule": "İşyeri bildirim süresi: 30 gün",
+        "comparison_text": "Eski: 15 gün içinde bildirim -> Yeni: 30 gün içinde bildirim"
+      },
+      "effective_date": "2026-11-01",
+      "importance": 4,
+      "content_hash": "sample_hash_sgk_yonetmelik",
+      "tags": [
+        {
+          "slug": "sgk",
+          "name_tr": "SGK & Sosyal Güvenlik",
+          "confidence": 1.0,
+          "reason": null
+        },
+        {
+          "slug": "is_hukuku",
+          "name_tr": "İş Hukuku",
+          "confidence": 0.85,
+          "reason": null
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-11-29T01:55:35.762036"
+    },
+    {
+      "id": "13b6a534-f181-4cc7-bc42-4cec369a3efb",
+      "issue_id": "01d98520-5c9f-497a-b0a5-3a4f67ebc204",
+      "section": "İLAN BÖLÜMÜ",
+      "type": "İhale İlanı",
+      "title": "Devlet Su İşleri Genel Müdürlüğü Tarafından Yapılacak Gölet İnşaatı İhalesi",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261020-3.htm",
+      "full_text": "Devlet Su İşleri Genel Müdürlüğü açık ihale usulü ile gölet yapım işi yaptıracaktır.",
+      "text_extraction_status": "success",
+      "ai_title": "DSİ Gölet İnşaatı Açık İhale İlanı",
+      "ai_summary": "DSİ açık ihale usulü ile gölet yapımı gerçekleştirecektir. Teklifler EKAP üzerinden verilecektir.",
       "diff_summary": null,
       "effective_date": null,
-      "importance": 3,
-      "content_hash": "183914f5f8ab9f17bf79fd685f80baaa74dafbfbcfe1820f4f9aa51e7a6f1a96",
+      "importance": 2,
+      "content_hash": "sample_hash_dsi_ihale",
       "tags": [
+        {
+          "slug": "ihale",
+          "name_tr": "İhale & Kamu Alımları",
+          "confidence": 1.0,
+          "reason": null
+        },
         {
           "slug": "insaat",
-          "name_tr": "Insaat",
-          "confidence": 1.0,
-          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+          "name_tr": "İnşaat & Gayrimenkul",
+          "confidence": 0.9,
+          "reason": null
         }
       ],
       "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
-      "created_at": "2026-11-28T21:28:07.280396"
-    },
-    {
-      "id": "4592da59-f0e5-46b7-ac48-1a1ecb214313",
-      "issue_id": "1a5c75a0-45ed-446d-9d47-2ec7d011db20",
-      "section": "İLÂN BÖLÜMÜ",
-      "type": "GENEL",
-      "title": "a - Yargı İlânları",
-      "source_url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261129-2.htm",
-      "full_text": null,
-      "text_extraction_status": "failed",
-      "ai_title": "a - Yargı İlânları",
-      "ai_summary": "a - Yargı İlânları yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
-      "diff_summary": null,
-      "effective_date": null,
-      "importance": 3,
-      "content_hash": "94dfc4ff5a3c6f16ea8e1f232939cbfc10d6bc7592d457d2dca958fa2b14e148",
-      "tags": [],
-      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
-      "created_at": "2026-11-28T21:28:22.780478"
-    },
-    {
-      "id": "835b0ddb-eb4a-4a5f-8f2e-1d461264bca2",
-      "issue_id": "1a5c75a0-45ed-446d-9d47-2ec7d011db20",
-      "section": "İLÂN BÖLÜMÜ",
-      "type": "GENEL",
-      "title": "b - Artırma, Eksiltme ve İhale İlânları",
-      "source_url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261129-3.htm",
-      "full_text": null,
-      "text_extraction_status": "failed",
-      "ai_title": "b - Artırma, Eksiltme ve İhale İlânları",
-      "ai_summary": "İLÂN BÖLÜMÜ kapsamında yayımlanan resmî bilgilendirme ve ilan metnidir.",
-      "diff_summary": null,
-      "effective_date": null,
-      "importance": 1,
-      "content_hash": "834b9133c4913f1a2514f2c08adc1b05b6b4acb23838ba674b6174e5ef9cc751",
-      "tags": [],
-      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
-      "created_at": "2026-11-28T21:28:50.230506"
-    },
-    {
-      "id": "2f6ddc06-27c3-43b9-9414-4e136d472182",
-      "issue_id": "1a5c75a0-45ed-446d-9d47-2ec7d011db20",
-      "section": "İLÂN BÖLÜMÜ",
-      "type": "GENEL",
-      "title": "c - Çeşitli İlânlar",
-      "source_url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261129-4.htm",
-      "full_text": null,
-      "text_extraction_status": "failed",
-      "ai_title": "c - Çeşitli İlânlar",
-      "ai_summary": "İLÂN BÖLÜMÜ kapsamında yayımlanan resmî bilgilendirme ve ilan metnidir.",
-      "diff_summary": null,
-      "effective_date": null,
-      "importance": 1,
-      "content_hash": "4fb331dae5f4dbb09b140886dcb277f2c7ccdd9e8d079e4b01c5b2472b892979",
-      "tags": [],
-      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
-      "created_at": "2026-11-28T21:28:50.230560"
-    },
-    {
-      "id": "8b879793-dcef-4f99-acf5-6e718eadcf1b",
-      "issue_id": "1a5c75a0-45ed-446d-9d47-2ec7d011db20",
-      "section": "İLÂN BÖLÜMÜ",
-      "type": "GENEL",
-      "title": "T.C. Merkez Bankasınca Belirlenen Devlet İç Borçlanma Senetlerinin Günlük Değerleri",
-      "source_url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261129-5.htm",
-      "full_text": null,
-      "text_extraction_status": "failed",
-      "ai_title": "T.C. Merkez Bankasınca Belirlenen Devlet İç Borçlanma Senetlerinin Günlük Değerleri",
-      "ai_summary": "T.C. Merkez Bankasınca Belirlenen Devlet İç Borçlanma Senetlerinin Günlük Değerleri yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
-      "diff_summary": null,
-      "effective_date": null,
-      "importance": 3,
-      "content_hash": "6140d897acdc4132cc5f4ca25ca9a88b7e99c1570479fcc4f161ceebe7c67c93",
-      "tags": [
-        {
-          "slug": "finans",
-          "name_tr": "Finans",
-          "confidence": 1.0,
-          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
-        }
-      ],
-      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
-      "created_at": "2026-11-28T21:28:50.230587"
+      "created_at": "2026-11-29T01:55:35.762058"
     }
   ],
-  "fetched_at": "2026-11-28T21:28:07.280227",
-  "cdn_generated_at": "2026-11-28T21:29:20.415578Z"
+  "fetched_at": "2026-11-29T01:55:35.762075Z",
+  "cdn_generated_at": "2026-11-29T01:55:35.762080Z"
 }
