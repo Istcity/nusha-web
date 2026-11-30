@@ -1,118 +1,406 @@
 {
-  "id": "1e4e68cc-0f9e-4991-994b-7a9a569b2a97",
+  "id": "e2ad23cd-1ef3-4239-b430-b93f8d0b57c7",
   "date": "2026-11-30",
-  "number": 32700,
+  "number": 33446,
   "is_duplicate": false,
-  "source_url": "https://www.resmigazete.gov.tr/30.11.2026",
-  "item_count": 3,
+  "source_url": "https://www.resmigazete.gov.tr",
+  "item_count": 16,
   "items": [
     {
-      "id": "6f412cb9-915a-457f-b9de-ccab06916c54",
-      "issue_id": "1e4e68cc-0f9e-4991-994b-7a9a569b2a97",
+      "id": "2c0556c2-61d0-4fe5-957e-5a9b7feadf25",
+      "issue_id": "e2ad23cd-1ef3-4239-b430-b93f8d0b57c7",
       "section": "YÜRÜTME VE İDARE BÖLÜMÜ",
-      "type": "Tebliğ",
-      "title": "Katma Değer Vergisi Genel Uygulama Tebliğinde Değişiklik Yapılmasına Dair Tebliğ (Seri No: 52)",
-      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261020-1.htm",
-      "full_text": "MADDE 1 – Katma Değer Vergisi beyanname verme süresi takip eden ayın 26 ncı gününden 28 inci gününe uzatılmıştır.\nMADDE 2 – Bu Tebliğ yayımı tarihinde yürürlüğe girer.",
-      "text_extraction_status": "success",
-      "ai_title": "KDV Beyanname Verme Süreleri 2 Gün Uzatıldı",
-      "ai_summary": "Katma Değer Vergisi beyannamelerinin verilme süresi takip eden ayın 26'sından 28'inci gününe kadar uzatıldı. Mali müşavir ve KDV mükelleflerinin iş yükünü hafifletmektedir.",
-      "diff_summary": {
-        "has_diff": true,
-        "old_rule": "Beyanname süresi: Takip eden ayın 26. günü",
-        "new_rule": "Beyanname süresi: Takip eden ayın 28. günü",
-        "comparison_text": "Eski: Takip eden ayın 26. günü -> Yeni: Takip eden ayın 28. günü (+2 gün ilave süre)"
-      },
-      "effective_date": "2026-11-30",
-      "importance": 5,
-      "content_hash": "sample_hash_kdv_52",
-      "tags": [
-        {
-          "slug": "vergi",
-          "name_tr": "Vergi",
-          "confidence": 1.0,
-          "reason": null
-        },
-        {
-          "slug": "esnaf",
-          "name_tr": "Esnaf / KOBİ",
-          "confidence": 0.9,
-          "reason": null
-        }
-      ],
-      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
-      "created_at": "2026-11-30T02:32:25.981914"
-    },
-    {
-      "id": "b407c13b-8d09-4e25-aaf8-0d53377d65aa",
-      "issue_id": "1e4e68cc-0f9e-4991-994b-7a9a569b2a97",
-      "section": "YÜRÜTME VE İDARE BÖLÜMÜ",
-      "type": "Yönetmelik",
-      "title": "Sosyal Sigorta İşlemleri Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
-      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261020-2.htm",
-      "full_text": "MADDE 1 – İşyeri bildirgesi verme süresi 15 günden 30 güne çıkarılmıştır.\nMADDE 2 – Bu Yönetmelik 01.11.2026 tarihinde yürürlüğe girer.",
-      "text_extraction_status": "success",
-      "ai_title": "İşyeri Bildirgesi Verme Süresi 30 Güne Çıkarıldı",
-      "ai_summary": "İşverenlerin SGK işyeri bildirgesi verme yükümlülüğü süresi 15 günden 30 güne yükseltildi. İdari para cezası riskini azaltmaktadır.",
-      "diff_summary": {
-        "has_diff": true,
-        "old_rule": "İşyeri bildirim süresi: 15 gün",
-        "new_rule": "İşyeri bildirim süresi: 30 gün",
-        "comparison_text": "Eski: 15 gün içinde bildirim -> Yeni: 30 gün içinde bildirim"
-      },
-      "effective_date": "2026-11-01",
-      "importance": 4,
-      "content_hash": "sample_hash_sgk_yonetmelik",
-      "tags": [
-        {
-          "slug": "sgk",
-          "name_tr": "SGK & Sosyal Güvenlik",
-          "confidence": 1.0,
-          "reason": null
-        },
-        {
-          "slug": "is_hukuku",
-          "name_tr": "İş Hukuku",
-          "confidence": 0.85,
-          "reason": null
-        }
-      ],
-      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
-      "created_at": "2026-11-30T02:32:25.981954"
-    },
-    {
-      "id": "0bedd16b-1050-4c23-8d70-9240b1d7cf05",
-      "issue_id": "1e4e68cc-0f9e-4991-994b-7a9a569b2a97",
-      "section": "İLAN BÖLÜMÜ",
-      "type": "İhale İlanı",
-      "title": "Devlet Su İşleri Genel Müdürlüğü Tarafından Yapılacak Gölet İnşaatı İhalesi",
-      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261020-3.htm",
-      "full_text": "Devlet Su İşleri Genel Müdürlüğü açık ihale usulü ile gölet yapım işi yaptıracaktır.",
-      "text_extraction_status": "success",
-      "ai_title": "DSİ Gölet İnşaatı Açık İhale İlanı",
-      "ai_summary": "DSİ açık ihale usulü ile gölet yapımı gerçekleştirecektir. Teklifler EKAP üzerinden verilecektir.",
+      "type": "YÖNETMELİK",
+      "title": "Dokuz Eylül Üniversitesi Yapay Zeka ve Veri Bilimi Uygulama ve Araştırma Merkezi Yönetmeliği",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-1.htm",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "Dokuz Eylül Üniversitesi Yapay Zeka ve Veri Bilimi Uygulama ve Araştırma Merkezi Yönetmeliği",
+      "ai_summary": "Dokuz Eylül Üniversitesi Yapay Zeka ve Veri Bilimi Uygulama ve Araştırma Merkezi Yönetmeliği yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
       "diff_summary": null,
       "effective_date": null,
-      "importance": 2,
-      "content_hash": "sample_hash_dsi_ihale",
+      "importance": 3,
+      "content_hash": "5599b0bb52a564d9ea6e9d366f8cbb2b8c3567b1ca80556d65f2aa67c3d770a3",
+      "tags": [],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-11-30T12:27:39.411116"
+    },
+    {
+      "id": "c3e7b5fa-9e28-447c-9e9a-4236aaee6ff3",
+      "issue_id": "e2ad23cd-1ef3-4239-b430-b93f8d0b57c7",
+      "section": "YÜRÜTME VE İDARE BÖLÜMÜ",
+      "type": "TEBLİĞLER",
+      "title": "2026 Yılı Ekim Ayına Ait Dahilde İşleme İzin Belgelerinin (D1) Listesi",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-2.pdf",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "2026 Yılı Ekim Ayına Ait Dahilde İşleme İzin Belgelerinin (D1) Listesi",
+      "ai_summary": "2026 Yılı Ekim Ayına Ait Dahilde İşleme İzin Belgelerinin (D1) Listesi yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "866769e877b6ffeb7d2e579086c25cbd5af59c4b53d655cbd2a07dd1c5594733",
       "tags": [
         {
-          "slug": "ihale",
-          "name_tr": "İhale & Kamu Alımları",
+          "slug": "gumruk",
+          "name_tr": "Gumruk",
           "confidence": 1.0,
-          "reason": null
-        },
-        {
-          "slug": "insaat",
-          "name_tr": "İnşaat & Gayrimenkul",
-          "confidence": 0.9,
-          "reason": null
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
         }
       ],
       "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
-      "created_at": "2026-11-30T02:32:25.981982"
+      "created_at": "2026-11-30T12:27:55.085906"
+    },
+    {
+      "id": "2f25f7f0-1f22-485f-aad1-822b6eeb10f3",
+      "issue_id": "e2ad23cd-1ef3-4239-b430-b93f8d0b57c7",
+      "section": "YÜRÜTME VE İDARE BÖLÜMÜ",
+      "type": "TEBLİĞLER",
+      "title": "2026 Yılı Ekim Ayına Ait Yurt İçi Satış ve Teslim Belgelerinin (D3) Listesi",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-3.pdf",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "2026 Yılı Ekim Ayına Ait Yurt İçi Satış ve Teslim Belgelerinin (D3) Listesi",
+      "ai_summary": "2026 Yılı Ekim Ayına Ait Yurt İçi Satış ve Teslim Belgelerinin (D3) Listesi yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "fc4292d364f95e0a82e026724467ed779abafc487c20dd96e793acac70a2b867",
+      "tags": [],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-11-30T12:27:58.449885"
+    },
+    {
+      "id": "f516096c-b5be-4fe3-83ac-6a4c7d5dfecd",
+      "issue_id": "e2ad23cd-1ef3-4239-b430-b93f8d0b57c7",
+      "section": "YÜRÜTME VE İDARE BÖLÜMÜ",
+      "type": "TEBLİĞLER",
+      "title": "2026 Yılı Ekim Ayına Ait Firma Talebine İstinaden İptal Edilen Dahilde İşleme İzin Belgeleri Listesi",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-4.pdf",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "2026 Yılı Ekim Ayına Ait Firma Talebine İstinaden İptal Edilen Dahilde İşleme İzin Belgeleri Listesi",
+      "ai_summary": "2026 Yılı Ekim Ayına Ait Firma Talebine İstinaden İptal Edilen Dahilde İşleme İzin Belgeleri Listesi yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "6b4719790f22e13cb482502180b6e1ef5dc3a0f85f64d84847c84b6acf3b6c4d",
+      "tags": [
+        {
+          "slug": "gumruk",
+          "name_tr": "Gumruk",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-11-30T12:28:17.940575"
+    },
+    {
+      "id": "99aafca5-0b3d-44de-b45d-40b3cd72bd26",
+      "issue_id": "e2ad23cd-1ef3-4239-b430-b93f8d0b57c7",
+      "section": "YÜRÜTME VE İDARE BÖLÜMÜ",
+      "type": "TEBLİĞLER",
+      "title": "2026 Yılı Ekim Ayına Ait Resen İptal Edilen Dahilde İşleme İzin Belgeleri Listesi",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-5.pdf",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "2026 Yılı Ekim Ayına Ait Resen İptal Edilen Dahilde İşleme İzin Belgeleri Listesi",
+      "ai_summary": "2026 Yılı Ekim Ayına Ait Resen İptal Edilen Dahilde İşleme İzin Belgeleri Listesi yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "e0659872c3a55af3f4d7fc34bacc8ef8e476bbf17077478e014b3b18c5a750ed",
+      "tags": [
+        {
+          "slug": "gumruk",
+          "name_tr": "Gumruk",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        },
+        {
+          "slug": "enerji",
+          "name_tr": "Enerji",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-11-30T12:28:48.173554"
+    },
+    {
+      "id": "81701538-103b-4828-8a69-ca0ccd35c6f1",
+      "issue_id": "e2ad23cd-1ef3-4239-b430-b93f8d0b57c7",
+      "section": "YARGI BÖLÜMÜ",
+      "type": "ANAYASA MAHKEMESİ KARARLARI",
+      "title": "Anayasa Mahkemesinin 25/6/2026 Tarihli ve E: 2026/151, K: 2026/137 Sayılı Kararı",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-6.pdf",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "Anayasa Mahkemesinin 25/6/2026 Tarihli ve E: 2026/151, K: 2026/137 Sayılı Kararı",
+      "ai_summary": "Anayasa Mahkemesinin 25/6/2026 Tarihli ve E: 2026/151, K: 2026/137 Sayılı Kararı yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "e7f4e2cf6e8cc7b88a450fb6c6be0f142e8d499f24de076f5c4b9aef99d1ec17",
+      "tags": [
+        {
+          "slug": "yargi",
+          "name_tr": "Yargi",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-11-30T12:28:52.722572"
+    },
+    {
+      "id": "8b7e7f12-715a-47bf-bb4a-2d73a1735ced",
+      "issue_id": "e2ad23cd-1ef3-4239-b430-b93f8d0b57c7",
+      "section": "YARGI BÖLÜMÜ",
+      "type": "ANAYASA MAHKEMESİ KARARLARI",
+      "title": "Anayasa Mahkemesinin 25/6/2026 Tarihli ve E: 2026/48, K: 2026/149 Sayılı Kararı",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-7.pdf",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "Anayasa Mahkemesinin 25/6/2026 Tarihli ve E: 2026/48, K: 2026/149 Sayılı Kararı",
+      "ai_summary": "Anayasa Mahkemesinin 25/6/2026 Tarihli ve E: 2026/48, K: 2026/149 Sayılı Kararı yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "68dbabb630f3cd4ae124dc5bfc040eab930dc8e4bd9c0d802edc1572d3102220",
+      "tags": [
+        {
+          "slug": "yargi",
+          "name_tr": "Yargi",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-11-30T12:29:09.561076"
+    },
+    {
+      "id": "549189bc-3146-4e84-9270-c5cbf3b30db3",
+      "issue_id": "e2ad23cd-1ef3-4239-b430-b93f8d0b57c7",
+      "section": "YARGI BÖLÜMÜ",
+      "type": "ANAYASA MAHKEMESİ KARARLARI",
+      "title": "Anayasa Mahkemesinin 25/6/2026 Tarihli ve E: 2025/250, K: 2026/150 Sayılı Kararı",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-8.pdf",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "Anayasa Mahkemesinin 25/6/2026 Tarihli ve E: 2025/250, K: 2026/150 Sayılı Kararı",
+      "ai_summary": "Anayasa Mahkemesinin 25/6/2026 Tarihli ve E: 2025/250, K: 2026/150 Sayılı Kararı yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "8ac99f9714d5afb098ab839714018a7aa691e117f6a047e58349f075a38f602b",
+      "tags": [
+        {
+          "slug": "yargi",
+          "name_tr": "Yargi",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-11-30T12:29:24.904161"
+    },
+    {
+      "id": "860ffebb-5cfa-40be-b21e-453bce8ac31c",
+      "issue_id": "e2ad23cd-1ef3-4239-b430-b93f8d0b57c7",
+      "section": "YARGI BÖLÜMÜ",
+      "type": "ANAYASA MAHKEMESİ KARARLARI",
+      "title": "Anayasa Mahkemesinin 16/7/2026 Tarihli ve E: 2025/149, K: 2026/159 Sayılı Kararı",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-9.pdf",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "Anayasa Mahkemesinin 16/7/2026 Tarihli ve E: 2025/149, K: 2026/159 Sayılı Kararı",
+      "ai_summary": "Anayasa Mahkemesinin 16/7/2026 Tarihli ve E: 2025/149, K: 2026/159 Sayılı Kararı yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "bc75274883b1e6f95fb9cf886d0bee4c1dd4d0697ad67e4400c6c06b7a175b4b",
+      "tags": [
+        {
+          "slug": "yargi",
+          "name_tr": "Yargi",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-11-30T12:29:27.816360"
+    },
+    {
+      "id": "bade56c6-e033-4b4d-9ec5-39c958965452",
+      "issue_id": "e2ad23cd-1ef3-4239-b430-b93f8d0b57c7",
+      "section": "YARGI BÖLÜMÜ",
+      "type": "ANAYASA MAHKEMESİ KARARLARI",
+      "title": "Anayasa Mahkemesinin 16/7/2026 Tarihli ve E: 2025/153, K: 2026/160 Sayılı Kararı",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-10.pdf",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "Anayasa Mahkemesinin 16/7/2026 Tarihli ve E: 2025/153, K: 2026/160 Sayılı Kararı",
+      "ai_summary": "Anayasa Mahkemesinin 16/7/2026 Tarihli ve E: 2025/153, K: 2026/160 Sayılı Kararı yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "e338623fc8e028230e0284b3d6581c8e040d63e1e5fed76847e39e9d90e447b3",
+      "tags": [
+        {
+          "slug": "yargi",
+          "name_tr": "Yargi",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-11-30T12:29:43.279490"
+    },
+    {
+      "id": "d1110701-438d-4632-9e52-9fa7e0ae3b6f",
+      "issue_id": "e2ad23cd-1ef3-4239-b430-b93f8d0b57c7",
+      "section": "YARGI BÖLÜMÜ",
+      "type": "ANAYASA MAHKEMESİ KARARLARI",
+      "title": "Anayasa Mahkemesinin 16/7/2026 Tarihli ve E: 2025/258, K: 2026/161 Sayılı Kararı",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-11.pdf",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "Anayasa Mahkemesinin 16/7/2026 Tarihli ve E: 2025/258, K: 2026/161 Sayılı Kararı",
+      "ai_summary": "Anayasa Mahkemesinin 16/7/2026 Tarihli ve E: 2025/258, K: 2026/161 Sayılı Kararı yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "d2669730d868b218d7b3246c94c3ef47bce1c30c0f2f3c7c05da452f46b2c62c",
+      "tags": [
+        {
+          "slug": "yargi",
+          "name_tr": "Yargi",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-11-30T12:30:13.490723"
+    },
+    {
+      "id": "fd9fbecd-fbd4-4685-bd23-32436fa7b285",
+      "issue_id": "e2ad23cd-1ef3-4239-b430-b93f8d0b57c7",
+      "section": "YARGI BÖLÜMÜ",
+      "type": "ANAYASA MAHKEMESİ KARARLARI",
+      "title": "Anayasa Mahkemesinin 16/7/2026 Tarihli ve E: 2026/52, K: 2026/163 Sayılı Kararı",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-12.pdf",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "Anayasa Mahkemesinin 16/7/2026 Tarihli ve E: 2026/52, K: 2026/163 Sayılı Kararı",
+      "ai_summary": "Anayasa Mahkemesinin 16/7/2026 Tarihli ve E: 2026/52, K: 2026/163 Sayılı Kararı yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "3c7a07f78fd0af8352ef787249e0b1d6d343e391870c730ab415f69d83654bd1",
+      "tags": [
+        {
+          "slug": "yargi",
+          "name_tr": "Yargi",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-11-30T12:30:34.333845"
+    },
+    {
+      "id": "142c3aee-45de-4476-8e17-119666b43814",
+      "issue_id": "e2ad23cd-1ef3-4239-b430-b93f8d0b57c7",
+      "section": "YARGI BÖLÜMÜ",
+      "type": "ANAYASA MAHKEMESİ KARARLARI",
+      "title": "Anayasa Mahkemesinin 16/7/2026 Tarihli ve E: 2026/28, K: 2026/165 Sayılı Kararı",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-13.pdf",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "Anayasa Mahkemesinin 16/7/2026 Tarihli ve E: 2026/28, K: 2026/165 Sayılı Kararı",
+      "ai_summary": "Anayasa Mahkemesinin 16/7/2026 Tarihli ve E: 2026/28, K: 2026/165 Sayılı Kararı yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "83f5c5e3527afd08d4514674ad626a7409f48feb8b940fefe14f31188b2c0b7a",
+      "tags": [
+        {
+          "slug": "yargi",
+          "name_tr": "Yargi",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-11-30T12:30:35.112347"
+    },
+    {
+      "id": "16277511-42ec-46c1-88f5-cc5f8d8fbee4",
+      "issue_id": "e2ad23cd-1ef3-4239-b430-b93f8d0b57c7",
+      "section": "İLÂN BÖLÜMÜ",
+      "type": "GENEL",
+      "title": "a - Artırma, Eksiltme ve İhale İlânları",
+      "source_url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261130-3.htm",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "a - Artırma, Eksiltme ve İhale İlânları",
+      "ai_summary": "İLÂN BÖLÜMÜ kapsamında yayımlanan resmî bilgilendirme ve ilan metnidir.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 1,
+      "content_hash": "f183ea9ecdff2ffb3f20cf14d223ca46647741b6f93b85da93f1acae3739bbf3",
+      "tags": [],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-11-30T12:30:51.586912"
+    },
+    {
+      "id": "f4b64645-26c6-4522-b2cd-fb552623e743",
+      "issue_id": "e2ad23cd-1ef3-4239-b430-b93f8d0b57c7",
+      "section": "İLÂN BÖLÜMÜ",
+      "type": "GENEL",
+      "title": "b - Çeşitli İlânlar",
+      "source_url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261130-4.htm",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "b - Çeşitli İlânlar",
+      "ai_summary": "İLÂN BÖLÜMÜ kapsamında yayımlanan resmî bilgilendirme ve ilan metnidir.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 1,
+      "content_hash": "942383eaf425f3f97334bb83acc097bc0016870d8fbc91ae5a8e89b4c289b4fa",
+      "tags": [],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-11-30T12:30:51.586959"
+    },
+    {
+      "id": "5d662511-944c-43b2-9386-eb0667496825",
+      "issue_id": "e2ad23cd-1ef3-4239-b430-b93f8d0b57c7",
+      "section": "İLÂN BÖLÜMÜ",
+      "type": "GENEL",
+      "title": "T.C. Merkez Bankasınca Belirlenen Devlet İç Borçlanma Senetlerinin Günlük Değerleri",
+      "source_url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261130-5.htm",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "T.C. Merkez Bankasınca Belirlenen Devlet İç Borçlanma Senetlerinin Günlük Değerleri",
+      "ai_summary": "T.C. Merkez Bankasınca Belirlenen Devlet İç Borçlanma Senetlerinin Günlük Değerleri yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "b9fae0ed89503aeb2f351c6e2c1eaa955be23c96ea0ba009f53e250401ecee1f",
+      "tags": [
+        {
+          "slug": "finans",
+          "name_tr": "Finans",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-11-30T12:30:51.586985"
     }
   ],
-  "fetched_at": "2026-11-30T02:32:25.982011Z",
-  "cdn_generated_at": "2026-11-30T02:32:25.982017Z"
+  "fetched_at": "2026-11-30T12:27:39.410970",
+  "cdn_generated_at": "2026-11-30T12:31:08.747531Z"
 }
