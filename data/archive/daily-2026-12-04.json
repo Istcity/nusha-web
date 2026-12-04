@@ -1,0 +1,1019 @@
+{
+  "id": "96ef06cc-9cb8-4a3d-a980-02e9a817e3ab",
+  "date": "2026-12-04",
+  "number": 33450,
+  "is_duplicate": false,
+  "source_url": "https://www.resmigazete.gov.tr",
+  "item_count": 37,
+  "items": [
+    {
+      "id": "3231e953-7406-4483-a153-96f4cec133d1",
+      "issue_id": "96ef06cc-9cb8-4a3d-a980-02e9a817e3ab",
+      "section": "YÜRÜTME VE İDARE BÖLÜMÜ",
+      "type": "ATAMA KARARLARI",
+      "title": "Hâkimler ve Savcılar Kuruluna Ait Atama Kararları",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-1.pdf",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "Hâkimler ve Savcılar Kuruluna Ait Atama Kararları",
+      "ai_summary": "YÜRÜTME VE İDARE BÖLÜMÜ kapsamında yayımlanan resmî bilgilendirme ve ilan metnidir.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 1,
+      "content_hash": "f35cf83226677ab9080f8a53ef4294f8056ea248801ed06e87063cd08efd4098",
+      "tags": [],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-04T05:47:22.556646"
+    },
+    {
+      "id": "f0e69afd-c26d-4fc6-9670-c4f2f738f0a1",
+      "issue_id": "96ef06cc-9cb8-4a3d-a980-02e9a817e3ab",
+      "section": "YÜRÜTME VE İDARE BÖLÜMÜ",
+      "type": "HÂKİMLER VE SAVCILAR KURULU KARARLARI",
+      "title": "Hâkimler ve Savcılar Kurulu Genel Kurulunun 02/12/2026 Tarihli ve 1715 Sayılı Kararı",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-2.pdf",
+      "full_text": "HÂKİMLER VE SAVCILAR KURULU KARARI\n4 Aralık 2026 CUMA                              Resmî Gazete                                        Sayı : 33450",
+      "text_extraction_status": "success",
+      "ai_title": "Hâkimler ve Savcılar Kurulu Genel Kurulunun 02/12/2026 Tarihli ve 1715 Sayılı Kararı",
+      "ai_summary": "Hâkimler ve Savcılar Kurulu Genel Kurulunun 02/12/2026 Tarihli ve 1715 Sayılı Kararı yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "75f66a7a2afa5fa8bd6f9ce99783c5a35a72c1a4e2aeb2cf6f539d2d9a88a7c3",
+      "tags": [
+        {
+          "slug": "ticaret",
+          "name_tr": "Ticaret",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        },
+        {
+          "slug": "enerji",
+          "name_tr": "Enerji",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-04T05:47:22.557517"
+    },
+    {
+      "id": "2e949601-1e67-4ad7-9c20-f3cb0aaa0bd5",
+      "issue_id": "96ef06cc-9cb8-4a3d-a980-02e9a817e3ab",
+      "section": "YÜRÜTME VE İDARE BÖLÜMÜ",
+      "type": "HÂKİMLER VE SAVCILAR KURULU KARARLARI",
+      "title": "Hâkimler ve Savcılar Kurulu Genel Kurulunun 02/12/2026 Tarihli ve 1716 Sayılı Kararı",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-3.pdf",
+      "full_text": "HÂKİMLER VE SAVCILAR KURULU KARARI\n4 Aralık 2026 CUMA                              Resmî Gazete                                        Sayı : 33450",
+      "text_extraction_status": "success",
+      "ai_title": "Hâkimler ve Savcılar Kurulu Genel Kurulunun 02/12/2026 Tarihli ve 1716 Sayılı Kararı",
+      "ai_summary": "Hâkimler ve Savcılar Kurulu Genel Kurulunun 02/12/2026 Tarihli ve 1716 Sayılı Kararı yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "3d88ab8a1b49fcbb0ab27396e5ba205b40c4147046bbab804fd56c4949ea92ab",
+      "tags": [
+        {
+          "slug": "ticaret",
+          "name_tr": "Ticaret",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        },
+        {
+          "slug": "enerji",
+          "name_tr": "Enerji",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-04T05:47:41.135333"
+    },
+    {
+      "id": "0bf4ea03-43bc-4686-8304-c21288e27ad1",
+      "issue_id": "96ef06cc-9cb8-4a3d-a980-02e9a817e3ab",
+      "section": "YÜRÜTME VE İDARE BÖLÜMÜ",
+      "type": "YÖNETMELİKLER",
+      "title": "Hayvanların Nakilleri Sırasında Refahı ve Korunması Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-4.htm",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "Hayvanların Nakilleri Sırasında Refahı ve Korunması Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+      "ai_summary": "Hayvanların Nakilleri Sırasında Refahı ve Korunması Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": {
+        "has_diff": true,
+        "old_rule": "Önceki Yönetmelik Hükmü",
+        "new_rule": "Güncellenen Yeni Hüküm",
+        "comparison_text": "Yönetmelik/Tebliğ hükümlerinde değişiklik yapılmıştır."
+      },
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "f1d2a2ae8fe5d9d7438e03a7e5bbf3ef92d0e54a2789d608208f41e3dc91639f",
+      "tags": [],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-04T05:47:57.135185"
+    },
+    {
+      "id": "b924ef74-fe33-4429-84a7-73292161b41f",
+      "issue_id": "96ef06cc-9cb8-4a3d-a980-02e9a817e3ab",
+      "section": "YÜRÜTME VE İDARE BÖLÜMÜ",
+      "type": "YÖNETMELİKLER",
+      "title": "Sonradan Kontrol ve Riskli İşlemlerin Kontrolü Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-5.htm",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "Sonradan Kontrol ve Riskli İşlemlerin Kontrolü Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+      "ai_summary": "Sonradan Kontrol ve Riskli İşlemlerin Kontrolü Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": {
+        "has_diff": true,
+        "old_rule": "Önceki Yönetmelik Hükmü",
+        "new_rule": "Güncellenen Yeni Hüküm",
+        "comparison_text": "Yönetmelik/Tebliğ hükümlerinde değişiklik yapılmıştır."
+      },
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "70dcdb852abb6c6ae0bd3b1097350c0353f90bbe8198e28013cd376ef3ef698b",
+      "tags": [],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-04T05:48:27.457644"
+    },
+    {
+      "id": "3ddb5245-ed92-45b6-8f8e-e89a30928e81",
+      "issue_id": "96ef06cc-9cb8-4a3d-a980-02e9a817e3ab",
+      "section": "YÜRÜTME VE İDARE BÖLÜMÜ",
+      "type": "YÖNETMELİKLER",
+      "title": "Toplu Konut İdaresi Başkanlığı Sosyal Konutların Süreli Tahsisi ve Yönetimi Hakkında Yönetmelik",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-6.htm",
+      "full_text": "4 Aralık 2026 CUMA\nResmî Gazete\nSayı : 33450\nYÖNETMELİK\nToplu Konut İdaresi Başkanlığından:\nTOPLU KONUT İDARESİ BAŞKANLIĞI SOSYAL KONUTLARIN\nSÜRELİ TAHSİSİ VE YÖNETİMİ HAKKINDA YÖNETMELİK\nBİRİNCİ BÖLÜM\nBaşlangıç Hükümleri\nAmaç\nMADDE 1-\n(1) Bu Yönetmeliğin amacı; Toplu Konut İdaresi\r\n    Başkanlığının mülkiyetinde veya tasarrufunda bulunan sosyal konutların\r\n    süreli tahsisine ve yönetimine ilişkin usul ve esasları düzenlemektir.\nKapsam\nMADDE 2-\n(1) Bu Yönetmelik; Toplu Konut İdaresi\r\n    Başkanlığının mülkiyetinde veya tasarrufunda bulunan ve sosyal konut olarak\r\n    süreli tahsise ayrılan konutlar ile bu konutlardan yararlanmak üzere\r\n    başvuruda bulunan kişilere ilişkin başvuru, değerlendirme, kura, hak sahipliğinin\r\n    belirlenmesi, tahsis, teslim, kullanım, tahsis bedeli, teminat, yönetim,\r\n    bakım ve onarım, denetim, tahliye ve konutların geri alınmasına ilişkin iş\r\n    ve işlemleri kapsar.\nDayanak\nMADDE 3-\n(1) Bu Yönetmelik; 2/3/1984 tarihli ve 2985 sayılı\r\n    Toplu Konut Kanununun 1 inci ve 2 nci maddeleri ile ek 1 inci maddesine ve\r\n    18/3/2002 tarihli ve 2002/3888 sayılı Bakanlar Kurulu Kararıyla yürürlüğe\r\n    konulan Toplu Konut İdaresi Kaynaklarının Kullanım Şekline İlişkin\r\n    Yönetmeliğin 27 nci ve 28 inci maddelerine dayanılarak hazırlanmıştır.\nTanımlar\nMADDE 4-\n(1) Bu Yönetmelikte geçen;\na) Başvuru dönemi: Toplu Konut İdaresi Başkanlığı\r\n    tarafından ilan edilen başvuru başlangıç ve bitiş tarihleri arasındaki\r\n    süreyi,\nb) Başvuru sahibi: Sosyal konut tahsisi amacıyla\r\n    başvuruda bulunan kişiyi,\nc) Birlikte ikamet edecek kişiler: Tahsis sahibiyle\r\n    birlikte konutta sürekli olarak ikamet etmesine bu Yönetmelik ve tahsis\r\n    sözleşmesi uyarınca izin verilen eşi, alt soyu, üst soyu, üçüncü derece\r\n    dahil kan veya kayın hısımları,\nç) Hak sahibi: Sosyal konut tahsisinden yararlanma\r\n    hakkı kazanan kişiyi,\nd) Hane halkı: Başvuru sahibi ile eşini ve velayeti\r\n    altındaki çocuklarını,\ne) Hane halkı geliri: Başvuru sahibinin, eşinin ve\r\n    velayeti altındaki çocuklarının, başvuru tarihinden geriye doğru son on iki\r\n    aylık dönemde elde ettikleri; ücret, maaş, yevmiye, ikramiye, prim, emekli\r\n    aylığı, düzenli nakdi yardım ve benzeri adlar altında elde edilen gelirler\r\n    ile gıda, yol ve benzeri düzenli yardımlar dahil olmak üzere toplam net\r\n    gelirlerinin aylık ortalamasını,\nf) İdare: Toplu Konut İdaresi Başkanlığını,\ng) Kullanım bedeli: Tahsis süresinin veya tahsis\r\n    sözleşmesinin herhangi bir nedenle sona ermesine rağmen konutun tahliye\r\n    edilmemesi halinde, tahliye tarihine kadar geçen süre için tahsil edilen\r\n    bedeli,\nğ) Ortak gider: Sosyal konutun bulunduğu yapı, site\r\n    veya yerleşim alanındaki ortak yer ve tesislerin yönetimi, işletilmesi,\r\n    korunması, bakımı, onarımı, güvenliği ve temizliği ile ortak kullanıma\r\n    sunulan hizmetlerden kaynaklanan aidat, ortak ısıtma, yakıt ve enerji\r\n    giderleri ile tahsis sahibinin kullanımına bağlı olarak karşılamakla\r\n    yükümlü olduğu diğer ortak giderleri,\nh) Sosyal konut: Konut ihtiyacının karşılanması\r\n    amacıyla İdare tarafından belirli süreyle tahsis edilen konutu,\nı) Tahsis: Sosyal konutun mülkiyeti\r\n    devredilmeksizin belirli süre ve şartlarla hak sahibinin kullanımına bırakılmasını,\ni) Tahsis bedeli: Konutun kullanımı karşılığında\r\n    tahsis sahibi tarafından aylık olarak İdareye ödenecek tutarı,\nj) Tahsis sahibi: Hak sahipliği kesinleştikten\r\n    sonra tahsis sözleşmesini imzalayan kişiyi,\nk) Tahsis sözleşmesi: İdare ile hak sahibi arasında\r\n    sosyal konutun tahsisine ilişkin karşılıklı hak ve yükümlülükleri\r\n    düzenleyen sözleşmeyi,\nl) Tahsis süresi: Tahsis sözleşmesinin taraflarca\r\n    imzalandığı tarihten itibaren başlayan ve bu Yönetmelikte öngörülen sona\r\n    erme halleri saklı kalmak kaydıyla tahsis sözleşmesinde belirtilen bitiş\r\n    tarihinde sona eren üç yıllık süreyi,\nm) Teminat: Tahsis sahibinin tahsis bedeli, ortak\r\n    gider, kullanım bedeli, konutta meydana gelen hasar, konutun süresinde\r\n    boşaltılmaması ve tahsis sözleşmesinden doğan diğer borçlarının teminatını\r\n    oluşturmak üzere sözleşme imzalanmadan önce İdareye ödediği tutarı,\nifade eder.\nİKİNCİ BÖLÜM\nBaşvuru ve Hak Sahipliği\nBaşvuru\r\n    şartları\nMADDE 5-\n(1) Sosyal konut tahsisi için başvuru sahibinin\r\n    aşağıdaki özellikleri taşıması gerekmektedir:\na) Türkiye Cumhuriyeti vatandaşı olması.\nb) Başvuru tarihi itibarıyla 18 yaşını doldurmuş\r\n    olması.\nc) Evli olması.\nç) Başvuru yapılacak projenin bulunduğu il sınırları\r\n    içerisinde başvuru döneminin son günü itibarıyla en az bir yıldır adres\r\n    kayıt sisteminde kesintisiz ikamet ediyor ve tarihçeli ikametgah belgesi\r\n    ile belgelendirebilmesi.\nd) 16/5/2012 tarihli ve 6306 sayılı Afet Riski\r\n    Altındaki Alanların Dönüştürülmesi Hakkında Kanun kapsamında hak sahibi\r\n    olanlar hariç olmak üzere, kendisinin ve/veya eşinin Türkiye Cumhuriyeti\r\n    sınırları içerisinde tapuda kayıtlı bağımsız bir konutunun bulunmaması.\ne) Kendisi ve/veya eşinin başvuru döneminin son\r\n    gününden geriye doğru son beş yıl içerisinde bağımsız konut niteliğindeki\r\n    bir taşınmazı edinmemiş, devretmemiş veya satmamış olması.\nf) Başvuru döneminden önce İdare ile konut\r\n    sözleşmesi imzalamamış olması.\ng) Kendisinin ve/veya eşinin, başvuru döneminden\r\n    önce İdare tarafından yürütülen sosyal konut veya ilk evim arsa projeleri\r\n    kapsamında asil veya yedek aktif hak sahipliğinin bulunmaması.\nğ) Hane halkı aylık net gelirinin İdare tarafından\r\n    proje veya başvuru dönemi itibarıyla belirlenen azami gelir sınırını\r\n    aşmaması.\nh) Aynı hane halkı adına aynı proje kapsamında\r\n    başka bir başvurunun bulunmaması.\n(2) Başvuru döneminin son günü itibarıyla 65 yaşını\r\n    doldurmuş başvuru sahipleri bakımından birinci fıkranın (c) bendinde\r\n    belirtilen şart aranmaz.\n(3) Hane halkı aylık net gelirinin hesaplanmasında,\r\n    başvuru sahibinin, eşinin ve velayeti altındaki çocuklarının başvuru\r\n    tarihinden geriye doğru son on iki aylık dönemde elde ettikleri gelirler\r\n    esas alınır. İcra kesintisi, avans, bireysel emeklilik sistemi kesintisi,\r\n    sandık kesintisi, kredi ödemesi ve benzeri kişisel veya ihtiyari\r\n    kesintiler, geliri azaltan unsur olarak dikkate alınmaz. Gelirin tespitine\r\n    esas alınacak diğer gelir unsurları ile gelirin hesaplanmasına, belgelendirilmesine\r\n    ve doğrulanmasına ilişkin usul ve esaslar başvuru ilanında belirlenir.\n(4) İdare; projenin bulunduğu yer, konut sayısı,\r\n    hedeflenen sosyal kesimler, bölgesel ihtiyaçlar ve sosyoekonomik şartları\r\n    dikkate alarak bu Yönetmelikte belirlenen genel başvuru şartlarına aykırı\r\n    olmamak kaydıyla, projeye özgü ilave başvuru şartlarını başvuru ilanında\r\n    belirleyebilir.\n(5) Azami hane halkı gelir sınırı; projenin\r\n    bulunduğu yer, hane halkı büyüklüğü, bölgesel sosyoekonomik şartlar, asgari\r\n    ücret ve benzeri ekonomik göstergeler ile sosyal konut uygulamasının amacı\r\n    dikkate alınarak İdare tarafından belirlenir ve başvuru ilanında açıklanır.\nBaşvuru\r\n    kategorileri ve özel kontenjanlar\nMADDE 6-\n(1) Sosyal konut tahsisinden yararlanmak üzere\r\n    yapılan başvurular, aşağıdaki kategoriler kapsamına alınır:\na) Başvuru döneminin son günü itibarıyla 18 yaşını\r\n    tamamlamış ve otuz yaşını aşmamış evli başvuru sahipleri.\nb) Başvuru döneminin son günü itibarıyla bakmakla\r\n    yükümlü olduğu, on sekiz yaşını doldurmamış en az iki çocuğu bulunan evli\r\n    başvuru sahipleri.\nc) Genel başvuru şartlarını taşıyan ve diğer\r\n    kategorilerden başvurmayan evli başvuru sahipleri.\n(2) Başvuru döneminin son günü itibarıyla altmış\r\n    beş yaşını doldurmuş başvuru sahipleri için evlilik şartı aranmayacaktır.\n(3) Birden fazla kategori şartını taşıyan kişi\r\n    yalnızca bir kategoriden başvurabilir.\n(4) Kategori şartları başvuru döneminin son günü\r\n    itibarıyla aranır. Başvurudan sonra yaşın ilerlemesi, çocukların 18 yaşını\r\n    doldurması veya eşin ölümü, gerçeğe aykırı beyan veya muvazaalı işlem\r\n    bulunmadıkça hak sahipliğini ortadan kaldırmaz. Ancak, evli olma şartının\r\n    arandığı kategorilerde hak sahibinin evliliğinin boşanma nedeniyle sona\r\n    ermesi halinde, boşanma kararının kesinleştiği tarih itibarıyla hak\r\n    sahipliği sona erer.\n(5) Kategorilerin kapsamı, her kategoriye ayrılacak\r\n    konut sayısı veya oranı ile konut tipleri itibarıyla ayrılacak kontenjanlar\r\n    İdare tarafından belirlenir. İdare; konutların büyüklüğü, oda sayısı, brüt\r\n    veya net alanı, proje özellikleri, hane halkı büyüklüğü, başvuru\r\n    kategorileri, sosyal ihtiyaçlar ve mevcut konut stokunu dikkate alarak\r\n    farklı konut tipleri için ayrı kontenjanlar belirleyebilir. Kategori ve\r\n    konut tipi bazında belirlenen kontenjanlar başvuru ilanında açıklanır.\n(6) İdare, bu Yönetmelikte yer alan genel şartlara\r\n    aykırı olmamak kaydıyla kamu yararı gerektiren hallerde; valiliklere bağlı\r\n    Sosyal Yardımlaşma ve Dayanışma Vakıflarınca sosyal inceleme raporuna\r\n    dayanılarak bildirilen kişiler ile İdarece belirlenen diğer kişi grupları\r\n    için özel kategori oluşturabilir veya özel kontenjan ayırabilir.\nBaşvuruların\r\n    alınması ve belge kontrolü\nMADDE 7-\n(1) Başvurular, İdare tarafından belirlenen\r\n    bankalar, e-Devlet Kapısı veya diğer elektronik ortamlar üzerinden ya da\r\n    İdarece belirlenen diğer usullerle alınabilir.\n(2) İdare, başvuru sahibinin bu Yönetmelikte\r\n    öngörülen şartları taşıyıp taşımadığının tespiti amacıyla gerekli\r\n    incelemeleri yapmaya, ilgili kamu kurum ve kuruluşlarının kayıt ve\r\n    elektronik bilgi sistemleri üzerinden sorgulama yapmaya, gerekli bilgi ve\r\n    belgeleri talep etmeye veya ilgili mevzuatın izin verdiği ölçüde resen\r\n    temin etmeye yetkilidir.\n(3) Hak sahibi olarak belirlenenlerden, tahsis\r\n    sözleşmesi imzalanmadan önce başvuru ve hak sahipliği şartlarını taşıdığını\r\n    gösteren bilgi ve belgeler istenir.\nGerçeğe\r\n    aykırı beyan\nMADDE 8-\n(1) Başvuru veya tahsis sürecinde gerçeğe aykırı\r\n    beyanda bulunulduğunun ya da sahte veya yanıltıcı bilgi veya belge\r\n    sunulduğunun tespit edilmesi halinde başvuru geçersiz sayılır; hak sahibi\r\n    olarak belirlenmiş olması halinde hak sahipliği sona erer.\n(2) Gerçeğe aykırı beyan veya sahte ya da yanıltıcı\r\n    bilgi veya belge sunulduğunun tahsis sözleşmesinin imzalanmasından sonra\r\n    tespit edilmesi halinde tahsis sözleşmesi feshedilir ve konutun geri\r\n    alınmasına ilişkin işlemler başlatılır.\n(3) Gerçeğe aykırı beyan veya sahte ya da yanıltıcı\r\n    bilgi veya belge nedeniyle oluşan kamu zararının ve İdarenin uğradığı diğer\r\n    zararların genel hükümlere göre tahsil edilmesine ilişkin haklar, ilgili\r\n    mevzuatı uyarınca saklıdır.\nÜÇÜNCÜ BÖLÜM\nHak Sahiplerinin ve Tahsis Edilecek Konutların\r\n    Belirlenmesi\nHak\r\n    sahiplerinin ve konutların kura ile belirlenmesi\nMADDE 9-\n(1) Geçerli başvuru sayısının tahsis edilecek\r\n    sosyal konut sayısından fazla olması halinde, hak sahipleri kura yöntemiyle\r\n    belirlenir. Hak sahiplerine tahsis edilecek konutlar, hak sahiplerinin\r\n    belirlendiği kura ile birlikte veya ayrı bir kura sonucunda belirlenebilir.\n(2) Konut tipleri itibarıyla kontenjan ayrılması\r\n    halinde kura, başvuru kategorileri ile bu kategoriler için belirlenen konut\r\n    tipi ve kontenjanlar esas alınarak gerçekleştirilir. Hak sahiplerinin ve\r\n    tahsis edilecek konutların ayrı kuralarla belirlenmesi halinde de ilgili\r\n    kategori ve konut tipi için ayrılan kontenjanlar gözetilir.\n(3) Kura sonucunda yedek hak sahibi belirlenmez.\r\n    Hak sahibi olarak belirlenen kişinin başvuru veya hak sahipliği şartlarını\r\n    taşımadığının sonradan tespit edilmesi, belirlenen süre içerisinde tahsis\r\n    sözleşmesini imzalamaması, tahsisten vazgeçmesi veya tahsis işleminin\r\n    sözleşme imzalanmadan önce herhangi bir nedenle sonuçlandırılamaması\r\n    halinde hak sahipliği sona erer. Bu suretle tahsis edilemeyen veya herhangi\r\n    bir nedenle boşalan konutlar, sosyal konut amacıyla kullanılmak kaydıyla\r\n    İdare tarafından belirlenecek usul ve esaslar çerçevesinde yeni hak\r\n    sahiplerine tahsis edilebilir. Bu konutlar ayrıca, Çevre, Şehircilik ve\r\n    İklim Değişikliği Bakanlığı, Kentsel Dönüşüm Başkanlığı veya ilgili valilik\r\n    tarafından görev ve yetkileri kapsamında ilgili mevzuat uyarınca hak sahibi\r\n    olduğu veya sosyal konut ihtiyacı bulunduğu bildirilen kişilere de İdarece\r\n    tahsis edilebilir.\n(4) Kura işlemi tamamlandıktan sonra mükerrer\r\n    kayıt, maddi hata, veri işleme hatası, hesaplama yanlışı veya teknik sistem\r\n    kaynaklı hata tespit edilmesi halinde, hata yalnızca bu durumdan etkilenen\r\n    başvurular bakımından giderilir. Bu durum tek başına kura işleminin tamamen\r\n    iptal edilmesini veya yeniden yapılmasını gerektirmez.\nİlan ve\r\n    bildirim\nMADDE 10-\n(1) Başvuruya, kura sonuçlarına,\r\n    tahsis sözleşmesinin imzalanmasına, konutların teslimine ve bu Yönetmelik\r\n    kapsamında toplu olarak duyurulması gereken diğer hususlara ilişkin ilanlar\r\n    İdarenin resmî internet sitesinde yayımlanır.\n(2) Birinci fıkra kapsamında, İdarenin resmî\r\n    internet sitesinde yayımlanan ilanlar, ilgililere bildirim hükmündedir ve\r\n    ayrıca bireysel bildirim yapılmaz. Ancak, bu Yönetmelikte bireysel bildirim\r\n    veya yazılı ihtar yapılması açıkça öngörülen hallerde bu fıkra hükmü\r\n    uygulanmaz.\nDÖRDÜNCÜ BÖLÜM\nTahsis ve Tahsis Sözleşmesi\nTahsis\r\n    sözleşmesi\nMADDE 11-\n(1) Hak sahibi, İdarece ilan\r\n    edilen süre içinde başvuru ilanında belirtilen ve bu Yönetmelik kapsamında\r\n    istenen bilgi ve belgeleri sunarak tahsis sözleşmesini imzalamak ve\r\n    kendisinden istenen yükümlülükleri yerine getirmek zorundadır.\n(2) İdare, gerekli gördüğü takdirde, başvuru ve hak\r\n    sahipliği şartlarının tespiti ve doğrulanması amacıyla hak sahiplerinden\r\n    ilave bilgi ve belge talep edebilir veya bu şartlara ilişkin bilgi ve\r\n    belgeleri ilgili kamu kurum ve kuruluşlarından doğrudan ya da elektronik\r\n    sistemler üzerinden, ilgili mevzuat çerçevesinde resen temin edebilir.\n(3) Başvuru şartlarını taşımadığı değerlendirilen\r\n    kişiler, bu hususun kendilerine bildirilmesinden itibaren yedi gün içinde,\r\n    gerekçelerini ve dayanak bilgi ve belgelerini belirtmek suretiyle İdareye\r\n    yazılı olarak itiraz edebilir. İtirazlar, İdarece yeniden değerlendirilerek\r\n    karara bağlanır. İtiraz üzerine verilen karar, İdare nezdindeki idari\r\n    başvuru süreci bakımından kesindir.\n(4) Başvuru veya hak sahipliği şartlarının\r\n    taşınmadığının tespit edilmesi, istenen bilgi ve belgelerin gerçeğe aykırı\r\n    olarak sunulması ya da belirlenen süre içinde sunulmaması halinde tahsis\r\n    işlemi gerçekleştirilmez.\n(5) Başvuru ve hak sahipliği şartlarını taşıdığı\r\n    tespit edilen hak sahipleriyle İdarenin resmî internet sitesinde ilan\r\n    edilen tarih, yer ve usul çerçevesinde tahsis sözleşmesi ile gerekli diğer\r\n    belgeler imzalanarak konut tahsis işlemi gerçekleştirilir.\n(6) Tahsis sözleşmesinde; tahsis süresi, tahsis\r\n    bedeli, teminat, ödeme şartları, konutun kullanım şartları, ortak giderler,\r\n    denetim, tahsisin sona ermesi, tahliye ve diğer hak ve yükümlülüklere yer\r\n    verilir.\nTahsis\r\n    süresi\nMADDE 12-\n(1) Sosyal konutlar, tahsis sözleşmesinin\r\n    taraflarca imzalandığı tarihten itibaren üç yıl süreyle tahsis edilir.\r\n    Tahsis süresinin başlangıç ve bitiş tarihleri tahsis sözleşmesinde\r\n    belirtilir.\n(2) Tahsis süresinin sona ermesiyle birlikte,\r\n    tahsis sahibinin konutu kullanma hakkı kendiliğinden sona erer.\n(3) Tahsis süresinin sona ermesi tahsis sahibine\r\n    sözleşmenin yenilenmesi veya yeni bir sosyal konut tahsis edilmesi\r\n    konusunda kazanılmış hak sağlamaz.\nTahsis\r\n    hakkının hukuki niteliği\nMADDE 13-\n(1) Yapılan tahsis, sosyal amaçlı\r\n    ve süreli bir kullanım hakkı niteliğindedir.\n(2) Tahsis; tahsis sahibine sosyal konut üzerinde\r\n    mülkiyet hakkı, intifa hakkı, oturma hakkı, üst hakkı veya başka herhangi\r\n    bir ayni hak kazandırmaz.\n(3) Tahsis hakkı devredilemez, miras yoluyla\r\n    intikal etmez, haczedilemez ve üçüncü kişilere kullandırılamaz. Tahsis\r\n    sahibinin ölümü halinde, 20 nci maddenin üçüncü fıkrası uyarınca tahsis\r\n    ilişkisinin kalan tahsis süresiyle sınırlı olarak devam ettirilmesine\r\n    ilişkin hükümler saklıdır.\n(4) Tahsis sahibi, tahsise konu konutun kendisine\r\n    satılmasını, devredilmesini veya başka bir suretle mülkiyetinin kendisine\r\n    geçirilmesini talep edemez.\n(5) Tahsis sahipleri arasında becayiş yapılamaz.\nBEŞİNCİ BÖLÜM\nTahsis Bedeli, Teminat ve Giderler\nTahsis\r\n    bedeli\nMADDE 14-\n(1) Sosyal konutların tahsis\r\n    bedeli; konutun bulunduğu bölge, büyüklüğü, niteliği, güncel rayiç kira\r\n    bedeli, piyasa koşulları ve sosyal konut uygulamasının amacı dikkate\r\n    alınarak rayiç kira bedelinin altında ve katma değer vergisi dahil olmak\r\n    üzere İdare tarafından belirlenir.\n(2) Tahsis bedeli, tahsis sözleşmesinin taraflarca\r\n    imzalandığı tarihten itibaren on iki ay süreyle artırılmaz. On iki aylık\r\n    sürenin sona ermesini takip eden ilk Ocak ayında, Türkiye İstatistik Kurumu\r\n    tarafından en son açıklanan tüketici fiyat endeksinin (TÜFE) on iki aylık\r\n    ortalamalara göre değişim oranı esas alınarak ilk artış yapılır. Sonraki\r\n    artışlar her yıl Ocak ayında aynı usule göre gerçekleştirilir.\n(3) Genç evli aileler kategorisi kapsamında\r\n    kendisine konut tahsis edilen tahsis sahibinin, tahsis süresi içerisinde\r\n    çocuk sahibi olması halinde, tahsis süresinin sonuna kadar tahsis bedelinde\r\n    artış uygulanmaz.\n(4) Tahsis süresinin sona ermesinden sonra konutun\r\n    yeniden tahsis edilmesi hâlinde uygulanacak tahsis bedeli, konutun güncel rayiç\r\n    kira bedeli ve birinci fıkrada belirtilen diğer ölçütler esas alınarak\r\n    İdare tarafından yeniden belirlenir.\n(5) Tahsis sahibinin tahsis bedeli ile kullanımdan\r\n    kaynaklanan diğer mali yükümlülüklerine ilişkin ödeme yükümlülüğü, tahsis\r\n    sözleşmesinin taraflarca imzalandığı tarihten itibaren başlar.\n(6) Tahsis bedeli, ait olduğu ayın yirminci günü\r\n    mesai bitimine kadar İdare tarafından bildirilen banka hesabına veya\r\n    elektronik tahsilat sistemi üzerinden ödenir. Ödeme gününün resmî tatile\r\n    rastlaması halinde ödeme süresi, takip eden ilk iş günü mesai saati\r\n    bitimine kadar uzar. Tahsis bedelinin ilgili ayın son gününe kadar\r\n    ödenmemesi halinde tahsis sahibi, ayrıca ihtar veya bildirime gerek\r\n    olmaksızın takip eden ayın ilk günü itibarıyla temerrüde düşer. Ayın son\r\n    gününün resmî tatile rastlaması halinde temerrüt, takip eden ilk iş gününün\r\n    sonunda ödeme yapılmaması üzerine gerçekleşir.\n(7) Tahsis sahibinin bir takvim yılı içinde tahsis\r\n    bedelinin ödenmesine ilişkin olarak iki kez temerrüde düşmesi halinde,\r\n    birikmiş borcun on beş gün içinde ödenmesi gerektiği ve bu süre içinde\r\n    ödenmemesi halinde tahsis sözleşmesinin feshedileceği hususunda kendisine\r\n    yazılı ihtarda bulunulur. Verilen süre içinde birikmiş borcun ödenmemesi\r\n    halinde tahsis sözleşmesi feshedilerek tahliye işlemleri başlatılır.\r\n    Vadesinde ödenmeyen tahsis bedelleri için gecikme zammı uygulanmaz.\n(8) Tahsis bedeli, tahsis sahibi tarafından\r\n    doğrudan İdarenin ilgili hesabına ödenir. Tahsis bedelinin ödenmemesi\r\n    halinde gerekli ihtarlar İdare veya tahsilata aracılık eden banka\r\n    tarafından yapılır. İdare; tahsis bedeli, aidat ve ortak giderlerin ödenme\r\n    durumunun takibi ve tespiti ile konutların kullanımının izlenmesi, bakım ve\r\n    işletme hizmetleri ve bu Yönetmelik kapsamındaki diğer iş ve işlemlerin\r\n    takibi ve koordinasyonu amacıyla kendi personelini veya iştiraklerini\r\n    görevlendirebilir. İdare ayrıca, söz konusu hizmetlerin yürütülmesi, takibi\r\n    ve koordinasyonu amacıyla valilikler, belediyeler ve diğer kamu kurum ve\r\n    kuruluşlarıyla protokol imzalayabilir ve bu protokoller çerçevesinde ortak\r\n    hizmet yürütebilir.\nTeminat\nMADDE 15-\n(1) Tahsis sahibinden, tahsis\r\n    sözleşmesi imzalanmadan önce bir aylık tahsis bedeli tutarında teminat\r\n    alınır.\n(2) Teminat tutarı, aylık tahsis bedeli esas\r\n    alınarak İdare tarafından belirlenir ve tahsis bedelinde artış yapılması\r\n    halinde, artırılan tahsis bedeli esas alınarak güncellenir. Tahsis\r\n    bedelindeki artışlar nedeniyle tahsis sahibinden ayrıca teminat farkı\r\n    alınmaz; teminatın iadesinde güncel bir aylık tahsis bedeli esas alınır.\n(3) Tahsis sözleşmesinin herhangi bir nedenle sona\r\n    ermesi ve konutun İdareye teslim edilmesi üzerine İdarece yapılacak\r\n    inceleme sonucunda ödenmemiş tahsis bedeli, aidat ve ortak giderler, konuta\r\n    verilen zararlar ile tahsis sahibinin sorumluluğunda bulunan diğer mali\r\n    yükümlülüklerden kaynaklanan İdare alacakları teminat tutarından mahsup\r\n    edilir.\n(4) Yapılan inceleme sonucunda, herhangi bir borç\r\n    veya zararın bulunmadığının tespit edilmesi halinde teminat tutarının\r\n    tamamı; İdare alacaklarının teminattan mahsup edilmesi halinde ise kalan\r\n    tutar, konutun İdareye usulüne uygun şekilde teslim edildiği tarihten\r\n    itibaren bir ay içinde tahsis sahibine iade edilir.\n(5) Tahsis sahibi, teminat tutarı nedeniyle\r\n    İdareden faiz, nema, değer kaybı veya başka herhangi bir ad altında bedel\r\n    ya da hak talebinde bulunamaz.\nALTINCI BÖLÜM\nSosyal Konutun Kullanılması ve Denetimi\nKonutun\r\n    teslimi\nMADDE 16-\n(1) Tahsis sözleşmesinin\r\n    imzalanmasını müteakip tahsis sahibi, elektrik, su, doğal gaz ve benzeri\r\n    zorunlu abonelik işlemlerini ilgili kurum ve kuruluşlar nezdinde yerine\r\n    getirmekle yükümlüdür. İdare, abonelik işlemlerinin yürütülebilmesi\r\n    amacıyla gerektiğinde konutun tahsis edildiğini gösteren belge\r\n    düzenleyebilir.\n(2) Konut, abonelik işlemlerinin tamamlanmasını\r\n    müteakip düzenlenecek konut teslim tutanağı ile tahsis sahibine teslim\r\n    edilir. Teslim sırasında konuta ait sayaçlar, demirbaşlar, anahtarlar ve\r\n    teslim anındaki fiziki durum ayrıntılı olarak tutanak altına alınır.\n(3) Tahsis sözleşmesi imzalanmadan, İdarece gerekli\r\n    görülen abonelik işlemleri tamamlanmadan ve konut teslim tutanağı\r\n    düzenlenmeden konutun anahtarı tahsis sahibine teslim edilmez.\n(4) Konutun tesliminden itibaren konutun\r\n    korunmasından ve tahsis amacına uygun kullanılmasından tahsis sahibi\r\n    sorumludur.\n(5) Tahsis sahibinin, İdarece bildirilen tarihte\r\n    konutu teslim almaması veya konutu daha sonraki bir tarihte teslim alması,\r\n    tahsis süresinin başlangıç ve bitiş tarihlerini değiştirmez. Bu durumda\r\n    tahsis bedeli ile aidat ve ortak giderlere ilişkin ödeme yükümlülüğü\r\n    bakımından 14 üncü madde hükümleri uygulanır.\nFiili\r\n    ikamet zorunluluğu\nMADDE 17-\n(1) Tahsis sahibi, sosyal konutta\r\n    kendisi ve hane halkı ile birlikte fiilen ikamet etmek zorundadır.\n(2) Konutun sürekli olarak boş tutulması veya\r\n    tahsis amacı dışında kullanılması yasaktır.\n(3) Tahsis edilen konutta, tahsis sahibi ile\r\n    birlikte yalnızca eşi, alt soyu, üst soyu ve üçüncü derece dahil kan veya\r\n    kayın hısımları ikamet edebilir.\nKullanım\r\n    yasakları\nMADDE 18-\n(1) Sosyal konut, aşağıdaki\r\n    durumlar için kullanılmaz:\na) Bedelli ya da bedelsiz başkasına kiralamak.\nb) Günlük veya kısa süreli konaklama.\nc) Ticari faaliyet.\nç) Tahsis amacı dışında.\n(2) Tahsis sahibi, kendisiyle birlikte sosyal\r\n    konutta ikamet eden kişilerin bu Yönetmelikte ve tahsis sözleşmesinde\r\n    konutun kullanımına ilişkin olarak öngörülen yükümlülüklere aykırı fiil ve\r\n    davranışlarından sorumludur.\nDenetim\nMADDE 19-\n(1) İdare, başvuru ve hak\r\n    sahipliği şartlarının başvuru tarihi itibarıyla taşınıp taşınmadığını doğrulamaya\r\n    ve tahsis süresince devamı gereken şartların korunup korunmadığı ile sosyal\r\n    konutun tahsis amacına uygun kullanılıp kullanılmadığını denetlemeye yetkilidir.\n(2) Denetim kapsamında; tahsis sahibinin ve gerekli\r\n    hallerde hane halkının başvuru tarihi itibarıyla gelir şartını taşıyıp\r\n    taşımadığı ile taşınmaz sahipliği, medeni hali, ikamet bilgileri, fiili\r\n    ikamet durumu ve devamı aranan diğer tahsis ve kategori şartlarının devam\r\n    edip etmediği kontrol edilebilir.\n(3) Denetimler; Tapu ve Kadastro Bilgi Sistemi\r\n    (TAKBİS), Merkezi Nüfus İdaresi Sistemi (MERNİS), Sosyal Güvenlik Kurumu\r\n    kayıtları, Gelir İdaresi Başkanlığı kayıtları, sosyal yardım bilgi\r\n    sistemleri, TOKİ Faaliyet Yönetim Sistemi ile ilgili kamu kurum ve\r\n    kuruluşlarının diğer kayıt ve elektronik bilgi sistemleri üzerinden\r\n    gerçekleştirilebilir. İdare, denetimin niteliğinin gerektirmesi halinde,\r\n    ilgili mevzuat hükümleri saklı kalmak ve tahsis sahibine önceden bildirimde\r\n    bulunmak suretiyle sosyal konutta yerinde inceleme yapabilir. İdare,\r\n    denetimlerin yürütülmesi amacıyla kendi personelini veya iştiraklerini\r\n    görevlendirebilir; ilgili kamu kurum ve kuruluşlarından bilgi ve belge\r\n    talep edebilir veya ilgili mevzuatın izin verdiği ölçüde bunları resen\r\n    temin edebilir.\n(4) Tahsis sahibi, denetim amacıyla İdare\r\n    tarafından talep edilen bilgi ve belgeleri belirlenen süre içinde sunmak ve\r\n    yapılacak denetimlerde gerekli kolaylığı sağlamakla yükümlüdür. Bilgi ve\r\n    belgelerin süresinde sunulmaması veya denetimin haklı bir neden olmaksızın\r\n    engellenmesi halinde tahsis sahibine eksikliğin giderilmesi veya denetime\r\n    imkan sağlanması için uygun bir süre verilir.\n(5) Denetim sonucunda tahsis şartlarının\r\n    kaybedildiğinin, sosyal konutun tahsis amacı dışında kullanıldığının veya\r\n    bu Yönetmelik ya da tahsis sözleşmesine aykırılık bulunduğunun tespit\r\n    edilmesi halinde, aykırılığın niteliğine göre ilgilisine uygun bir süre\r\n    verilerek aykırılığın giderilmesi istenebilir. Niteliği gereği giderilmesi\r\n    mümkün olmayan veya tahsisin sona ermesini gerektiren hallerde bu\r\n    Yönetmeliğin tahsisin sona ermesi ve tahliyeye ilişkin hükümleri uygulanır.\n(6) Denetimler, İdare tarafından belirli dönemlerde\r\n    veya gerekli görülen hallerde resen yapılabileceği gibi ihbar veya şikayet\r\n    üzerine de gerçekleştirilebilir.\n(7) Denetim kapsamında elde edilen kişisel veriler\r\n    yalnızca bu Yönetmeliğin uygulanması, hak sahipliği ve tahsis şartlarının\r\n    kontrolü ile tahsis işlemlerinin yürütülmesi amaçlarıyla ve kişisel\r\n    verilerin korunmasına ilişkin ilgili mevzuat hükümlerine uygun olarak\r\n    işlenir.\n(8) Tahsis sahibinin ve hane halkının gelir durumu,\r\n    5 inci maddenin birinci fıkrasının (ğ) bendinde öngörülen azami hane halkı\r\n    gelir şartının başvuru tarihi itibarıyla taşınıp taşınmadığının\r\n    doğrulanması amacıyla tahsis süresince İdare tarafından kontrol edilebilir.\r\n    Tahsis süresinde gelir veya malvarlığında meydana gelen artışlar tek başına\r\n    hak sahipliğinin veya tahsisin sona ermesine neden olmaz. Başvuru tarihi\r\n    itibarıyla gelir şartının taşınmadığının tespit edilmesi halinde bu\r\n    Yönetmeliğin tahsisin sona ermesine ilişkin hükümleri uygulanır.\n(9) Tahsis sahibi; medeni halinde, birlikte ikamet\r\n    eden kişilere, yerleşim yeri adresine, iletişim bilgilerine veya başvuru ve\r\n    tahsis şartlarını etkileyebilecek diğer hususlara ilişkin değişiklikleri,\r\n    değişikliğin meydana geldiği tarihten itibaren on beş gün içinde İdareye\r\n    bildirmekle yükümlüdür.\nYEDİNCİ BÖLÜM\nTahsisin Sona Ermesi, Tahliye ve Konutun Geri\r\n    Teslimi\nTahsisin\r\n    sona ermesi\nMADDE 20-\n(1) Tahsis aşağıdaki hallerde sona\r\n    erer:\na) Tahsis süresinin sona ermesi.\nb) Başvuru veya tahsis sürecinde gerçeğe aykırı\r\n    beyanda bulunulduğunun ya da sahte veya yanıltıcı bilgi veya belge\r\n    sunulduğunun tespit edilmesi.\nc) Başvuru veya hak sahipliği şartlarından herhangi\r\n    birinin başvuru tarihi itibarıyla gerçekte taşınmadığının sonradan tespit\r\n    edilmesi.\nç) Tahsis sahibinin bir takvim yılı içinde tahsis\r\n    bedelinin ödenmesine ilişkin olarak iki kez temerrüde düşmesi ve yapılan\r\n    yazılı ihtara rağmen birikmiş tahsis bedelini verilen süre içinde\r\n    ödememesi.\nd) Konutun üçüncü kişilere kiraya verilmesi, tahsis\r\n    veya kullanım hakkının devredilmesi ya da bedelli veya bedelsiz olarak\r\n    üçüncü kişilerin kullanımına bırakılması.\ne) Haklı bir neden olmaksızın konutta fiilen ikamet\r\n    etmediğinin tespit edilmesi.\nf) Konutun barınma amacı dışında veya tahsis\r\n    amacına aykırı olarak kullanılması.\ng) 23/6/1965 tarihli ve 634 sayılı Kat Mülkiyeti\r\n    Kanunu, ilgili mevzuat, yönetim planı veya komşuluk hukukundan doğan\r\n    yükümlülüklerin yapılan yazılı ihtara rağmen ihlal edilmeye devam edilmesi.\nğ) Konuta kasten zarar verilmesi veya konutun\r\n    tahsis amacına aykırı şekilde tahrip edilmesi.\nh) 6306 sayılı Kanun kapsamında hak sahibi olanlar\r\n    hariç olmak üzere, tahsis süresi içerisinde tahsis sahibinin veya eşinin\r\n    adına bağımsız konut niteliğinde bir taşınmaz edinildiğinin tespit\r\n    edilmesi.\nı) Başvuru kategorisi itibarıyla evli olma şartı\r\n    aranan tahsis sahibinin evliliğinin boşanma kararının kesinleşmesiyle sona\r\n    ermesi.\ni) Tahsis sözleşmesinde tahsisin sona ermesini\r\n    gerektireceği açıkça belirtilen yükümlülüklere aykırı davranılması.\nj) Bu Yönetmelikte tahsisin sona ermesini\r\n    gerektiren diğer hallerin gerçekleşmesi.\nk) Tahsis sahibinin, bu Yönetmelikte öngörülen\r\n    usule uygun olarak tahsisin sona erdirilmesini talep etmesi.\nl) Tahsis sahibinin bir takvim yılı içinde aidat\r\n    veya ortak giderleri iki kez vadesinde ödememesi ve bu nedenle yapılan\r\n    yazılı ihtara rağmen birikmiş borcunu verilen süre içerisinde ödememesi.\n(2) Tahsis süresi içerisinde tahsis sahibinin\r\n    velayeti altındaki çocuklarının adına bağımsız konut niteliğinde bir\r\n    taşınmaz edinilmesi, tek başına tahsisin sona ermesi sonucunu doğurmaz.\n(3) Tahsis sahibinin ölümü, tahsis ilişkisini\r\n    kendiliğinden sona erdirmez. Tahsis sahibinin ölümü tarihinde sosyal\r\n    konutta kendisiyle birlikte fiilen ikamet eden eşinin bulunması halinde,\r\n    eşin talebi üzerine tahsis ilişkisi kalan tahsis süresiyle sınırlı olmak\r\n    üzere eş adına devam ettirilir. Eşin bulunmaması halinde, tahsis sahibinin\r\n    ölüm tarihinde konutta kendisiyle birlikte fiilen ikamet eden ve bu\r\n    Yönetmelik kapsamında birlikte ikamet etmesine izin verilen kişilerden biri\r\n    adına, İdarenin uygun görmesi halinde, tahsis ilişkisi kalan süreyle\r\n    sınırlı olmak üzere devam ettirilebilir. Tahsis ilişkisinin devam\r\n    ettirileceği kişinin bu Yönetmelikte öngörülen yükümlülüklere uyması ve\r\n    İdarece belirlenen süre içerisinde yeni tahsis sözleşmesini imzalaması\r\n    zorunludur.\n(4) Tahsis sahibi, tahsis süresinin sona ermesinden\r\n    önce tahsisin kendi talebi üzerine sona erdirilmesini istemesi halinde,\r\n    konutu tahliye edeceği tarihten en az iki ay önce İdareye yazılı bildirimde\r\n    bulunmakla yükümlüdür. Tahsis sahibinin tahsis bedeli, aidat, ortak gider\r\n    ve tahsis sözleşmesinden doğan diğer mali yükümlülükleri, konutun tahliye\r\n    edilerek İdareye usulüne uygun şekilde teslim edildiği tarihe kadar devam\r\n    eder.\n(5) Tahsisin sona ermesini gerektiren bir durumun\r\n    İdarece yapılan tespit veya değerlendirme sonucunda belirlenmesi halinde,\r\n    niteliği gereği açıklama alınmasını gerektirmeyen haller ile gecikmesinde\r\n    sakınca bulunan haller hariç olmak üzere, tahsis sahibine tespit edilen\r\n    hususlar yazılı olarak bildirilir ve açıklamalarını ve varsa dayanak bilgi\r\n    ve belgelerini sunması için en az on beş gün süre verilir. Verilen süre\r\n    içerisinde açıklamada bulunulmaması veya bilgi ve belge sunulmaması, mevcut\r\n    bilgi ve belgelere göre işlem tesis edilmesine engel teşkil etmez.\n(6) Tahsis sahibinin kendi talebi üzerine tahsisin\r\n    süresinden önce sona erdirilmesi halinde, tahsis sahibi bu nedenle İdareden\r\n    taşınma gideri, yaptığı imalat, tadilat veya tezyinat gideri, değer artışı,\r\n    mahrum kalınan kazanç, tazminat veya başka herhangi bir ad altında bedel,\r\n    masraf, hak veya alacak talebinde bulunamaz.\nTahliye\r\n    ve konutun geri teslimi\nMADDE 21-\n(1) Tahsisin herhangi bir nedenle\r\n    sona ermesi halinde tahsis sahibi, İdare tarafından yapılacak bildirimde\r\n    belirtilen süre içerisinde sosyal konutu boşaltarak İdareye teslim etmekle\r\n    yükümlüdür. Gecikmesinde sakınca bulunan haller ile tahsis süresinin sona erdiği\r\n    tarihin önceden belli olduğu durumlar hariç olmak üzere, tahliye için\r\n    verilecek süre on beş günden az olamaz.\n(2) Başvuru kategorisi itibarıyla evli olma şartı\r\n    aranan tahsis sahibinin evliliğinin boşanma nedeniyle sona ermesi halinde,\r\n    boşanma kararının kesinleştiği tarihten itibaren konutun tahliyesi için\r\n    tahsis sahibine otuz gün süre verilir. Bu sürenin sonunda konutun tahliye\r\n    edilerek İdareye teslim edilmesi zorunludur.\n(3) Tahliye ve teslim tarihinde, İdare tarafından\r\n    görevlendirilen personel ile tahsis sahibinin katılımıyla konut geri teslim\r\n    tutanağı düzenlenir. Teslim sırasında konutun fiziki durumu, sayaç\r\n    endeksleri, demirbaşlar, anahtarlar ile varsa hasar ve eksiklikler tutanak\r\n    altına alınır. Tahsis sahibinin tutanağın düzenlenmesine veya imzalanmasına\r\n    katılmaması, konutun İdarece teslim alınmasına ve durumun tutanakla tespit\r\n    edilmesine engel teşkil etmez.\n(4) Tahsis sahibi, konutun teslimi sırasında ortak\r\n    giderlere ilişkin borcunun bulunmadığını gösteren belgeyi İdareye sunmakla\r\n    yükümlüdür.\n(5) Konutun geri teslimi üzerine konutun fiziki\r\n    durumu ile tahsis sahibinin tahsis bedeli, aidat, ortak giderler ve diğer\r\n    mali yükümlülüklerinden kaynaklanan borçları İdarece tespit edilir. Olağan\r\n    kullanımdan kaynaklanan yıpranmalar dışında tahsis sahibinin sorumluluğunda\r\n    bulunan zararlar ile diğer İdare alacakları, bu Yönetmeliğin teminata\r\n    ilişkin hükümlerine göre mahsup edilir. Teminatın İdare alacaklarını\r\n    karşılamaya yetmemesi hâlinde kalan tutar genel hükümlere göre tahsil\r\n    edilir.\n(6) Tahsis sahibinin, İdarece tahliye için\r\n    bildirilen süre içerisinde konutu tahliye ederek İdareye teslim etmemesi\r\n    halinde, bu sürenin sona erdiği tarihten konutun fiilen tahliye edilerek\r\n    İdareye teslim edildiği tarihe kadar geçen süre için, aylık son tahsis\r\n    bedelinin iki katı tutarında kullanım bedeli tahsil edilir. Tahsis\r\n    süresinin sona erdiği tarihin önceden belli olduğu ve ayrıca tahliye süresi\r\n    verilmesini gerektirmeyen hallerde kullanım bedeli, tahsis süresinin sona\r\n    erdiği tarihi takip eden günden itibaren hesaplanır. Kullanım bedelinin\r\n    tahsil edilmesi, tahsis sahibine konutu kullanmaya devam etme hakkı vermez\r\n    ve İdarenin uğradığı daha fazla zararın genel hükümler çerçevesinde tahsil\r\n    edilmesine engel teşkil etmez.\n(7) Konutun süresi içinde tahliye edilmemesi\r\n    halinde tahliyeye ilişkin işlemler, taşınmazın hukuki statüsü ile İdarenin\r\n    taşınmaz üzerindeki mülkiyet veya tasarruf hakkının niteliği dikkate\r\n    alınarak, 8/9/1983 tarihli ve 2886 sayılı Devlet İhale Kanununun 75 inci\r\n    maddesi ve ilgili diğer mevzuat hükümleri çerçevesinde yürütülür.\n(8) Tahliye edilerek İdareye teslim edilen konut,\r\n    gerekli inceleme, bakım ve onarım işlemlerinin tamamlanmasının ardından\r\n    yeniden tahsise hazır hale getirilir.\nSEKİZİNCİ BÖLÜM\nÇeşitli ve Son Hükümler\nMücbir\r\n    sebep\nMADDE 22-\n(1) Deprem, sel, heyelan, yangın,\r\n    salgın hastalık, savaş, seferberlik, terör olayları ile milli savunma veya\r\n    genel güvenliğin sağlanması amacıyla yetkili makamlarca alınan karar ve\r\n    tedbirler ve İdarenin veya tahsis sahibinin kontrolü dışında meydana gelen,\r\n    önceden öngörülmesi veya etkilerinin önlenmesi mümkün olmayan ve tahsis\r\n    ilişkisinden doğan yükümlülüklerin tamamen veya kısmen yerine getirilmesini\r\n    geçici veya sürekli olarak imkansız hale getiren benzeri durumlar mücbir\r\n    sebep sayılır.\n(2) Mücbir sebep nedeniyle sosyal konutun sürekli\r\n    olarak kullanılamaz hale gelmesi veya kullanımının sürekli olarak\r\n    imkansızlaşması halinde, bu durumun İdarece tespit edildiği tarih\r\n    itibarıyla tahsis sözleşmesi sona erdirilir.\n(3) Mücbir sebep nedeniyle sosyal konutun geçici\r\n    olarak kullanılamaz hale gelmesi durumunda; olayın niteliği, süresi ve\r\n    etkileri dikkate alınarak tahsis ilişkisinin devamına, tahsis bedeli ile\r\n    tahsis ilişkisinden doğan diğer yükümlülüklerin uygulanmasına,\r\n    ertelenmesine veya geçici olarak durdurulmasına ilişkin gerekli tedbirler\r\n    İdare tarafından belirlenir.\n(4) Mücbir sebep nedeniyle tahsis sözleşmesinin\r\n    sona ermesi halinde, sona erme tarihine kadar doğmuş bulunan karşılıklı hak\r\n    ve yükümlülükler saklıdır.\nOrtak\r\n    giderler ve yönetim\nMADDE 23-\n(1) Tahsis sahibi, sosyal konutun\r\n    bulunduğu yapı, site veya yerleşim alanındaki ortak yer ve tesislerin\r\n    yönetimi, işletilmesi, temizliği, güvenliği, aydınlatılması, ısıtılması ve\r\n    benzeri ortak hizmetlerin yürütülmesinden kaynaklanan aidat ve ortak\r\n    giderlere katılmakla yükümlüdür.\n(2) Aidat ve ortak giderler tahsis bedelinden ayrı\r\n    olarak belirlenir ve tahsil edilir. Tahsis sahibi, söz konusu bedelleri\r\n    belirlenen usul ve süreler içerisinde ödemekle yükümlüdür.\n(3) Sosyal konutların bulunduğu yapı, site veya yerleşim\r\n    alanlarının yönetimi, işletilmesi ve ortak hizmetleri İdare tarafından\r\n    doğrudan yürütülebileceği gibi İdarenin iştirakleri aracılığıyla hizmet\r\n    alımı suretiyle veya ilgili mevzuat çerçevesinde İdarece uygun görülen\r\n    diğer yöntemlerle de yürütülebilir.\n(4) Tahsis sahibi, 634 sayılı Kanun, ilgili\r\n    mevzuat, yönetim planı ile ortak yaşam ve komşuluk hukukundan doğan\r\n    yükümlülüklere uymakla yükümlüdür.\n(5) Tahsis sahibinin bir takvim yılı içinde aidat\r\n    ve ortak giderleri iki kez vadesinde ödememesi halinde, birikmiş borcun\r\n    İdarece belirlenen süre içinde ödenmesi gerektiği ve bu süre içinde\r\n    ödenmemesi halinde tahsis sözleşmesinin feshedileceği hususunda kendisine\r\n    yazılı ihtarda bulunulur. İhtarda verilen süre içinde birikmiş borcun\r\n    ödenmemesi halinde tahsis sözleşmesi feshedilir ve tahliye işlemleri\r\n    başlatılır.\nBakım,\r\n    onarım ve diğer giderlere ilişkin sorumluluklar\nMADDE 24-\n(1) Tahsis sahibinin veya konutu\r\n    kullanan kişilerin kusurundan, ihmalinden, amacı dışında kullanımından ya\r\n    da olağan kullanım sınırlarını aşan davranışlarından kaynaklananlar hariç\r\n    olmak üzere, sosyal konutun mülkiyetinden ve İdarenin malik sıfatından kaynaklanan\r\n    sigorta giderleri, vergi, resim, harç ve benzeri mali yükümlülükler ile\r\n    demirbaş, esaslı bakım, onarım, yenileme ve iyileştirme giderleri İdare\r\n    tarafından karşılanır.\n(2) Tahsis sahibinin bakım, onarım ve diğer\r\n    giderlere ilişkin yükümlülükleri şunlardır:\na) Tahsis sahibi; aidat ve ortak giderler ile\r\n    yakıt, elektrik, su, doğal gaz ve benzeri bireysel kullanım ve tüketim\r\n    giderlerini ve bu Yönetmelik ile tahsis sözleşmesi uyarınca kendisine ait\r\n    olan diğer mali yükümlülükleri süresinde yerine getirmekle yükümlüdür.\nb) Konutun olağan kullanımından kaynaklanan\r\n    temizlik ile küçük bakım ve onarım giderleri tahsis sahibine aittir.\nc) Tahsis sahibi, İdare veya İdarece\r\n    görevlendirilenler tarafından gerekli görülen bakım, onarım, yenileme,\r\n    kontrol ve tespit çalışmalarının yapılmasına engel olamaz ve bu\r\n    çalışmaların yürütülmesi için gerekli kolaylığı sağlamakla yükümlüdür.\r\n    Tahsis sahibi, haklı ve belgelendirilebilir bir mazereti bulunmadıkça söz\r\n    konusu çalışmaların ertelenmesini talep edemez.\nç) Tahsis sahibinin veya konutu kendisiyle birlikte\r\n    kullanan kişilerin kusuru, ihmali, amacı dışında kullanımı ya da olağan\r\n    kullanım sınırlarını aşan davranışları nedeniyle konutta, ortak alanlarda,\r\n    tesisatta veya demirbaşlarda meydana gelen hasar ve zararların\r\n    giderilmesine ilişkin giderler tahsis sahibine aittir. Bu hasar ve\r\n    zararların tahliye veya konutun geri teslimi sırasında tespit edilmesi\r\n    halinde, bunların giderilmesine ilişkin bedeller tahsis sahibinden tahsil\r\n    edilir.\nd) Tahsis sahibi, İdarenin önceden verilmiş yazılı\r\n    izni olmaksızın konutun içinde veya dışında yapısal veya esaslı tadilat,\r\n    ilave imalat, değişiklik, tezyinat veya benzeri uygulamalar yapamaz.\r\n    İdarece izin verilen uygulamalara ilişkin giderler tahsis sahibine aittir.\ne) Tahsis sahibi, İdarenin yazılı izniyle veya\r\n    izinsiz olarak gerçekleştirdiği bakım, onarım, tadilat, değişiklik, ilave\r\n    imalat, tezyinat ve benzeri uygulamalar nedeniyle İdareden bedel, tazminat,\r\n    masraf, değer artış payı veya başka herhangi bir ad altında hak ve alacak\r\n    talebinde bulunamaz.\nf) Tahsis süresinin veya tahsis sözleşmesinin\r\n    herhangi bir nedenle sona ermesi halinde İdare, tahsis sahibi tarafından\r\n    konutta gerçekleştirilen değişiklik, tadilat, ilave imalat, tezyinat ve\r\n    benzeri uygulamaların tamamen veya kısmen eski haline getirilmesini\r\n    isteyebilir. Tahsis sahibi, İdarece belirlenen süre içerisinde ve kendi\r\n    gideriyle konutu eski haline getirmekle yükümlüdür. Bu yükümlülüğün süresi\r\n    içerisinde yerine getirilmemesi halinde gerekli işlemler İdarece yapılır\r\n    veya yaptırılır ve buna ilişkin giderler tahsis sahibinden tahsil edilir.\n(3) Bir giderin İdareye veya tahsis sahibine ait\r\n    olup olmadığının belirlenmesinde; giderin niteliği ve meydana geliş nedeni,\r\n    olağan kullanımdan kaynaklanıp kaynaklanmadığı, tahsis sahibinin veya\r\n    konutu kullanan kişilerin kusur veya ihmalinin bulunup bulunmadığı ile\r\n    ilgili mevzuat ve tahsis sözleşmesi hükümleri dikkate alınır.\nKişisel\r\n    verilerin işlenmesi ve bilgi paylaşımı\nMADDE 25-\n(1) Bu Yönetmelik kapsamında\r\n    başvuruların alınması ve değerlendirilmesi, hak sahipliğinin belirlenmesi,\r\n    tahsis işlemlerinin yürütülmesi, başvuru ve tahsis şartlarının kontrolü ile\r\n    denetim faaliyetlerinin gerçekleştirilmesi amacıyla gerekli olan kişisel\r\n    veriler, kişisel verilerin korunmasına ilişkin mevzuat hükümleri\r\n    çerçevesinde işlenebilir.\n(2) İdare, bu Yönetmelik kapsamındaki görev ve\r\n    yetkilerinin yerine getirilmesi amacıyla ihtiyaç duyduğu bilgi ve belgeleri\r\n    ilgili kamu kurum ve kuruluşlarından talep edebilir; ilgili mevzuatın izin\r\n    verdiği ölçüde kamu kurum ve kuruluşlarının kayıt ve elektronik bilgi\r\n    sistemleri üzerinden sorgulayabilir veya resen temin edebilir.\nTereddütlerin\r\n    giderilmesi\nMADDE 26-\n(1) Bu Yönetmeliğin uygulanmasında\r\n    ortaya çıkabilecek tereddütleri gidermeye ve uygulamaya ilişkin usul ve\r\n    esasları belirlemeye Toplu Konut İdaresi Başkanı yetkilidir.\nYürürlük\nMADDE 27-\n(1) Bu Yönetmelik yayımı tarihinde\r\n    yürürlüğe girer.\nYürütme\nMADDE 28-\n(1) Bu Yönetmelik hükümlerini\r\n    Toplu Konut İdaresi Başkanı yürütür.",
+      "text_extraction_status": "success",
+      "ai_title": "Toplu Konut İdaresi Başkanlığı Sosyal Konutların Süreli Tahsisi ve Yönetimi Hakkında Yönetmelik",
+      "ai_summary": "Toplu Konut İdaresi Başkanlığı Sosyal Konutların Süreli Tahsisi ve Yönetimi Hakkında Yönetmelik yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "d8d683b754689a271cd6401d6b405cd8cabab991153f67c81ff5ec02a9956626",
+      "tags": [
+        {
+          "slug": "enerji",
+          "name_tr": "Enerji",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-04T05:48:57.778745"
+    },
+    {
+      "id": "372c80cf-4df2-40ea-957e-5fba47884e39",
+      "issue_id": "96ef06cc-9cb8-4a3d-a980-02e9a817e3ab",
+      "section": "YÜRÜTME VE İDARE BÖLÜMÜ",
+      "type": "YÖNETMELİKLER",
+      "title": "Orman Kanununun 18 inci Maddesinin Uygulanması Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-7.htm",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "Orman Kanununun 18 inci Maddesinin Uygulanması Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
+      "ai_summary": "Orman Kanununun 18 inci Maddesinin Uygulanması Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": {
+        "has_diff": true,
+        "old_rule": "Önceki Yönetmelik Hükmü",
+        "new_rule": "Güncellenen Yeni Hüküm",
+        "comparison_text": "Yönetmelik/Tebliğ hükümlerinde değişiklik yapılmıştır."
+      },
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "e3cc9588d51c4801f732f973f604cf5ce5b82b3d9aa2117e79ee8db497876466",
+      "tags": [],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-04T05:48:59.745723"
+    },
+    {
+      "id": "cbf4eecc-6105-4bab-878e-670812914a27",
+      "issue_id": "96ef06cc-9cb8-4a3d-a980-02e9a817e3ab",
+      "section": "YÜRÜTME VE İDARE BÖLÜMÜ",
+      "type": "KURUL KARARLARI",
+      "title": "Enerji Piyasası Düzenleme Kurulunun 03/12/2026 Tarihli ve 15089, 15090, 15091, 15092 ve 15093 Sayılı Kararları",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-8.pdf",
+      "full_text": "4 Aralık 2026 CUMA                              Resmî Gazete                                        Sayı : 33450",
+      "text_extraction_status": "success",
+      "ai_title": "Enerji Piyasası Düzenleme Kurulunun 03/12/2026 Tarihli ve 15089, 15090, 15091, 15092 ve 15093 Sayılı Kararları",
+      "ai_summary": "Enerji Piyasası Düzenleme Kurulunun 03/12/2026 Tarihli ve 15089, 15090, 15091, 15092 ve 15093 Sayılı Kararları yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "3d36e3e1bb6a8d84088dac6188e3d13e64502f138a2eadcc047a637c776a11e5",
+      "tags": [
+        {
+          "slug": "enerji",
+          "name_tr": "Enerji",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-04T05:49:15.218297"
+    },
+    {
+      "id": "3e41cd3a-0cea-4c75-9a04-011df9a51fe4",
+      "issue_id": "96ef06cc-9cb8-4a3d-a980-02e9a817e3ab",
+      "section": "YARGI BÖLÜMÜ",
+      "type": "ANAYASA MAHKEMESİ KARARLARI",
+      "title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2023/42 (Siyasi Parti Mali Denetimi), K: 2026/84 Sayılı Kararı",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-9.pdf",
+      "full_text": "ANAYASA MAHKEMESİ KARARI\n4 Aralık 2026 CUMA                              Resmî Gazete                                        Sayı : 33450",
+      "text_extraction_status": "success",
+      "ai_title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2023/42 (Siyasi Parti Mali Denetimi), K: 2026/84 Sayılı Kararı",
+      "ai_summary": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2023/42 (Siyasi Parti Mali Denetimi), K: 2026/84 Sayılı Kararı yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "f8f25c1d4c9d256c1e0783fe81d0c4c9d0ae403f12883fb4ad37d807d4e46464",
+      "tags": [
+        {
+          "slug": "enerji",
+          "name_tr": "Enerji",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        },
+        {
+          "slug": "yargi",
+          "name_tr": "Yargi",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-04T05:49:21.714069"
+    },
+    {
+      "id": "b75b1098-2956-42d9-95d9-d2093c93a1a4",
+      "issue_id": "96ef06cc-9cb8-4a3d-a980-02e9a817e3ab",
+      "section": "YARGI BÖLÜMÜ",
+      "type": "ANAYASA MAHKEMESİ KARARLARI",
+      "title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2023/55 (Siyasi Parti Mali Denetimi), K: 2026/85 Sayılı Kararı",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-10.pdf",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2023/55 (Siyasi Parti Mali Denetimi), K: 2026/85 Sayılı Kararı",
+      "ai_summary": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2023/55 (Siyasi Parti Mali Denetimi), K: 2026/85 Sayılı Kararı yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "6c2dc67ffa37ec6b0cf0961677e5a22de4d0035031ce5c2a04cd0497dd499106",
+      "tags": [
+        {
+          "slug": "yargi",
+          "name_tr": "Yargi",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-04T05:49:25.209377"
+    },
+    {
+      "id": "fc264d3e-1d97-4a19-9d70-d19574f3c875",
+      "issue_id": "96ef06cc-9cb8-4a3d-a980-02e9a817e3ab",
+      "section": "YARGI BÖLÜMÜ",
+      "type": "ANAYASA MAHKEMESİ KARARLARI",
+      "title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/51 (Siyasi Parti Mali Denetimi), K: 2026/86 Sayılı Kararı",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-11.pdf",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/51 (Siyasi Parti Mali Denetimi), K: 2026/86 Sayılı Kararı",
+      "ai_summary": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/51 (Siyasi Parti Mali Denetimi), K: 2026/86 Sayılı Kararı yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "c6d976c3b275962d42ba24f36c29f933b32919a7f0517d7b8fa999fb177caab2",
+      "tags": [
+        {
+          "slug": "yargi",
+          "name_tr": "Yargi",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-04T05:49:55.526164"
+    },
+    {
+      "id": "2dda7cca-edd8-4d00-b9e1-3021dea0d41a",
+      "issue_id": "96ef06cc-9cb8-4a3d-a980-02e9a817e3ab",
+      "section": "YARGI BÖLÜMÜ",
+      "type": "ANAYASA MAHKEMESİ KARARLARI",
+      "title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2023/67 (Siyasi Parti Mali Denetimi), K: 2026/87 Sayılı Kararı",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-12.pdf",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2023/67 (Siyasi Parti Mali Denetimi), K: 2026/87 Sayılı Kararı",
+      "ai_summary": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2023/67 (Siyasi Parti Mali Denetimi), K: 2026/87 Sayılı Kararı yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "0fbbbb31a31ee3e8d88a09ba557083575c798c85cc733eacc04f132e216cfb28",
+      "tags": [
+        {
+          "slug": "yargi",
+          "name_tr": "Yargi",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-04T05:49:57.958752"
+    },
+    {
+      "id": "6ce7e74d-6cfe-4a48-b36f-9e170a22ff2e",
+      "issue_id": "96ef06cc-9cb8-4a3d-a980-02e9a817e3ab",
+      "section": "YARGI BÖLÜMÜ",
+      "type": "ANAYASA MAHKEMESİ KARARLARI",
+      "title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/6 (Siyasi Parti Mali Denetimi), K: 2026/88 Sayılı Kararı",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-13.pdf",
+      "full_text": "ANAYASA MAHKEMESİ KARARI\n4 Aralık 2026 CUMA                              Resmî Gazete                                        Sayı : 33450",
+      "text_extraction_status": "success",
+      "ai_title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/6 (Siyasi Parti Mali Denetimi), K: 2026/88 Sayılı Kararı",
+      "ai_summary": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/6 (Siyasi Parti Mali Denetimi), K: 2026/88 Sayılı Kararı yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "4a1710552912496168d6cb6ff4c182c180190bb6b8a19e7f5dc012718c0eda0e",
+      "tags": [
+        {
+          "slug": "enerji",
+          "name_tr": "Enerji",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        },
+        {
+          "slug": "yargi",
+          "name_tr": "Yargi",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-04T05:50:01.961782"
+    },
+    {
+      "id": "a6bca70b-fa1d-460e-8631-0a42301eecd2",
+      "issue_id": "96ef06cc-9cb8-4a3d-a980-02e9a817e3ab",
+      "section": "YARGI BÖLÜMÜ",
+      "type": "ANAYASA MAHKEMESİ KARARLARI",
+      "title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/8 (Siyasi Parti Mali Denetimi), K: 2026/89 Sayılı Kararı",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-14.pdf",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/8 (Siyasi Parti Mali Denetimi), K: 2026/89 Sayılı Kararı",
+      "ai_summary": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/8 (Siyasi Parti Mali Denetimi), K: 2026/89 Sayılı Kararı yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "447029034f7fd29325b2ce7344d1fda06d5970ca29e06e3fa7efcd7d0c9cfe9f",
+      "tags": [
+        {
+          "slug": "yargi",
+          "name_tr": "Yargi",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-04T05:50:17.440017"
+    },
+    {
+      "id": "18b8292c-221f-4033-a171-d6e1455bf339",
+      "issue_id": "96ef06cc-9cb8-4a3d-a980-02e9a817e3ab",
+      "section": "YARGI BÖLÜMÜ",
+      "type": "ANAYASA MAHKEMESİ KARARLARI",
+      "title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/13 (Siyasi Parti Mali Denetimi), K: 2026/90 Sayılı Kararı",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-15.pdf",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/13 (Siyasi Parti Mali Denetimi), K: 2026/90 Sayılı Kararı",
+      "ai_summary": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/13 (Siyasi Parti Mali Denetimi), K: 2026/90 Sayılı Kararı yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "f25e5d46d73d529b0cb8e41c8d36bceffb686560c3eda27b2ae91a81a525b96d",
+      "tags": [
+        {
+          "slug": "yargi",
+          "name_tr": "Yargi",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-04T05:50:32.935239"
+    },
+    {
+      "id": "9437aa10-5222-4e2f-8b33-6f4ad6f64f80",
+      "issue_id": "96ef06cc-9cb8-4a3d-a980-02e9a817e3ab",
+      "section": "YARGI BÖLÜMÜ",
+      "type": "ANAYASA MAHKEMESİ KARARLARI",
+      "title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/15 (Siyasi Parti Mali Denetimi), K: 2026/91 Sayılı Kararı",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-16.pdf",
+      "full_text": "ANAYASA MAHKEMESİ KARARI\n4 Aralık 2026 CUMA                              Resmî Gazete                                        Sayı : 33450",
+      "text_extraction_status": "success",
+      "ai_title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/15 (Siyasi Parti Mali Denetimi), K: 2026/91 Sayılı Kararı",
+      "ai_summary": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/15 (Siyasi Parti Mali Denetimi), K: 2026/91 Sayılı Kararı yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "f8a8713f04a3b2a7e0f1cc696b3eadff14153c894f5c2df592a218ab23c2c482",
+      "tags": [
+        {
+          "slug": "enerji",
+          "name_tr": "Enerji",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        },
+        {
+          "slug": "yargi",
+          "name_tr": "Yargi",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-04T05:50:40.755596"
+    },
+    {
+      "id": "5e053c5b-8a8c-41d2-8e16-fbad01c3f34c",
+      "issue_id": "96ef06cc-9cb8-4a3d-a980-02e9a817e3ab",
+      "section": "YARGI BÖLÜMÜ",
+      "type": "ANAYASA MAHKEMESİ KARARLARI",
+      "title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/18 (Siyasi Parti Mali Denetimi), K: 2026/92 Sayılı Kararı",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-17.pdf",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/18 (Siyasi Parti Mali Denetimi), K: 2026/92 Sayılı Kararı",
+      "ai_summary": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/18 (Siyasi Parti Mali Denetimi), K: 2026/92 Sayılı Kararı yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "1b2b2ea1e692c07cedfc3d0dd7bd472365920ad45a82ce9525a5c3e9922e30cb",
+      "tags": [
+        {
+          "slug": "yargi",
+          "name_tr": "Yargi",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-04T05:50:59.121259"
+    },
+    {
+      "id": "fb61f4d1-34d3-48b3-afeb-236b08bfbef2",
+      "issue_id": "96ef06cc-9cb8-4a3d-a980-02e9a817e3ab",
+      "section": "YARGI BÖLÜMÜ",
+      "type": "ANAYASA MAHKEMESİ KARARLARI",
+      "title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/36 (Siyasi Parti Mali Denetimi), K: 2026/93 Sayılı Kararı",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-18.pdf",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/36 (Siyasi Parti Mali Denetimi), K: 2026/93 Sayılı Kararı",
+      "ai_summary": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/36 (Siyasi Parti Mali Denetimi), K: 2026/93 Sayılı Kararı yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "d2602751e3160fc50205d2f2520d944d594121679279255f7df55125ac9295e5",
+      "tags": [
+        {
+          "slug": "yargi",
+          "name_tr": "Yargi",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-04T05:51:19.031646"
+    },
+    {
+      "id": "bf799551-9999-4804-8ca3-f26ea15a1966",
+      "issue_id": "96ef06cc-9cb8-4a3d-a980-02e9a817e3ab",
+      "section": "YARGI BÖLÜMÜ",
+      "type": "ANAYASA MAHKEMESİ KARARLARI",
+      "title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/40 (Siyasi Parti Mali Denetimi), K: 2026/94 Sayılı Kararı",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-19.pdf",
+      "full_text": "ANAYASA MAHKEMESİ KARARI\n4 Aralık 2026 CUMA                              Resmî Gazete                                        Sayı : 33450",
+      "text_extraction_status": "success",
+      "ai_title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/40 (Siyasi Parti Mali Denetimi), K: 2026/94 Sayılı Kararı",
+      "ai_summary": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/40 (Siyasi Parti Mali Denetimi), K: 2026/94 Sayılı Kararı yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "afdf333c17d52712aedb03915645f9ae37383c42130ba0ac81ed05d27ab21850",
+      "tags": [
+        {
+          "slug": "enerji",
+          "name_tr": "Enerji",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        },
+        {
+          "slug": "yargi",
+          "name_tr": "Yargi",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-04T05:51:22.059513"
+    },
+    {
+      "id": "91fce6d3-0b18-45dd-9060-f06bf716bef1",
+      "issue_id": "96ef06cc-9cb8-4a3d-a980-02e9a817e3ab",
+      "section": "YARGI BÖLÜMÜ",
+      "type": "ANAYASA MAHKEMESİ KARARLARI",
+      "title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/48 (Siyasi Parti Mali Denetimi), K: 2026/95 Sayılı Kararı",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-20.pdf",
+      "full_text": "ANAYASA MAHKEMESİ KARARI\n4 Aralık 2026 CUMA                              Resmî Gazete                                        Sayı : 33450",
+      "text_extraction_status": "success",
+      "ai_title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/48 (Siyasi Parti Mali Denetimi), K: 2026/95 Sayılı Kararı",
+      "ai_summary": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/48 (Siyasi Parti Mali Denetimi), K: 2026/95 Sayılı Kararı yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "0a2ac9c27bff23f72df05f4f29fa81cb2992ed3b1b5c0d3e4e40e71a8b63b9af",
+      "tags": [
+        {
+          "slug": "enerji",
+          "name_tr": "Enerji",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        },
+        {
+          "slug": "yargi",
+          "name_tr": "Yargi",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-04T05:51:35.231162"
+    },
+    {
+      "id": "6021058a-6ead-4c97-ba99-afcb3867262e",
+      "issue_id": "96ef06cc-9cb8-4a3d-a980-02e9a817e3ab",
+      "section": "YARGI BÖLÜMÜ",
+      "type": "ANAYASA MAHKEMESİ KARARLARI",
+      "title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/53 (Siyasi Parti Mali Denetimi), K: 2026/96 Sayılı Kararı",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-21.pdf",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/53 (Siyasi Parti Mali Denetimi), K: 2026/96 Sayılı Kararı",
+      "ai_summary": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/53 (Siyasi Parti Mali Denetimi), K: 2026/96 Sayılı Kararı yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "e31e044817830c429e11bd7636fc0d8ad834ee0edf008b87fdf3aa923916ea33",
+      "tags": [
+        {
+          "slug": "yargi",
+          "name_tr": "Yargi",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-04T05:51:36.214118"
+    },
+    {
+      "id": "cb6507ed-6a75-403a-984d-b99c5bd318f8",
+      "issue_id": "96ef06cc-9cb8-4a3d-a980-02e9a817e3ab",
+      "section": "YARGI BÖLÜMÜ",
+      "type": "ANAYASA MAHKEMESİ KARARLARI",
+      "title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/56 (Siyasi Parti Mali Denetimi), K: 2026/97 Sayılı Kararı",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-22.pdf",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/56 (Siyasi Parti Mali Denetimi), K: 2026/97 Sayılı Kararı",
+      "ai_summary": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/56 (Siyasi Parti Mali Denetimi), K: 2026/97 Sayılı Kararı yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "dcc23fe2ee7a22c412659d922dec8519703e48f73a30691ac5a023b99e7a0185",
+      "tags": [
+        {
+          "slug": "yargi",
+          "name_tr": "Yargi",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-04T05:51:36.748568"
+    },
+    {
+      "id": "b76908a4-6701-446c-8fa5-7ee3a17a17c0",
+      "issue_id": "96ef06cc-9cb8-4a3d-a980-02e9a817e3ab",
+      "section": "YARGI BÖLÜMÜ",
+      "type": "ANAYASA MAHKEMESİ KARARLARI",
+      "title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/57 (Siyasi Parti Mali Denetimi), K: 2026/98 Sayılı Kararı",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-23.pdf",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/57 (Siyasi Parti Mali Denetimi), K: 2026/98 Sayılı Kararı",
+      "ai_summary": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/57 (Siyasi Parti Mali Denetimi), K: 2026/98 Sayılı Kararı yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "17d82615e6cfaf050952189e4a60263d0d9b1c527f0cdebf0c40bd4094a3eeb6",
+      "tags": [
+        {
+          "slug": "yargi",
+          "name_tr": "Yargi",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-04T05:51:52.236118"
+    },
+    {
+      "id": "60525f26-45bb-4a43-af8e-e9c6cc0e7bfd",
+      "issue_id": "96ef06cc-9cb8-4a3d-a980-02e9a817e3ab",
+      "section": "YARGI BÖLÜMÜ",
+      "type": "ANAYASA MAHKEMESİ KARARLARI",
+      "title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/60 (Siyasi Parti Mali Denetimi), K: 2026/99 Sayılı Kararı",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-24.pdf",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/60 (Siyasi Parti Mali Denetimi), K: 2026/99 Sayılı Kararı",
+      "ai_summary": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/60 (Siyasi Parti Mali Denetimi), K: 2026/99 Sayılı Kararı yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "4af1f5ba49032215dce6161e66f6146fd768b298929c190606ebae134d405045",
+      "tags": [
+        {
+          "slug": "yargi",
+          "name_tr": "Yargi",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-04T05:52:07.717784"
+    },
+    {
+      "id": "ff544a9f-9cc7-4f8f-934a-a2372324efdc",
+      "issue_id": "96ef06cc-9cb8-4a3d-a980-02e9a817e3ab",
+      "section": "YARGI BÖLÜMÜ",
+      "type": "ANAYASA MAHKEMESİ KARARLARI",
+      "title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/62 (Siyasi Parti Mali Denetimi), K: 2026/100 Sayılı Kararı",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-25.pdf",
+      "full_text": "ANAYASA MAHKEMESİ KARARI\n4 Aralık 2026 CUMA                              Resmî Gazete                                        Sayı : 33450",
+      "text_extraction_status": "success",
+      "ai_title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/62 (Siyasi Parti Mali Denetimi), K: 2026/100 Sayılı Kararı",
+      "ai_summary": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/62 (Siyasi Parti Mali Denetimi), K: 2026/100 Sayılı Kararı yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "318d91cb007c4f65177a95ebae6eec05d570c26faf563f644d896b227122a178",
+      "tags": [
+        {
+          "slug": "enerji",
+          "name_tr": "Enerji",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        },
+        {
+          "slug": "yargi",
+          "name_tr": "Yargi",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-04T05:52:08.300757"
+    },
+    {
+      "id": "604239e9-b1d4-44d1-90f5-997c997ffd3d",
+      "issue_id": "96ef06cc-9cb8-4a3d-a980-02e9a817e3ab",
+      "section": "YARGI BÖLÜMÜ",
+      "type": "ANAYASA MAHKEMESİ KARARLARI",
+      "title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/63 (Siyasi Parti Mali Denetimi), K: 2026/101 Sayılı Kararı",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-26.pdf",
+      "full_text": "ANAYASA MAHKEMESİ KARARI\n4 Aralık 2026 CUMA                              Resmî Gazete                                        Sayı : 33450",
+      "text_extraction_status": "success",
+      "ai_title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/63 (Siyasi Parti Mali Denetimi), K: 2026/101 Sayılı Kararı",
+      "ai_summary": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/63 (Siyasi Parti Mali Denetimi), K: 2026/101 Sayılı Kararı yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "381c35b7cb1666178a7921fde960249decca75d79a821e8128a87909e46084b3",
+      "tags": [
+        {
+          "slug": "enerji",
+          "name_tr": "Enerji",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        },
+        {
+          "slug": "yargi",
+          "name_tr": "Yargi",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-04T05:52:08.822218"
+    },
+    {
+      "id": "c095a815-dcfd-4c78-95ed-4a19f1e2d7a5",
+      "issue_id": "96ef06cc-9cb8-4a3d-a980-02e9a817e3ab",
+      "section": "YARGI BÖLÜMÜ",
+      "type": "ANAYASA MAHKEMESİ KARARLARI",
+      "title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/66 (Siyasi Parti Mali Denetimi), K: 2026/102 Sayılı Kararı",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-27.pdf",
+      "full_text": "ANAYASA MAHKEMESİ KARARI\n4 Aralık 2026 CUMA                              Resmî Gazete                                        Sayı : 33450",
+      "text_extraction_status": "success",
+      "ai_title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/66 (Siyasi Parti Mali Denetimi), K: 2026/102 Sayılı Kararı",
+      "ai_summary": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/66 (Siyasi Parti Mali Denetimi), K: 2026/102 Sayılı Kararı yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "e231c84ed4cb16e8e10372d2306bde75f648499d7e884feb5266e93bc6b5b208",
+      "tags": [
+        {
+          "slug": "enerji",
+          "name_tr": "Enerji",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        },
+        {
+          "slug": "yargi",
+          "name_tr": "Yargi",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-04T05:52:24.603492"
+    },
+    {
+      "id": "5a1ad3ed-de05-42ef-a419-f7ba0cf39500",
+      "issue_id": "96ef06cc-9cb8-4a3d-a980-02e9a817e3ab",
+      "section": "YARGI BÖLÜMÜ",
+      "type": "ANAYASA MAHKEMESİ KARARLARI",
+      "title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/82 (Siyasi Parti Mali Denetimi), K: 2026/103 Sayılı Kararı",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-28.pdf",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/82 (Siyasi Parti Mali Denetimi), K: 2026/103 Sayılı Kararı",
+      "ai_summary": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/82 (Siyasi Parti Mali Denetimi), K: 2026/103 Sayılı Kararı yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "aef7957613fcb3776b2bd5805f0636b7b1b06223e33858f76d8199154d20ef5d",
+      "tags": [
+        {
+          "slug": "yargi",
+          "name_tr": "Yargi",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-04T05:52:25.134720"
+    },
+    {
+      "id": "b00853c5-e69c-4c40-b85b-5f675ff0396c",
+      "issue_id": "96ef06cc-9cb8-4a3d-a980-02e9a817e3ab",
+      "section": "YARGI BÖLÜMÜ",
+      "type": "ANAYASA MAHKEMESİ KARARLARI",
+      "title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/90 (Siyasi Parti Mali Denetimi), K: 2026/104 Sayılı Kararı",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-29.pdf",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/90 (Siyasi Parti Mali Denetimi), K: 2026/104 Sayılı Kararı",
+      "ai_summary": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/90 (Siyasi Parti Mali Denetimi), K: 2026/104 Sayılı Kararı yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "5a1348e5f1bc9ba2bae77e6a203ed8f36d6ae13ef8edb7ad1a306ff8539341fa",
+      "tags": [
+        {
+          "slug": "yargi",
+          "name_tr": "Yargi",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-04T05:52:31.853670"
+    },
+    {
+      "id": "b05bfc09-ce42-477a-a10c-a364ddc85849",
+      "issue_id": "96ef06cc-9cb8-4a3d-a980-02e9a817e3ab",
+      "section": "YARGI BÖLÜMÜ",
+      "type": "ANAYASA MAHKEMESİ KARARLARI",
+      "title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/103 (Siyasi Parti Mali Denetimi), K: 2026/105 Sayılı Kararı",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-30.pdf",
+      "full_text": "ANAYASA MAHKEMESİ KARARI\n4 Aralık 2026 CUMA                              Resmî Gazete                                        Sayı : 33450",
+      "text_extraction_status": "success",
+      "ai_title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/103 (Siyasi Parti Mali Denetimi), K: 2026/105 Sayılı Kararı",
+      "ai_summary": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/103 (Siyasi Parti Mali Denetimi), K: 2026/105 Sayılı Kararı yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "34aa61215fa249e8d3226673b535bf8b55dd6caff10ca4b23468f64c715f4c25",
+      "tags": [
+        {
+          "slug": "enerji",
+          "name_tr": "Enerji",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        },
+        {
+          "slug": "yargi",
+          "name_tr": "Yargi",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-04T05:52:32.396374"
+    },
+    {
+      "id": "96d9f32f-bc3a-4886-a47d-a65b176741a1",
+      "issue_id": "96ef06cc-9cb8-4a3d-a980-02e9a817e3ab",
+      "section": "YARGI BÖLÜMÜ",
+      "type": "ANAYASA MAHKEMESİ KARARLARI",
+      "title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2023/82 (Siyasi Parti Mali Denetimi), K: 2026/106 Sayılı Kararı",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-31.pdf",
+      "full_text": "ANAYASA MAHKEMESİ KARARI\n4 Aralık 2026 CUMA                              Resmî Gazete                                        Sayı : 33450",
+      "text_extraction_status": "success",
+      "ai_title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2023/82 (Siyasi Parti Mali Denetimi), K: 2026/106 Sayılı Kararı",
+      "ai_summary": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2023/82 (Siyasi Parti Mali Denetimi), K: 2026/106 Sayılı Kararı yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "22d9119728f80e081a11c4461e4f5d06bbde34bead5bd52d32510750a22bc79f",
+      "tags": [
+        {
+          "slug": "enerji",
+          "name_tr": "Enerji",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        },
+        {
+          "slug": "yargi",
+          "name_tr": "Yargi",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-04T05:52:47.700892"
+    },
+    {
+      "id": "8715ae30-177e-459e-aee6-66b883617184",
+      "issue_id": "96ef06cc-9cb8-4a3d-a980-02e9a817e3ab",
+      "section": "YARGI BÖLÜMÜ",
+      "type": "ANAYASA MAHKEMESİ KARARLARI",
+      "title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/102 (Siyasi Parti Mali Denetimi), K: 2026/107 Sayılı Kararı",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-32.pdf",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/102 (Siyasi Parti Mali Denetimi), K: 2026/107 Sayılı Kararı",
+      "ai_summary": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/102 (Siyasi Parti Mali Denetimi), K: 2026/107 Sayılı Kararı yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "aa5599f168fe926f0945876b3f4b0481b31dd4cf1c5d42fed0b636f772511f0d",
+      "tags": [
+        {
+          "slug": "yargi",
+          "name_tr": "Yargi",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-04T05:53:03.037679"
+    },
+    {
+      "id": "72add4f9-a4c5-49c0-95c2-cb9c6fc3133e",
+      "issue_id": "96ef06cc-9cb8-4a3d-a980-02e9a817e3ab",
+      "section": "YARGI BÖLÜMÜ",
+      "type": "ANAYASA MAHKEMESİ KARARLARI",
+      "title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2023/35 (Siyasi Parti Mali Denetimi), K: 2026/108 Sayılı Kararı",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-33.pdf",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2023/35 (Siyasi Parti Mali Denetimi), K: 2026/108 Sayılı Kararı",
+      "ai_summary": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2023/35 (Siyasi Parti Mali Denetimi), K: 2026/108 Sayılı Kararı yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "1f7ec57851b1ea61ee934db4bbc0438ed233ea648fe8b2a8069a6c4a9aeb26a5",
+      "tags": [
+        {
+          "slug": "yargi",
+          "name_tr": "Yargi",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-04T05:53:03.635970"
+    },
+    {
+      "id": "52aba43b-9e65-469d-b789-e1478b65dbff",
+      "issue_id": "96ef06cc-9cb8-4a3d-a980-02e9a817e3ab",
+      "section": "YARGI BÖLÜMÜ",
+      "type": "ANAYASA MAHKEMESİ KARARLARI",
+      "title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/38 (Siyasi Parti Mali Denetimi), K: 2026/109 Sayılı Kararı",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-34.pdf",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/38 (Siyasi Parti Mali Denetimi), K: 2026/109 Sayılı Kararı",
+      "ai_summary": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/38 (Siyasi Parti Mali Denetimi), K: 2026/109 Sayılı Kararı yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "0f4940deaf86aedd86ab94cd358eb343fd0c766457d5a6b5bf9198c0d1b9bfbd",
+      "tags": [
+        {
+          "slug": "yargi",
+          "name_tr": "Yargi",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-04T05:53:04.704784"
+    },
+    {
+      "id": "e4378f9b-56b1-4127-8ba3-64639c820d6c",
+      "issue_id": "96ef06cc-9cb8-4a3d-a980-02e9a817e3ab",
+      "section": "İLÂN BÖLÜMÜ",
+      "type": "GENEL",
+      "title": "a - Artırma, Eksiltme ve İhale İlânları",
+      "source_url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261204-3.htm",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "a - Artırma, Eksiltme ve İhale İlânları",
+      "ai_summary": "İLÂN BÖLÜMÜ kapsamında yayımlanan resmî bilgilendirme ve ilan metnidir.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 1,
+      "content_hash": "2c2e194656c52931862e304556b559746073aed853379af99b2cb1f21bfc5a7f",
+      "tags": [],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-04T05:53:20.152472"
+    },
+    {
+      "id": "72feb1e2-319a-4a62-8537-c985f8587c84",
+      "issue_id": "96ef06cc-9cb8-4a3d-a980-02e9a817e3ab",
+      "section": "İLÂN BÖLÜMÜ",
+      "type": "GENEL",
+      "title": "b - Çeşitli İlânlar",
+      "source_url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261204-4.htm",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "b - Çeşitli İlânlar",
+      "ai_summary": "İLÂN BÖLÜMÜ kapsamında yayımlanan resmî bilgilendirme ve ilan metnidir.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 1,
+      "content_hash": "f7e21dfead15c67e8e29573cd704d923e9b52542ad420f09706a1b007552dde3",
+      "tags": [],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-04T05:53:20.152531"
+    },
+    {
+      "id": "fced3929-4b35-4f1e-adcc-157fc6461bc0",
+      "issue_id": "96ef06cc-9cb8-4a3d-a980-02e9a817e3ab",
+      "section": "İLÂN BÖLÜMÜ",
+      "type": "GENEL",
+      "title": "T.C. Merkez Bankasınca Belirlenen Döviz Kurları ve Devlet İç Borçlanma Senetlerinin Günlük Değerleri",
+      "source_url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261204-5.htm",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "T.C. Merkez Bankasınca Belirlenen Döviz Kurları ve Devlet İç Borçlanma Senetlerinin Günlük Değerleri",
+      "ai_summary": "T.C. Merkez Bankasınca Belirlenen Döviz Kurları ve Devlet İç Borçlanma Senetlerinin Günlük Değerleri yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "210e21f8cda937e1761ad8cb32f8b40dd62b66d6e57a85f4fc54d66bcfc32bae",
+      "tags": [
+        {
+          "slug": "finans",
+          "name_tr": "Finans",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-04T05:53:20.152568"
+    }
+  ],
+  "fetched_at": "2026-12-04T05:47:22.556446",
+  "cdn_generated_at": "2026-12-04T05:53:20.722767Z"
+}
