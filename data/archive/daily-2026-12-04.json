@@ -1,118 +1,940 @@
 {
-  "id": "a3f03a29-3964-4491-a1fd-32f7f1a0f2b9",
+  "id": "313c31a9-7b15-4342-8f2a-4a0b0229b477",
   "date": "2026-12-04",
-  "number": 32700,
+  "number": 33450,
   "is_duplicate": false,
-  "source_url": "https://www.resmigazete.gov.tr/04.12.2026",
-  "item_count": 3,
+  "source_url": "https://www.resmigazete.gov.tr",
+  "item_count": 37,
   "items": [
     {
-      "id": "68e77069-528e-4117-bf77-9fcc0585c13b",
-      "issue_id": "a3f03a29-3964-4491-a1fd-32f7f1a0f2b9",
+      "id": "09877825-7950-40cf-ae6d-9b7d339e1911",
+      "issue_id": "313c31a9-7b15-4342-8f2a-4a0b0229b477",
       "section": "YÜRÜTME VE İDARE BÖLÜMÜ",
-      "type": "Tebliğ",
-      "title": "Katma Değer Vergisi Genel Uygulama Tebliğinde Değişiklik Yapılmasına Dair Tebliğ (Seri No: 52)",
-      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261020-1.htm",
-      "full_text": "MADDE 1 – Katma Değer Vergisi beyanname verme süresi takip eden ayın 26 ncı gününden 28 inci gününe uzatılmıştır.\nMADDE 2 – Bu Tebliğ yayımı tarihinde yürürlüğe girer.",
-      "text_extraction_status": "success",
-      "ai_title": "KDV Beyanname Verme Süreleri 2 Gün Uzatıldı",
-      "ai_summary": "Katma Değer Vergisi beyannamelerinin verilme süresi takip eden ayın 26'sından 28'inci gününe kadar uzatıldı. Mali müşavir ve KDV mükelleflerinin iş yükünü hafifletmektedir.",
-      "diff_summary": {
-        "has_diff": true,
-        "old_rule": "Beyanname süresi: Takip eden ayın 26. günü",
-        "new_rule": "Beyanname süresi: Takip eden ayın 28. günü",
-        "comparison_text": "Eski: Takip eden ayın 26. günü -> Yeni: Takip eden ayın 28. günü (+2 gün ilave süre)"
-      },
-      "effective_date": "2026-12-04",
-      "importance": 5,
-      "content_hash": "sample_hash_kdv_52",
-      "tags": [
-        {
-          "slug": "vergi",
-          "name_tr": "Vergi",
-          "confidence": 1.0,
-          "reason": null
-        },
-        {
-          "slug": "esnaf",
-          "name_tr": "Esnaf / KOBİ",
-          "confidence": 0.9,
-          "reason": null
-        }
-      ],
-      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
-      "created_at": "2026-12-04T10:34:26.834776"
-    },
-    {
-      "id": "5c06a3ef-3238-4273-a9be-9282573eb7b8",
-      "issue_id": "a3f03a29-3964-4491-a1fd-32f7f1a0f2b9",
-      "section": "YÜRÜTME VE İDARE BÖLÜMÜ",
-      "type": "Yönetmelik",
-      "title": "Sosyal Sigorta İşlemleri Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
-      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261020-2.htm",
-      "full_text": "MADDE 1 – İşyeri bildirgesi verme süresi 15 günden 30 güne çıkarılmıştır.\nMADDE 2 – Bu Yönetmelik 01.11.2026 tarihinde yürürlüğe girer.",
-      "text_extraction_status": "success",
-      "ai_title": "İşyeri Bildirgesi Verme Süresi 30 Güne Çıkarıldı",
-      "ai_summary": "İşverenlerin SGK işyeri bildirgesi verme yükümlülüğü süresi 15 günden 30 güne yükseltildi. İdari para cezası riskini azaltmaktadır.",
-      "diff_summary": {
-        "has_diff": true,
-        "old_rule": "İşyeri bildirim süresi: 15 gün",
-        "new_rule": "İşyeri bildirim süresi: 30 gün",
-        "comparison_text": "Eski: 15 gün içinde bildirim -> Yeni: 30 gün içinde bildirim"
-      },
-      "effective_date": "2026-01-01",
-      "importance": 4,
-      "content_hash": "sample_hash_sgk_yonetmelik",
-      "tags": [
-        {
-          "slug": "sgk",
-          "name_tr": "SGK & Sosyal Güvenlik",
-          "confidence": 1.0,
-          "reason": null
-        },
-        {
-          "slug": "is_hukuku",
-          "name_tr": "İş Hukuku",
-          "confidence": 0.85,
-          "reason": null
-        }
-      ],
-      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
-      "created_at": "2026-12-04T10:34:26.834799"
-    },
-    {
-      "id": "b056392f-cf69-4d80-9381-6f822b7f5a8b",
-      "issue_id": "a3f03a29-3964-4491-a1fd-32f7f1a0f2b9",
-      "section": "İLAN BÖLÜMÜ",
-      "type": "İhale İlanı",
-      "title": "Devlet Su İşleri Genel Müdürlüğü Tarafından Yapılacak Gölet İnşaatı İhalesi",
-      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261020-3.htm",
-      "full_text": "Devlet Su İşleri Genel Müdürlüğü açık ihale usulü ile gölet yapım işi yaptıracaktır.",
-      "text_extraction_status": "success",
-      "ai_title": "DSİ Gölet İnşaatı Açık İhale İlanı",
-      "ai_summary": "DSİ açık ihale usulü ile gölet yapımı gerçekleştirecektir. Teklifler EKAP üzerinden verilecektir.",
+      "type": "ATAMA KARARLARI",
+      "title": "Hâkimler ve Savcılar Kuruluna Ait Atama Kararları",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-1.pdf",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "Hâkimler ve Savcılar Kuruluna Ait Atama Kararları",
+      "ai_summary": "YÜRÜTME VE İDARE BÖLÜMÜ kapsamında yayımlanan resmî bilgilendirme ve ilan metnidir.",
       "diff_summary": null,
       "effective_date": null,
-      "importance": 2,
-      "content_hash": "sample_hash_dsi_ihale",
+      "importance": 1,
+      "content_hash": "f35cf83226677ab9080f8a53ef4294f8056ea248801ed06e87063cd08efd4098",
+      "tags": [],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-04T14:19:13.944169"
+    },
+    {
+      "id": "9209a567-0155-439d-9967-038005b15000",
+      "issue_id": "313c31a9-7b15-4342-8f2a-4a0b0229b477",
+      "section": "YÜRÜTME VE İDARE BÖLÜMÜ",
+      "type": "HÂKİMLER VE SAVCILAR KURULU KARARLARI",
+      "title": "Hâkimler ve Savcılar Kurulu Genel Kurulunun 02/12/2026 Tarihli ve 1715 Sayılı Kararı",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-2.pdf",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "Hâkimler ve Savcılar Kurulu Genel Kurulunun 02/12/2026 Tarihli ve 1715 Sayılı Kararı",
+      "ai_summary": "Hâkimler ve Savcılar Kurulu Genel Kurulunun 02/12/2026 Tarihli ve 1715 Sayılı Kararı yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "75f66a7a2afa5fa8bd6f9ce99783c5a35a72c1a4e2aeb2cf6f539d2d9a88a7c3",
       "tags": [
         {
-          "slug": "ihale",
-          "name_tr": "İhale & Kamu Alımları",
+          "slug": "ticaret",
+          "name_tr": "Ticaret",
           "confidence": 1.0,
-          "reason": null
-        },
-        {
-          "slug": "insaat",
-          "name_tr": "İnşaat & Gayrimenkul",
-          "confidence": 0.9,
-          "reason": null
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
         }
       ],
       "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
-      "created_at": "2026-12-04T10:34:26.834815"
+      "created_at": "2026-12-04T14:19:13.944714"
+    },
+    {
+      "id": "ac8ac9f6-7517-4318-b7e6-5f7852edd127",
+      "issue_id": "313c31a9-7b15-4342-8f2a-4a0b0229b477",
+      "section": "YÜRÜTME VE İDARE BÖLÜMÜ",
+      "type": "HÂKİMLER VE SAVCILAR KURULU KARARLARI",
+      "title": "Hâkimler ve Savcılar Kurulu Genel Kurulunun 02/12/2026 Tarihli ve 1716 Sayılı Kararı",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-3.pdf",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "Hâkimler ve Savcılar Kurulu Genel Kurulunun 02/12/2026 Tarihli ve 1716 Sayılı Kararı",
+      "ai_summary": "Hâkimler ve Savcılar Kurulu Genel Kurulunun 02/12/2026 Tarihli ve 1716 Sayılı Kararı yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "3d88ab8a1b49fcbb0ab27396e5ba205b40c4147046bbab804fd56c4949ea92ab",
+      "tags": [
+        {
+          "slug": "ticaret",
+          "name_tr": "Ticaret",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-04T14:19:29.254485"
+    },
+    {
+      "id": "34c12e27-1778-4b80-be2e-712cb8c094b9",
+      "issue_id": "313c31a9-7b15-4342-8f2a-4a0b0229b477",
+      "section": "YÜRÜTME VE İDARE BÖLÜMÜ",
+      "type": "YÖNETMELİKLER",
+      "title": "Hayvanların Nakilleri Sırasında Refahı ve Korunması Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-4.htm",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "Hayvanların Nakilleri Sırasında Refahı ve Korunması Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+      "ai_summary": "Hayvanların Nakilleri Sırasında Refahı ve Korunması Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": {
+        "has_diff": true,
+        "old_rule": "Önceki Yönetmelik Hükmü",
+        "new_rule": "Güncellenen Yeni Hüküm",
+        "comparison_text": "Yönetmelik/Tebliğ hükümlerinde değişiklik yapılmıştır."
+      },
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "f1d2a2ae8fe5d9d7438e03a7e5bbf3ef92d0e54a2789d608208f41e3dc91639f",
+      "tags": [],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-04T14:19:44.568199"
+    },
+    {
+      "id": "113be19c-038d-40b1-ac78-8fe69b649dd8",
+      "issue_id": "313c31a9-7b15-4342-8f2a-4a0b0229b477",
+      "section": "YÜRÜTME VE İDARE BÖLÜMÜ",
+      "type": "YÖNETMELİKLER",
+      "title": "Sonradan Kontrol ve Riskli İşlemlerin Kontrolü Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-5.htm",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "Sonradan Kontrol ve Riskli İşlemlerin Kontrolü Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+      "ai_summary": "Sonradan Kontrol ve Riskli İşlemlerin Kontrolü Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": {
+        "has_diff": true,
+        "old_rule": "Önceki Yönetmelik Hükmü",
+        "new_rule": "Güncellenen Yeni Hüküm",
+        "comparison_text": "Yönetmelik/Tebliğ hükümlerinde değişiklik yapılmıştır."
+      },
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "70dcdb852abb6c6ae0bd3b1097350c0353f90bbe8198e28013cd376ef3ef698b",
+      "tags": [],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-04T14:19:59.889319"
+    },
+    {
+      "id": "dbb755c1-140f-43df-84a4-136658c55dd2",
+      "issue_id": "313c31a9-7b15-4342-8f2a-4a0b0229b477",
+      "section": "YÜRÜTME VE İDARE BÖLÜMÜ",
+      "type": "YÖNETMELİKLER",
+      "title": "Toplu Konut İdaresi Başkanlığı Sosyal Konutların Süreli Tahsisi ve Yönetimi Hakkında Yönetmelik",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-6.htm",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "Toplu Konut İdaresi Başkanlığı Sosyal Konutların Süreli Tahsisi ve Yönetimi Hakkında Yönetmelik",
+      "ai_summary": "Toplu Konut İdaresi Başkanlığı Sosyal Konutların Süreli Tahsisi ve Yönetimi Hakkında Yönetmelik yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "d8d683b754689a271cd6401d6b405cd8cabab991153f67c81ff5ec02a9956626",
+      "tags": [
+        {
+          "slug": "enerji",
+          "name_tr": "Enerji",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-04T14:20:00.771746"
+    },
+    {
+      "id": "3a096285-f66a-41a3-9dc2-83c81c4e4aa1",
+      "issue_id": "313c31a9-7b15-4342-8f2a-4a0b0229b477",
+      "section": "YÜRÜTME VE İDARE BÖLÜMÜ",
+      "type": "YÖNETMELİKLER",
+      "title": "Orman Kanununun 18 inci Maddesinin Uygulanması Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-7.htm",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "Orman Kanununun 18 inci Maddesinin Uygulanması Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
+      "ai_summary": "Orman Kanununun 18 inci Maddesinin Uygulanması Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": {
+        "has_diff": true,
+        "old_rule": "Önceki Yönetmelik Hükmü",
+        "new_rule": "Güncellenen Yeni Hüküm",
+        "comparison_text": "Yönetmelik/Tebliğ hükümlerinde değişiklik yapılmıştır."
+      },
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "e3cc9588d51c4801f732f973f604cf5ce5b82b3d9aa2117e79ee8db497876466",
+      "tags": [],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-04T14:20:16.070827"
+    },
+    {
+      "id": "bf774624-df94-4f2f-8a13-f2a1d9311a2d",
+      "issue_id": "313c31a9-7b15-4342-8f2a-4a0b0229b477",
+      "section": "YÜRÜTME VE İDARE BÖLÜMÜ",
+      "type": "KURUL KARARLARI",
+      "title": "Enerji Piyasası Düzenleme Kurulunun 03/12/2026 Tarihli ve 15089, 15090, 15091, 15092 ve 15093 Sayılı Kararları",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-8.pdf",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "Enerji Piyasası Düzenleme Kurulunun 03/12/2026 Tarihli ve 15089, 15090, 15091, 15092 ve 15093 Sayılı Kararları",
+      "ai_summary": "Enerji Piyasası Düzenleme Kurulunun 03/12/2026 Tarihli ve 15089, 15090, 15091, 15092 ve 15093 Sayılı Kararları yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "3d36e3e1bb6a8d84088dac6188e3d13e64502f138a2eadcc047a637c776a11e5",
+      "tags": [],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-04T14:20:31.371538"
+    },
+    {
+      "id": "8ff168b7-9ed4-49d6-a550-cf395d653800",
+      "issue_id": "313c31a9-7b15-4342-8f2a-4a0b0229b477",
+      "section": "YARGI BÖLÜMÜ",
+      "type": "ANAYASA MAHKEMESİ KARARLARI",
+      "title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2023/42 (Siyasi Parti Mali Denetimi), K: 2026/84 Sayılı Kararı",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-9.pdf",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2023/42 (Siyasi Parti Mali Denetimi), K: 2026/84 Sayılı Kararı",
+      "ai_summary": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2023/42 (Siyasi Parti Mali Denetimi), K: 2026/84 Sayılı Kararı yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "f8f25c1d4c9d256c1e0783fe81d0c4c9d0ae403f12883fb4ad37d807d4e46464",
+      "tags": [
+        {
+          "slug": "yargi",
+          "name_tr": "Yargi",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-04T14:20:46.668427"
+    },
+    {
+      "id": "97a33203-3610-4acf-aa11-07efc19bd578",
+      "issue_id": "313c31a9-7b15-4342-8f2a-4a0b0229b477",
+      "section": "YARGI BÖLÜMÜ",
+      "type": "ANAYASA MAHKEMESİ KARARLARI",
+      "title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2023/55 (Siyasi Parti Mali Denetimi), K: 2026/85 Sayılı Kararı",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-10.pdf",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2023/55 (Siyasi Parti Mali Denetimi), K: 2026/85 Sayılı Kararı",
+      "ai_summary": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2023/55 (Siyasi Parti Mali Denetimi), K: 2026/85 Sayılı Kararı yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "6c2dc67ffa37ec6b0cf0961677e5a22de4d0035031ce5c2a04cd0497dd499106",
+      "tags": [
+        {
+          "slug": "yargi",
+          "name_tr": "Yargi",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-04T14:21:01.967695"
+    },
+    {
+      "id": "2050799a-3d5d-45e6-a205-a2c891652619",
+      "issue_id": "313c31a9-7b15-4342-8f2a-4a0b0229b477",
+      "section": "YARGI BÖLÜMÜ",
+      "type": "ANAYASA MAHKEMESİ KARARLARI",
+      "title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/51 (Siyasi Parti Mali Denetimi), K: 2026/86 Sayılı Kararı",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-11.pdf",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/51 (Siyasi Parti Mali Denetimi), K: 2026/86 Sayılı Kararı",
+      "ai_summary": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/51 (Siyasi Parti Mali Denetimi), K: 2026/86 Sayılı Kararı yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "c6d976c3b275962d42ba24f36c29f933b32919a7f0517d7b8fa999fb177caab2",
+      "tags": [
+        {
+          "slug": "yargi",
+          "name_tr": "Yargi",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-04T14:21:03.651503"
+    },
+    {
+      "id": "0b4f4433-904e-431d-a79d-5d5b8c990252",
+      "issue_id": "313c31a9-7b15-4342-8f2a-4a0b0229b477",
+      "section": "YARGI BÖLÜMÜ",
+      "type": "ANAYASA MAHKEMESİ KARARLARI",
+      "title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2023/67 (Siyasi Parti Mali Denetimi), K: 2026/87 Sayılı Kararı",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-12.pdf",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2023/67 (Siyasi Parti Mali Denetimi), K: 2026/87 Sayılı Kararı",
+      "ai_summary": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2023/67 (Siyasi Parti Mali Denetimi), K: 2026/87 Sayılı Kararı yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "0fbbbb31a31ee3e8d88a09ba557083575c798c85cc733eacc04f132e216cfb28",
+      "tags": [
+        {
+          "slug": "yargi",
+          "name_tr": "Yargi",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-04T14:21:18.918479"
+    },
+    {
+      "id": "8e4cf743-b166-4975-ae71-f0ce7be463df",
+      "issue_id": "313c31a9-7b15-4342-8f2a-4a0b0229b477",
+      "section": "YARGI BÖLÜMÜ",
+      "type": "ANAYASA MAHKEMESİ KARARLARI",
+      "title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/6 (Siyasi Parti Mali Denetimi), K: 2026/88 Sayılı Kararı",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-13.pdf",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/6 (Siyasi Parti Mali Denetimi), K: 2026/88 Sayılı Kararı",
+      "ai_summary": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/6 (Siyasi Parti Mali Denetimi), K: 2026/88 Sayılı Kararı yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "4a1710552912496168d6cb6ff4c182c180190bb6b8a19e7f5dc012718c0eda0e",
+      "tags": [
+        {
+          "slug": "yargi",
+          "name_tr": "Yargi",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-04T14:21:34.235633"
+    },
+    {
+      "id": "68e5d004-6cd8-44bd-9c4a-03c21eeb7ad8",
+      "issue_id": "313c31a9-7b15-4342-8f2a-4a0b0229b477",
+      "section": "YARGI BÖLÜMÜ",
+      "type": "ANAYASA MAHKEMESİ KARARLARI",
+      "title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/8 (Siyasi Parti Mali Denetimi), K: 2026/89 Sayılı Kararı",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-14.pdf",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/8 (Siyasi Parti Mali Denetimi), K: 2026/89 Sayılı Kararı",
+      "ai_summary": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/8 (Siyasi Parti Mali Denetimi), K: 2026/89 Sayılı Kararı yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "447029034f7fd29325b2ce7344d1fda06d5970ca29e06e3fa7efcd7d0c9cfe9f",
+      "tags": [
+        {
+          "slug": "yargi",
+          "name_tr": "Yargi",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-04T14:21:49.542643"
+    },
+    {
+      "id": "f3e79be5-57c2-402d-8518-6634784e22f2",
+      "issue_id": "313c31a9-7b15-4342-8f2a-4a0b0229b477",
+      "section": "YARGI BÖLÜMÜ",
+      "type": "ANAYASA MAHKEMESİ KARARLARI",
+      "title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/13 (Siyasi Parti Mali Denetimi), K: 2026/90 Sayılı Kararı",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-15.pdf",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/13 (Siyasi Parti Mali Denetimi), K: 2026/90 Sayılı Kararı",
+      "ai_summary": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/13 (Siyasi Parti Mali Denetimi), K: 2026/90 Sayılı Kararı yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "f25e5d46d73d529b0cb8e41c8d36bceffb686560c3eda27b2ae91a81a525b96d",
+      "tags": [
+        {
+          "slug": "yargi",
+          "name_tr": "Yargi",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-04T14:21:54.700452"
+    },
+    {
+      "id": "3db61cdd-96e8-4843-a214-775b7521029f",
+      "issue_id": "313c31a9-7b15-4342-8f2a-4a0b0229b477",
+      "section": "YARGI BÖLÜMÜ",
+      "type": "ANAYASA MAHKEMESİ KARARLARI",
+      "title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/15 (Siyasi Parti Mali Denetimi), K: 2026/91 Sayılı Kararı",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-16.pdf",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/15 (Siyasi Parti Mali Denetimi), K: 2026/91 Sayılı Kararı",
+      "ai_summary": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/15 (Siyasi Parti Mali Denetimi), K: 2026/91 Sayılı Kararı yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "f8a8713f04a3b2a7e0f1cc696b3eadff14153c894f5c2df592a218ab23c2c482",
+      "tags": [
+        {
+          "slug": "yargi",
+          "name_tr": "Yargi",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-04T14:22:02.397798"
+    },
+    {
+      "id": "27b33796-389c-4293-8273-55ed3cea7fab",
+      "issue_id": "313c31a9-7b15-4342-8f2a-4a0b0229b477",
+      "section": "YARGI BÖLÜMÜ",
+      "type": "ANAYASA MAHKEMESİ KARARLARI",
+      "title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/18 (Siyasi Parti Mali Denetimi), K: 2026/92 Sayılı Kararı",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-17.pdf",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/18 (Siyasi Parti Mali Denetimi), K: 2026/92 Sayılı Kararı",
+      "ai_summary": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/18 (Siyasi Parti Mali Denetimi), K: 2026/92 Sayılı Kararı yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "1b2b2ea1e692c07cedfc3d0dd7bd472365920ad45a82ce9525a5c3e9922e30cb",
+      "tags": [
+        {
+          "slug": "yargi",
+          "name_tr": "Yargi",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-04T14:22:32.595409"
+    },
+    {
+      "id": "67c67b4c-6259-4739-a303-12cbd0ebfb6c",
+      "issue_id": "313c31a9-7b15-4342-8f2a-4a0b0229b477",
+      "section": "YARGI BÖLÜMÜ",
+      "type": "ANAYASA MAHKEMESİ KARARLARI",
+      "title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/36 (Siyasi Parti Mali Denetimi), K: 2026/93 Sayılı Kararı",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-18.pdf",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/36 (Siyasi Parti Mali Denetimi), K: 2026/93 Sayılı Kararı",
+      "ai_summary": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/36 (Siyasi Parti Mali Denetimi), K: 2026/93 Sayılı Kararı yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "d2602751e3160fc50205d2f2520d944d594121679279255f7df55125ac9295e5",
+      "tags": [
+        {
+          "slug": "yargi",
+          "name_tr": "Yargi",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-04T14:23:02.778369"
+    },
+    {
+      "id": "5df643c5-cbe3-4a31-a057-55a86f36543b",
+      "issue_id": "313c31a9-7b15-4342-8f2a-4a0b0229b477",
+      "section": "YARGI BÖLÜMÜ",
+      "type": "ANAYASA MAHKEMESİ KARARLARI",
+      "title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/40 (Siyasi Parti Mali Denetimi), K: 2026/94 Sayılı Kararı",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-19.pdf",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/40 (Siyasi Parti Mali Denetimi), K: 2026/94 Sayılı Kararı",
+      "ai_summary": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/40 (Siyasi Parti Mali Denetimi), K: 2026/94 Sayılı Kararı yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "afdf333c17d52712aedb03915645f9ae37383c42130ba0ac81ed05d27ab21850",
+      "tags": [
+        {
+          "slug": "yargi",
+          "name_tr": "Yargi",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-04T14:23:29.643809"
+    },
+    {
+      "id": "c14ccc02-ddc2-4085-ba69-7f8e6e2edd2b",
+      "issue_id": "313c31a9-7b15-4342-8f2a-4a0b0229b477",
+      "section": "YARGI BÖLÜMÜ",
+      "type": "ANAYASA MAHKEMESİ KARARLARI",
+      "title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/48 (Siyasi Parti Mali Denetimi), K: 2026/95 Sayılı Kararı",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-20.pdf",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/48 (Siyasi Parti Mali Denetimi), K: 2026/95 Sayılı Kararı",
+      "ai_summary": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/48 (Siyasi Parti Mali Denetimi), K: 2026/95 Sayılı Kararı yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "0a2ac9c27bff23f72df05f4f29fa81cb2992ed3b1b5c0d3e4e40e71a8b63b9af",
+      "tags": [
+        {
+          "slug": "yargi",
+          "name_tr": "Yargi",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-04T14:23:44.913801"
+    },
+    {
+      "id": "56cf7da4-bfea-4e55-b007-3f61d0c758e0",
+      "issue_id": "313c31a9-7b15-4342-8f2a-4a0b0229b477",
+      "section": "YARGI BÖLÜMÜ",
+      "type": "ANAYASA MAHKEMESİ KARARLARI",
+      "title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/53 (Siyasi Parti Mali Denetimi), K: 2026/96 Sayılı Kararı",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-21.pdf",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/53 (Siyasi Parti Mali Denetimi), K: 2026/96 Sayılı Kararı",
+      "ai_summary": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/53 (Siyasi Parti Mali Denetimi), K: 2026/96 Sayılı Kararı yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "e31e044817830c429e11bd7636fc0d8ad834ee0edf008b87fdf3aa923916ea33",
+      "tags": [
+        {
+          "slug": "yargi",
+          "name_tr": "Yargi",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-04T14:23:47.608502"
+    },
+    {
+      "id": "c8ef0c27-833e-4826-9df4-f956acad7faf",
+      "issue_id": "313c31a9-7b15-4342-8f2a-4a0b0229b477",
+      "section": "YARGI BÖLÜMÜ",
+      "type": "ANAYASA MAHKEMESİ KARARLARI",
+      "title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/56 (Siyasi Parti Mali Denetimi), K: 2026/97 Sayılı Kararı",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-22.pdf",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/56 (Siyasi Parti Mali Denetimi), K: 2026/97 Sayılı Kararı",
+      "ai_summary": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/56 (Siyasi Parti Mali Denetimi), K: 2026/97 Sayılı Kararı yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "dcc23fe2ee7a22c412659d922dec8519703e48f73a30691ac5a023b99e7a0185",
+      "tags": [
+        {
+          "slug": "yargi",
+          "name_tr": "Yargi",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-04T14:23:47.903197"
+    },
+    {
+      "id": "ac03a35e-e4d1-40e9-af8a-900fe89f243f",
+      "issue_id": "313c31a9-7b15-4342-8f2a-4a0b0229b477",
+      "section": "YARGI BÖLÜMÜ",
+      "type": "ANAYASA MAHKEMESİ KARARLARI",
+      "title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/57 (Siyasi Parti Mali Denetimi), K: 2026/98 Sayılı Kararı",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-23.pdf",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/57 (Siyasi Parti Mali Denetimi), K: 2026/98 Sayılı Kararı",
+      "ai_summary": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/57 (Siyasi Parti Mali Denetimi), K: 2026/98 Sayılı Kararı yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "17d82615e6cfaf050952189e4a60263d0d9b1c527f0cdebf0c40bd4094a3eeb6",
+      "tags": [
+        {
+          "slug": "yargi",
+          "name_tr": "Yargi",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-04T14:24:03.230755"
+    },
+    {
+      "id": "d44fedb1-3280-4dba-9ab8-4e4f659ae7f9",
+      "issue_id": "313c31a9-7b15-4342-8f2a-4a0b0229b477",
+      "section": "YARGI BÖLÜMÜ",
+      "type": "ANAYASA MAHKEMESİ KARARLARI",
+      "title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/60 (Siyasi Parti Mali Denetimi), K: 2026/99 Sayılı Kararı",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-24.pdf",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/60 (Siyasi Parti Mali Denetimi), K: 2026/99 Sayılı Kararı",
+      "ai_summary": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/60 (Siyasi Parti Mali Denetimi), K: 2026/99 Sayılı Kararı yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "4af1f5ba49032215dce6161e66f6146fd768b298929c190606ebae134d405045",
+      "tags": [
+        {
+          "slug": "yargi",
+          "name_tr": "Yargi",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-04T14:24:03.572934"
+    },
+    {
+      "id": "0b93c529-5b7b-4333-aceb-fad9004ebc9f",
+      "issue_id": "313c31a9-7b15-4342-8f2a-4a0b0229b477",
+      "section": "YARGI BÖLÜMÜ",
+      "type": "ANAYASA MAHKEMESİ KARARLARI",
+      "title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/62 (Siyasi Parti Mali Denetimi), K: 2026/100 Sayılı Kararı",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-25.pdf",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/62 (Siyasi Parti Mali Denetimi), K: 2026/100 Sayılı Kararı",
+      "ai_summary": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/62 (Siyasi Parti Mali Denetimi), K: 2026/100 Sayılı Kararı yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "318d91cb007c4f65177a95ebae6eec05d570c26faf563f644d896b227122a178",
+      "tags": [
+        {
+          "slug": "yargi",
+          "name_tr": "Yargi",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-04T14:24:18.891135"
+    },
+    {
+      "id": "6f8926e9-24c3-4340-aaf8-3ce0b3c8d122",
+      "issue_id": "313c31a9-7b15-4342-8f2a-4a0b0229b477",
+      "section": "YARGI BÖLÜMÜ",
+      "type": "ANAYASA MAHKEMESİ KARARLARI",
+      "title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/63 (Siyasi Parti Mali Denetimi), K: 2026/101 Sayılı Kararı",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-26.pdf",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/63 (Siyasi Parti Mali Denetimi), K: 2026/101 Sayılı Kararı",
+      "ai_summary": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/63 (Siyasi Parti Mali Denetimi), K: 2026/101 Sayılı Kararı yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "381c35b7cb1666178a7921fde960249decca75d79a821e8128a87909e46084b3",
+      "tags": [
+        {
+          "slug": "yargi",
+          "name_tr": "Yargi",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-04T14:24:34.215944"
+    },
+    {
+      "id": "9c4e8264-43f9-4cc9-86d5-88a78252dbf0",
+      "issue_id": "313c31a9-7b15-4342-8f2a-4a0b0229b477",
+      "section": "YARGI BÖLÜMÜ",
+      "type": "ANAYASA MAHKEMESİ KARARLARI",
+      "title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/66 (Siyasi Parti Mali Denetimi), K: 2026/102 Sayılı Kararı",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-27.pdf",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/66 (Siyasi Parti Mali Denetimi), K: 2026/102 Sayılı Kararı",
+      "ai_summary": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/66 (Siyasi Parti Mali Denetimi), K: 2026/102 Sayılı Kararı yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "e231c84ed4cb16e8e10372d2306bde75f648499d7e884feb5266e93bc6b5b208",
+      "tags": [
+        {
+          "slug": "yargi",
+          "name_tr": "Yargi",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-04T14:24:36.297879"
+    },
+    {
+      "id": "7a1d5a63-303c-478a-a060-33658959523b",
+      "issue_id": "313c31a9-7b15-4342-8f2a-4a0b0229b477",
+      "section": "YARGI BÖLÜMÜ",
+      "type": "ANAYASA MAHKEMESİ KARARLARI",
+      "title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/82 (Siyasi Parti Mali Denetimi), K: 2026/103 Sayılı Kararı",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-28.pdf",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/82 (Siyasi Parti Mali Denetimi), K: 2026/103 Sayılı Kararı",
+      "ai_summary": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/82 (Siyasi Parti Mali Denetimi), K: 2026/103 Sayılı Kararı yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "aef7957613fcb3776b2bd5805f0636b7b1b06223e33858f76d8199154d20ef5d",
+      "tags": [
+        {
+          "slug": "yargi",
+          "name_tr": "Yargi",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-04T14:25:06.478810"
+    },
+    {
+      "id": "fc42554c-1bdb-4ca2-80b1-d5ae1cf55fd5",
+      "issue_id": "313c31a9-7b15-4342-8f2a-4a0b0229b477",
+      "section": "YARGI BÖLÜMÜ",
+      "type": "ANAYASA MAHKEMESİ KARARLARI",
+      "title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/90 (Siyasi Parti Mali Denetimi), K: 2026/104 Sayılı Kararı",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-29.pdf",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/90 (Siyasi Parti Mali Denetimi), K: 2026/104 Sayılı Kararı",
+      "ai_summary": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/90 (Siyasi Parti Mali Denetimi), K: 2026/104 Sayılı Kararı yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "5a1348e5f1bc9ba2bae77e6a203ed8f36d6ae13ef8edb7ad1a306ff8539341fa",
+      "tags": [
+        {
+          "slug": "yargi",
+          "name_tr": "Yargi",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-04T14:25:36.639364"
+    },
+    {
+      "id": "00aac02c-a0c2-4c69-aa82-14052b185ad2",
+      "issue_id": "313c31a9-7b15-4342-8f2a-4a0b0229b477",
+      "section": "YARGI BÖLÜMÜ",
+      "type": "ANAYASA MAHKEMESİ KARARLARI",
+      "title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/103 (Siyasi Parti Mali Denetimi), K: 2026/105 Sayılı Kararı",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-30.pdf",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/103 (Siyasi Parti Mali Denetimi), K: 2026/105 Sayılı Kararı",
+      "ai_summary": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/103 (Siyasi Parti Mali Denetimi), K: 2026/105 Sayılı Kararı yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "34aa61215fa249e8d3226673b535bf8b55dd6caff10ca4b23468f64c715f4c25",
+      "tags": [
+        {
+          "slug": "yargi",
+          "name_tr": "Yargi",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-04T14:25:36.935111"
+    },
+    {
+      "id": "e799b605-ad18-4de6-b757-3527ea9ad131",
+      "issue_id": "313c31a9-7b15-4342-8f2a-4a0b0229b477",
+      "section": "YARGI BÖLÜMÜ",
+      "type": "ANAYASA MAHKEMESİ KARARLARI",
+      "title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2023/82 (Siyasi Parti Mali Denetimi), K: 2026/106 Sayılı Kararı",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-31.pdf",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2023/82 (Siyasi Parti Mali Denetimi), K: 2026/106 Sayılı Kararı",
+      "ai_summary": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2023/82 (Siyasi Parti Mali Denetimi), K: 2026/106 Sayılı Kararı yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "22d9119728f80e081a11c4461e4f5d06bbde34bead5bd52d32510750a22bc79f",
+      "tags": [
+        {
+          "slug": "yargi",
+          "name_tr": "Yargi",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-04T14:25:37.225340"
+    },
+    {
+      "id": "dcce4fdd-4c1a-4e7c-8124-70143cf7193d",
+      "issue_id": "313c31a9-7b15-4342-8f2a-4a0b0229b477",
+      "section": "YARGI BÖLÜMÜ",
+      "type": "ANAYASA MAHKEMESİ KARARLARI",
+      "title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/102 (Siyasi Parti Mali Denetimi), K: 2026/107 Sayılı Kararı",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-32.pdf",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/102 (Siyasi Parti Mali Denetimi), K: 2026/107 Sayılı Kararı",
+      "ai_summary": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/102 (Siyasi Parti Mali Denetimi), K: 2026/107 Sayılı Kararı yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "aa5599f168fe926f0945876b3f4b0481b31dd4cf1c5d42fed0b636f772511f0d",
+      "tags": [
+        {
+          "slug": "yargi",
+          "name_tr": "Yargi",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-04T14:25:39.381267"
+    },
+    {
+      "id": "b365b61d-67dc-428d-9bf2-f542a1d3bbb7",
+      "issue_id": "313c31a9-7b15-4342-8f2a-4a0b0229b477",
+      "section": "YARGI BÖLÜMÜ",
+      "type": "ANAYASA MAHKEMESİ KARARLARI",
+      "title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2023/35 (Siyasi Parti Mali Denetimi), K: 2026/108 Sayılı Kararı",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-33.pdf",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2023/35 (Siyasi Parti Mali Denetimi), K: 2026/108 Sayılı Kararı",
+      "ai_summary": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2023/35 (Siyasi Parti Mali Denetimi), K: 2026/108 Sayılı Kararı yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "1f7ec57851b1ea61ee934db4bbc0438ed233ea648fe8b2a8069a6c4a9aeb26a5",
+      "tags": [
+        {
+          "slug": "yargi",
+          "name_tr": "Yargi",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-04T14:25:54.586978"
+    },
+    {
+      "id": "4c4c8e35-88e0-4bcd-9faa-84bf76d5dd6c",
+      "issue_id": "313c31a9-7b15-4342-8f2a-4a0b0229b477",
+      "section": "YARGI BÖLÜMÜ",
+      "type": "ANAYASA MAHKEMESİ KARARLARI",
+      "title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/38 (Siyasi Parti Mali Denetimi), K: 2026/109 Sayılı Kararı",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-34.pdf",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/38 (Siyasi Parti Mali Denetimi), K: 2026/109 Sayılı Kararı",
+      "ai_summary": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/38 (Siyasi Parti Mali Denetimi), K: 2026/109 Sayılı Kararı yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "0f4940deaf86aedd86ab94cd358eb343fd0c766457d5a6b5bf9198c0d1b9bfbd",
+      "tags": [
+        {
+          "slug": "yargi",
+          "name_tr": "Yargi",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-04T14:25:54.893613"
+    },
+    {
+      "id": "bb7251c0-70b2-4cd1-bdb6-35916d9105b4",
+      "issue_id": "313c31a9-7b15-4342-8f2a-4a0b0229b477",
+      "section": "İLÂN BÖLÜMÜ",
+      "type": "GENEL",
+      "title": "a - Artırma, Eksiltme ve İhale İlânları",
+      "source_url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261204-3.htm",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "a - Artırma, Eksiltme ve İhale İlânları",
+      "ai_summary": "İLÂN BÖLÜMÜ kapsamında yayımlanan resmî bilgilendirme ve ilan metnidir.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 1,
+      "content_hash": "2c2e194656c52931862e304556b559746073aed853379af99b2cb1f21bfc5a7f",
+      "tags": [],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-04T14:25:55.186421"
+    },
+    {
+      "id": "73333f01-b63d-45db-bac4-2875a57c8264",
+      "issue_id": "313c31a9-7b15-4342-8f2a-4a0b0229b477",
+      "section": "İLÂN BÖLÜMÜ",
+      "type": "GENEL",
+      "title": "b - Çeşitli İlânlar",
+      "source_url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261204-4.htm",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "b - Çeşitli İlânlar",
+      "ai_summary": "İLÂN BÖLÜMÜ kapsamında yayımlanan resmî bilgilendirme ve ilan metnidir.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 1,
+      "content_hash": "f7e21dfead15c67e8e29573cd704d923e9b52542ad420f09706a1b007552dde3",
+      "tags": [],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-04T14:25:55.186470"
+    },
+    {
+      "id": "5843cff2-b403-4118-a863-dd64e2c8303e",
+      "issue_id": "313c31a9-7b15-4342-8f2a-4a0b0229b477",
+      "section": "İLÂN BÖLÜMÜ",
+      "type": "GENEL",
+      "title": "T.C. Merkez Bankasınca Belirlenen Döviz Kurları ve Devlet İç Borçlanma Senetlerinin Günlük Değerleri",
+      "source_url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261204-5.htm",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "T.C. Merkez Bankasınca Belirlenen Döviz Kurları ve Devlet İç Borçlanma Senetlerinin Günlük Değerleri",
+      "ai_summary": "T.C. Merkez Bankasınca Belirlenen Döviz Kurları ve Devlet İç Borçlanma Senetlerinin Günlük Değerleri yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "210e21f8cda937e1761ad8cb32f8b40dd62b66d6e57a85f4fc54d66bcfc32bae",
+      "tags": [
+        {
+          "slug": "finans",
+          "name_tr": "Finans",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-04T14:25:55.186497"
     }
   ],
-  "fetched_at": "2026-12-04T10:34:26.834829Z",
-  "cdn_generated_at": "2026-12-04T10:34:26.834834Z"
+  "fetched_at": "2026-12-04T14:19:13.944062",
+  "cdn_generated_at": "2026-12-04T14:25:58.158609Z"
 }
