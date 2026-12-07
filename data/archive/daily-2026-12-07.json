@@ -1,118 +1,143 @@
 {
-  "id": "a0689aac-df9d-43a7-8712-db9d565262c1",
+  "id": "c7bc657b-628c-4df3-a730-21d7a2f6b096",
   "date": "2026-12-07",
-  "number": 32700,
+  "number": 33453,
   "is_duplicate": false,
-  "source_url": "https://www.resmigazete.gov.tr/07.12.2026",
-  "item_count": 3,
+  "source_url": "https://www.resmigazete.gov.tr",
+  "item_count": 6,
   "items": [
     {
-      "id": "a7d9ada7-ac2a-4dce-b14a-1977bc97158e",
-      "issue_id": "a0689aac-df9d-43a7-8712-db9d565262c1",
+      "id": "c790fbbf-1a56-4c1e-a680-42fbc4663a07",
+      "issue_id": "c7bc657b-628c-4df3-a730-21d7a2f6b096",
       "section": "YÜRÜTME VE İDARE BÖLÜMÜ",
-      "type": "Tebliğ",
-      "title": "Katma Değer Vergisi Genel Uygulama Tebliğinde Değişiklik Yapılmasına Dair Tebliğ (Seri No: 52)",
-      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261020-1.htm",
-      "full_text": "MADDE 1 – Katma Değer Vergisi beyanname verme süresi takip eden ayın 26 ncı gününden 28 inci gününe uzatılmıştır.\nMADDE 2 – Bu Tebliğ yayımı tarihinde yürürlüğe girer.",
-      "text_extraction_status": "success",
-      "ai_title": "KDV Beyanname Verme Süreleri 2 Gün Uzatıldı",
-      "ai_summary": "Katma Değer Vergisi beyannamelerinin verilme süresi takip eden ayın 26'sından 28'inci gününe kadar uzatıldı. Mali müşavir ve KDV mükelleflerinin iş yükünü hafifletmektedir.",
+      "type": "YÖNETMELİKLER",
+      "title": "Anadolu Üniversitesi Türk Dünyası Uygulama ve Araştırma Merkezi Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261207-1.htm",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "Anadolu Üniversitesi Türk Dünyası Uygulama ve Araştırma Merkezi Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+      "ai_summary": "Anadolu Üniversitesi Türk Dünyası Uygulama ve Araştırma Merkezi Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
       "diff_summary": {
         "has_diff": true,
-        "old_rule": "Beyanname süresi: Takip eden ayın 26. günü",
-        "new_rule": "Beyanname süresi: Takip eden ayın 28. günü",
-        "comparison_text": "Eski: Takip eden ayın 26. günü -> Yeni: Takip eden ayın 28. günü (+2 gün ilave süre)"
+        "old_rule": "Önceki Yönetmelik Hükmü",
+        "new_rule": "Güncellenen Yeni Hüküm",
+        "comparison_text": "Yönetmelik/Tebliğ hükümlerinde değişiklik yapılmıştır."
       },
-      "effective_date": "2026-12-07",
-      "importance": 5,
-      "content_hash": "sample_hash_kdv_52",
-      "tags": [
-        {
-          "slug": "vergi",
-          "name_tr": "Vergi",
-          "confidence": 1.0,
-          "reason": null
-        },
-        {
-          "slug": "esnaf",
-          "name_tr": "Esnaf / KOBİ",
-          "confidence": 0.9,
-          "reason": null
-        }
-      ],
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "016ccb33f8320aa817890476fcd6ea52dbf03493d9826f468d0ce3c569447df6",
+      "tags": [],
       "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
-      "created_at": "2026-12-07T02:21:02.638784"
+      "created_at": "2026-12-07T11:59:00.113189"
     },
     {
-      "id": "091d9b45-4aba-4d04-98f8-8ab5356f8a79",
-      "issue_id": "a0689aac-df9d-43a7-8712-db9d565262c1",
+      "id": "d13e1ace-e9a1-4287-a4bd-0959d1c74a93",
+      "issue_id": "c7bc657b-628c-4df3-a730-21d7a2f6b096",
       "section": "YÜRÜTME VE İDARE BÖLÜMÜ",
-      "type": "Yönetmelik",
-      "title": "Sosyal Sigorta İşlemleri Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
-      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261020-2.htm",
-      "full_text": "MADDE 1 – İşyeri bildirgesi verme süresi 15 günden 30 güne çıkarılmıştır.\nMADDE 2 – Bu Yönetmelik 01.11.2026 tarihinde yürürlüğe girer.",
-      "text_extraction_status": "success",
-      "ai_title": "İşyeri Bildirgesi Verme Süresi 30 Güne Çıkarıldı",
-      "ai_summary": "İşverenlerin SGK işyeri bildirgesi verme yükümlülüğü süresi 15 günden 30 güne yükseltildi. İdari para cezası riskini azaltmaktadır.",
+      "type": "YÖNETMELİKLER",
+      "title": "Selçuk Üniversitesi Sürekli Eğitim Uygulama ve Araştırma Merkezi Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261207-2.htm",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "Selçuk Üniversitesi Sürekli Eğitim Uygulama ve Araştırma Merkezi Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+      "ai_summary": "Selçuk Üniversitesi Sürekli Eğitim Uygulama ve Araştırma Merkezi Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
       "diff_summary": {
         "has_diff": true,
-        "old_rule": "İşyeri bildirim süresi: 15 gün",
-        "new_rule": "İşyeri bildirim süresi: 30 gün",
-        "comparison_text": "Eski: 15 gün içinde bildirim -> Yeni: 30 gün içinde bildirim"
+        "old_rule": "Önceki Yönetmelik Hükmü",
+        "new_rule": "Güncellenen Yeni Hüküm",
+        "comparison_text": "Yönetmelik/Tebliğ hükümlerinde değişiklik yapılmıştır."
       },
-      "effective_date": "2026-01-01",
-      "importance": 4,
-      "content_hash": "sample_hash_sgk_yonetmelik",
-      "tags": [
-        {
-          "slug": "sgk",
-          "name_tr": "SGK & Sosyal Güvenlik",
-          "confidence": 1.0,
-          "reason": null
-        },
-        {
-          "slug": "is_hukuku",
-          "name_tr": "İş Hukuku",
-          "confidence": 0.85,
-          "reason": null
-        }
-      ],
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "bc73f8202dfd06eaca650707f0c7febb7546a76f468f2842e930592e9e1478c5",
+      "tags": [],
       "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
-      "created_at": "2026-12-07T02:21:02.638828"
+      "created_at": "2026-12-07T11:59:01.109376"
     },
     {
-      "id": "24cffb3c-96d0-4efb-a1dc-6551ec33e118",
-      "issue_id": "a0689aac-df9d-43a7-8712-db9d565262c1",
-      "section": "İLAN BÖLÜMÜ",
-      "type": "İhale İlanı",
-      "title": "Devlet Su İşleri Genel Müdürlüğü Tarafından Yapılacak Gölet İnşaatı İhalesi",
-      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261020-3.htm",
-      "full_text": "Devlet Su İşleri Genel Müdürlüğü açık ihale usulü ile gölet yapım işi yaptıracaktır.",
-      "text_extraction_status": "success",
-      "ai_title": "DSİ Gölet İnşaatı Açık İhale İlanı",
-      "ai_summary": "DSİ açık ihale usulü ile gölet yapımı gerçekleştirecektir. Teklifler EKAP üzerinden verilecektir.",
+      "id": "bdea4a59-3c91-4ac9-8525-63a043a29631",
+      "issue_id": "c7bc657b-628c-4df3-a730-21d7a2f6b096",
+      "section": "İLÂN BÖLÜMÜ",
+      "type": "GENEL",
+      "title": "a - Yargı İlânları",
+      "source_url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261207-2.htm",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "a - Yargı İlânları",
+      "ai_summary": "a - Yargı İlânları yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
       "diff_summary": null,
       "effective_date": null,
-      "importance": 2,
-      "content_hash": "sample_hash_dsi_ihale",
+      "importance": 3,
+      "content_hash": "072fbc28501e70eabbd428152dbb3eacad99272a50c5f8b7dbc0f3b0fc3500a9",
+      "tags": [],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-07T11:59:02.302717"
+    },
+    {
+      "id": "c7a6347b-540e-4c4e-84f3-a8934aed2322",
+      "issue_id": "c7bc657b-628c-4df3-a730-21d7a2f6b096",
+      "section": "İLÂN BÖLÜMÜ",
+      "type": "GENEL",
+      "title": "b - Artırma, Eksiltme ve İhale İlânları",
+      "source_url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261207-3.htm",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "b - Artırma, Eksiltme ve İhale İlânları",
+      "ai_summary": "İLÂN BÖLÜMÜ kapsamında yayımlanan resmî bilgilendirme ve ilan metnidir.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 1,
+      "content_hash": "9ecdd8472d2d47a57dbef0712174a3eab0a1a22e60108ac814d2a5fa0733dc69",
+      "tags": [],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-07T11:59:04.095316"
+    },
+    {
+      "id": "d040f4bd-f4b4-49e3-afbc-656f8d4427cd",
+      "issue_id": "c7bc657b-628c-4df3-a730-21d7a2f6b096",
+      "section": "İLÂN BÖLÜMÜ",
+      "type": "GENEL",
+      "title": "c - Çeşitli İlânlar",
+      "source_url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261207-4.htm",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "c - Çeşitli İlânlar",
+      "ai_summary": "İLÂN BÖLÜMÜ kapsamında yayımlanan resmî bilgilendirme ve ilan metnidir.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 1,
+      "content_hash": "82e2794e45943839eb6d581db510fd7035c11ab6486507598f8368efff42eb59",
+      "tags": [],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-07T11:59:04.095381"
+    },
+    {
+      "id": "3e541272-b53d-4f66-8a15-39c817ab3783",
+      "issue_id": "c7bc657b-628c-4df3-a730-21d7a2f6b096",
+      "section": "İLÂN BÖLÜMÜ",
+      "type": "GENEL",
+      "title": "T.C. Merkez Bankasınca Belirlenen Devlet İç Borçlanma Senetlerinin Günlük Değerleri",
+      "source_url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261207-5.htm",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "T.C. Merkez Bankasınca Belirlenen Devlet İç Borçlanma Senetlerinin Günlük Değerleri",
+      "ai_summary": "T.C. Merkez Bankasınca Belirlenen Devlet İç Borçlanma Senetlerinin Günlük Değerleri yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "bf387c34d51eab2e965e5cca98da6fe89b499555a8c8a9c59be57d09e41c6f84",
       "tags": [
         {
-          "slug": "ihale",
-          "name_tr": "İhale & Kamu Alımları",
+          "slug": "finans",
+          "name_tr": "Finans",
           "confidence": 1.0,
-          "reason": null
-        },
-        {
-          "slug": "insaat",
-          "name_tr": "İnşaat & Gayrimenkul",
-          "confidence": 0.9,
-          "reason": null
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
         }
       ],
       "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
-      "created_at": "2026-12-07T02:21:02.638859"
+      "created_at": "2026-12-07T11:59:04.095407"
     }
   ],
-  "fetched_at": "2026-12-07T02:21:02.638880Z",
-  "cdn_generated_at": "2026-12-07T02:21:02.638886Z"
+  "fetched_at": "2026-12-07T11:59:00.113033",
+  "cdn_generated_at": "2026-12-07T11:59:04.821363Z"
 }
