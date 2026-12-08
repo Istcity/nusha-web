@@ -1,118 +1,177 @@
 {
-  "id": "f25919d9-6118-4900-b4f8-71199f651394",
-  "date": "2026-12-07",
-  "number": 32700,
+  "id": "b6658f37-2efd-449b-97ae-181d0feffb87",
+  "date": "2026-12-08",
+  "number": 33454,
   "is_duplicate": false,
-  "source_url": "https://www.resmigazete.gov.tr/07.12.2026",
-  "item_count": 3,
+  "source_url": "https://www.resmigazete.gov.tr",
+  "item_count": 6,
   "items": [
     {
-      "id": "5e2b69b3-5feb-4404-ad8b-7ae1aa4d05ad",
-      "issue_id": "f25919d9-6118-4900-b4f8-71199f651394",
+      "id": "7e954a98-e87e-4d00-ae7d-fdf266bdd934",
+      "issue_id": "b6658f37-2efd-449b-97ae-181d0feffb87",
       "section": "YÜRÜTME VE İDARE BÖLÜMÜ",
-      "type": "Tebliğ",
-      "title": "Katma Değer Vergisi Genel Uygulama Tebliğinde Değişiklik Yapılmasına Dair Tebliğ (Seri No: 52)",
-      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261020-1.htm",
-      "full_text": "MADDE 1 – Katma Değer Vergisi beyanname verme süresi takip eden ayın 26 ncı gününden 28 inci gününe uzatılmıştır.\nMADDE 2 – Bu Tebliğ yayımı tarihinde yürürlüğe girer.",
+      "type": "YÖNETMELİKLER",
+      "title": "Eskişehir Osmangazi Üniversitesi Lisansüstü Eğitim ve Öğretim Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261208-1.htm",
+      "full_text": "8 Aralık 2026 SALI\n8 Aralık 2026 SALI\nResmî Gazete\nSayı : 33454\nYÖNETMELİK\nEskişehir Osmangazi Üniversitesinden:\nESKİŞEHİR\r\n    OSMANGAZİ ÜNİVERSİTESİ LİSANSÜSTÜ EĞİTİM VE ÖĞRETİM\nYÖNETMELİĞİNDE DEĞİŞİKLİK YAPILMASINA DAİR\r\n    YÖNETMELİK\nMADDE 1-\n20/5/2019\ntarihli ve\r\n    30779 sayılı Resmî Gazete’de yayımlanan Eskişehir Osmangazi Üniversitesi\r\n    Lisansüstü Eğitim ve Öğretim Yönetmeliğinin 22\nnci\nmaddesinin beşinci fıkrasının yedinci cümlesi aşağıdaki şekilde\r\n    değiştirilmiştir.\n“Tüm tez izleme komitesi toplantıları\r\n    çevrimiçi olarak yapılabilir.”\nMADDE 2-\nAynı Yönetmeliğin 32\nnci\nmaddesinin beşinci fıkrasının yedinci cümlesi aşağıdaki şekilde değiştirilmiştir.\n“Tüm tez izleme komitesi\r\n    toplantıları çevrimiçi olarak yapılabilir.”\nMADDE 3-\nAynı Yönetmeliğin 35 inci maddesine aşağıdaki\r\n    fıkra eklenmiştir.\n“(5) Mezun olabilecek durumda olan lisans\r\n    öğreniminin son yarıyılında olan adayların da başvurularının kabul edilip\r\n    edilmeyeceği Senato tarafından belirlenir. Bu durum, başvuru sırasında öğrencinin\r\n    kayıtlı olduğu Üniversitenin öğrenci işleri daire başkanlığı tarafından\r\n    verilen bir yazı ile teyit edilir. Bu kapsamda sadece Türkiye’deki YÖK nezdinde\r\n    faaliyet gösteren üniversitelerden alınan belgeler kabul edilir.”\nMADDE 4-\nAynı Yönetmeliğin 39 uncu maddesinin üçüncü\r\n    fıkrasının ikinci cümlesi aşağıdaki şekilde değiştirilmiştir.\n“Yatay geçiş başvurusu, ilgili\r\n    enstitü anabilim/\nanasanat\ndalının olumlu ve\r\n    gerekçeli görüşü, enstitü yönetim kurulu kararı ile kesinleşir.”\nMADDE 5-\nBu Yönetmelik yayımı tarihinde yürürlüğe girer.\nMADDE 6-\nBu Yönetmelik hükümlerini Eskişehir Osmangazi\r\n    Üniversitesi Rektörü yürütür.",
       "text_extraction_status": "success",
-      "ai_title": "KDV Beyanname Verme Süreleri 2 Gün Uzatıldı",
-      "ai_summary": "Katma Değer Vergisi beyannamelerinin verilme süresi takip eden ayın 26'sından 28'inci gününe kadar uzatıldı. Mali müşavir ve KDV mükelleflerinin iş yükünü hafifletmektedir.",
+      "ai_title": "Eskişehir Osmangazi Üniversitesi Lisansüstü Eğitim ve Öğretim Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+      "ai_summary": "Eskişehir Osmangazi Üniversitesi Lisansüstü Eğitim ve Öğretim Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
       "diff_summary": {
         "has_diff": true,
-        "old_rule": "Beyanname süresi: Takip eden ayın 26. günü",
-        "new_rule": "Beyanname süresi: Takip eden ayın 28. günü",
-        "comparison_text": "Eski: Takip eden ayın 26. günü -> Yeni: Takip eden ayın 28. günü (+2 gün ilave süre)"
+        "old_rule": "Önceki Yönetmelik Hükmü",
+        "new_rule": "Güncellenen Yeni Hüküm",
+        "comparison_text": "Yönetmelik/Tebliğ hükümlerinde değişiklik yapılmıştır."
       },
-      "effective_date": "2026-12-07",
-      "importance": 5,
-      "content_hash": "sample_hash_kdv_52",
+      "effective_date": "2026-12-08",
+      "importance": 3,
+      "content_hash": "e993f5cd13dc413b0f4bacd686249fca7a8a8f39dfafe935dac7c1f7804d6cc2",
       "tags": [
         {
-          "slug": "vergi",
-          "name_tr": "Vergi",
+          "slug": "enerji",
+          "name_tr": "Enerji",
           "confidence": 1.0,
-          "reason": null
-        },
-        {
-          "slug": "esnaf",
-          "name_tr": "Esnaf / KOBİ",
-          "confidence": 0.9,
-          "reason": null
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
         }
       ],
       "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
-      "created_at": "2026-12-07T16:27:37.766020"
+      "created_at": "2026-12-08T07:01:43.203723"
     },
     {
-      "id": "3eb0021a-f09c-4275-a029-695e393a64fc",
-      "issue_id": "f25919d9-6118-4900-b4f8-71199f651394",
+      "id": "afa67f39-0ef7-4230-8d74-645bf7372b76",
+      "issue_id": "b6658f37-2efd-449b-97ae-181d0feffb87",
       "section": "YÜRÜTME VE İDARE BÖLÜMÜ",
-      "type": "Yönetmelik",
-      "title": "Sosyal Sigorta İşlemleri Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
-      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261020-2.htm",
-      "full_text": "MADDE 1 – İşyeri bildirgesi verme süresi 15 günden 30 güne çıkarılmıştır.\nMADDE 2 – Bu Yönetmelik 01.11.2026 tarihinde yürürlüğe girer.",
+      "type": "YÖNETMELİKLER",
+      "title": "İstanbul Beykent Üniversitesi Ana Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261208-2.htm",
+      "full_text": "8 Aralık 2026 SALI\n8 Aralık 2026 SALI\nResmî Gazete\nSayı : 33454\nYÖNETMELİK\nİstanbul\nBeykent\nÜniversitesinden:\nİSTANBUL\r\n    BEYKENT ÜNİVERSİTESİ ANA YÖNETMELİĞİNDE\nDEĞİŞİKLİK\r\n    YAPILMASINA DAİR YÖNETMELİK\nMADDE 1-\n8/8/2006\ntarihli ve 26253\r\n    sayılı Resmî Gazete’de yayımlanan İstanbul\nBeykent\nÜniversitesi Ana Yönetmeliğinin 15 inci maddesinin birinci fıkrasının (e)\r\n    bendi yürürlükten kaldırılmıştır.\nMADDE 2-\nBu Yönetmelik yayımı tarihinde yürürlüğe girer.\nMADDE 3-\nBu Yönetmelik hükümlerini İstanbul\nBeykent\nÜniversitesi Mütevelli Heyet Başkanı yürütür.",
       "text_extraction_status": "success",
-      "ai_title": "İşyeri Bildirgesi Verme Süresi 30 Güne Çıkarıldı",
-      "ai_summary": "İşverenlerin SGK işyeri bildirgesi verme yükümlülüğü süresi 15 günden 30 güne yükseltildi. İdari para cezası riskini azaltmaktadır.",
+      "ai_title": "İstanbul Beykent Üniversitesi Ana Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+      "ai_summary": "İstanbul Beykent Üniversitesi Ana Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
       "diff_summary": {
         "has_diff": true,
-        "old_rule": "İşyeri bildirim süresi: 15 gün",
-        "new_rule": "İşyeri bildirim süresi: 30 gün",
-        "comparison_text": "Eski: 15 gün içinde bildirim -> Yeni: 30 gün içinde bildirim"
+        "old_rule": "Önceki Yönetmelik Hükmü",
+        "new_rule": "Güncellenen Yeni Hüküm",
+        "comparison_text": "Değişen Madde Hükmü: 8/8/2006 tarihli ve 26253 sayılı Resmî Gazete’de yayımlanan İstanbul Beykent Üniversitesi Ana Yönetmeliğinin 15 inci mad"
       },
-      "effective_date": "2026-01-01",
-      "importance": 4,
-      "content_hash": "sample_hash_sgk_yonetmelik",
+      "effective_date": "2026-12-08",
+      "importance": 3,
+      "content_hash": "0cf9a81d7b795d9c25c5b6a476658879dca1d553f0ba4c31f2a97742b3569cc7",
       "tags": [
         {
-          "slug": "sgk",
-          "name_tr": "SGK & Sosyal Güvenlik",
+          "slug": "enerji",
+          "name_tr": "Enerji",
           "confidence": 1.0,
-          "reason": null
-        },
-        {
-          "slug": "is_hukuku",
-          "name_tr": "İş Hukuku",
-          "confidence": 0.85,
-          "reason": null
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
         }
       ],
       "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
-      "created_at": "2026-12-07T16:27:37.766059"
+      "created_at": "2026-12-08T07:01:44.058132"
     },
     {
-      "id": "10b09e6c-dbb3-4b5f-a6b8-cf652f45b58c",
-      "issue_id": "f25919d9-6118-4900-b4f8-71199f651394",
-      "section": "İLAN BÖLÜMÜ",
-      "type": "İhale İlanı",
-      "title": "Devlet Su İşleri Genel Müdürlüğü Tarafından Yapılacak Gölet İnşaatı İhalesi",
-      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261020-3.htm",
-      "full_text": "Devlet Su İşleri Genel Müdürlüğü açık ihale usulü ile gölet yapım işi yaptıracaktır.",
+      "id": "742fed62-dd16-4452-9a2c-6d045bf4967f",
+      "issue_id": "b6658f37-2efd-449b-97ae-181d0feffb87",
+      "section": "İLÂN BÖLÜMÜ",
+      "type": "GENEL",
+      "title": "a - Yargı İlânı",
+      "source_url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261208-2.htm",
+      "full_text": "YARGI İLANLARI\n8 Aralık 2026 SALI\nResmî Gazete\nSayı : 33454\nYARGI İLÂNI\nMarmaris 4. Asliye Ceza\r\n  Mahkemesinden:",
       "text_extraction_status": "success",
-      "ai_title": "DSİ Gölet İnşaatı Açık İhale İlanı",
-      "ai_summary": "DSİ açık ihale usulü ile gölet yapımı gerçekleştirecektir. Teklifler EKAP üzerinden verilecektir.",
+      "ai_title": "a - Yargı İlânı",
+      "ai_summary": "a - Yargı İlânı yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
       "diff_summary": null,
       "effective_date": null,
-      "importance": 2,
-      "content_hash": "sample_hash_dsi_ihale",
+      "importance": 3,
+      "content_hash": "22d6f18cf8d451ab328da01721da1afca61e64d4f7dc0a19afa9602dde5072f5",
       "tags": [
         {
-          "slug": "ihale",
-          "name_tr": "İhale & Kamu Alımları",
+          "slug": "enerji",
+          "name_tr": "Enerji",
           "confidence": 1.0,
-          "reason": null
-        },
-        {
-          "slug": "insaat",
-          "name_tr": "İnşaat & Gayrimenkul",
-          "confidence": 0.9,
-          "reason": null
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
         }
       ],
       "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
-      "created_at": "2026-12-07T16:27:37.766086"
+      "created_at": "2026-12-08T07:02:14.317219"
+    },
+    {
+      "id": "0529bdef-e2bb-48f2-af64-cb19c883b0b9",
+      "issue_id": "b6658f37-2efd-449b-97ae-181d0feffb87",
+      "section": "İLÂN BÖLÜMÜ",
+      "type": "GENEL",
+      "title": "b - Artırma, Eksiltme ve İhale İlânları",
+      "source_url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261208-3.htm",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "b - Artırma, Eksiltme ve İhale İlânları",
+      "ai_summary": "İLÂN BÖLÜMÜ kapsamında yayımlanan resmî bilgilendirme ve ilan metnidir.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 1,
+      "content_hash": "56dd359c7ccbf5a8cb8f270f0884972086ea882c2e9b2c5d2036673e853e0793",
+      "tags": [],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-08T07:02:16.043327"
+    },
+    {
+      "id": "bb161916-0591-40f1-a3e6-32a473dd53a6",
+      "issue_id": "b6658f37-2efd-449b-97ae-181d0feffb87",
+      "section": "İLÂN BÖLÜMÜ",
+      "type": "GENEL",
+      "title": "c - Çeşitli İlânlar",
+      "source_url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261208-4.htm",
+      "full_text": "ÇEŞİTLİ İLANLAR\n8 Aralık 2026 SALI\nResmî Gazete\nSayı : 33454\nÇEŞİTLİ İLÂNLAR\nÇevre, Şehircilik ve İklim\r\n  Değişikliği Bakanlığı Yerel Yönetimler Genel Müdürlüğünden:\nİçişleri Bakanlığı Jandarma Genel\r\n  Komutanlığından:\nMilli Eğitim Bakanlığı\r\n  Destek Hizmetleri Genel Müdürlüğünden:\nMilli Eğitim Bakanlığı\r\n  İnşaat ve Emlak Genel Müdürlüğünden:\nAdalet Bakanlığı Hukuk\r\n  İşleri Genel Müdürlüğünden:\nGiresun Üniversitesi\r\n  Rektörlüğünden:\nMersin Üniversitesi\r\n  Rektörlüğünden\n:\nAdalet Bakanlığından:\nAlanya\nAlaaddin\nKeykubat Üniversitesi Rektörlüğünden:\nBursa Teknik Üniversitesi\r\n  Rektörlüğünden:\nİstinye Üniversitesi\r\n  Rektörlüğünden:\nKültür ve Turizm\r\n  Bakanlığından:\nTCDD İşletmesi Genel\r\n  Müdürlüğünden:\nKütahya Sağlık Bilimleri\r\n  Üniversitesi Rektörlüğünden:\nSivas Bilim ve Teknoloji\r\n  Üniversitesi Rektörlüğünden:\nPiri Reis Üniversitesi\r\n  Rektörlüğünden:\nYeditepe Üniversitesi\r\n  Rektörlüğünden:\nKültür ve Turizm\r\n  Bakanlığından:",
+      "text_extraction_status": "success",
+      "ai_title": "c - Çeşitli İlânlar",
+      "ai_summary": "İLÂN BÖLÜMÜ kapsamında yayımlanan resmî bilgilendirme ve ilan metnidir.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 1,
+      "content_hash": "2fb1caf90820f486fdf965d10fdf22e1218d7637faafc216e1f9b52467ec6fbf",
+      "tags": [
+        {
+          "slug": "enerji",
+          "name_tr": "Enerji",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-08T07:02:16.043365"
+    },
+    {
+      "id": "576081e7-3f82-4b2e-863c-454f7073620b",
+      "issue_id": "b6658f37-2efd-449b-97ae-181d0feffb87",
+      "section": "İLÂN BÖLÜMÜ",
+      "type": "GENEL",
+      "title": "T.C. Merkez Bankasınca Belirlenen Döviz Kurları ve Devlet İç Borçlanma Senetlerinin Günlük Değerleri",
+      "source_url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261208-5.htm",
+      "full_text": "MERKEZ BANKASI\n8 Aralık 2026 SALI\nResmî Gazete\nSayı : 33454\nMERKEZ BANKASI\n▲\n▲",
+      "text_extraction_status": "success",
+      "ai_title": "T.C. Merkez Bankasınca Belirlenen Döviz Kurları ve Devlet İç Borçlanma Senetlerinin Günlük Değerleri",
+      "ai_summary": "T.C. Merkez Bankasınca Belirlenen Döviz Kurları ve Devlet İç Borçlanma Senetlerinin Günlük Değerleri yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "5f4bf2d0d19a3b8198085686e999ca90bb373a8123510f983e0a83ebca9f3699",
+      "tags": [
+        {
+          "slug": "enerji",
+          "name_tr": "Enerji",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        },
+        {
+          "slug": "finans",
+          "name_tr": "Finans",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-08T07:02:16.043477"
     }
   ],
-  "fetched_at": "2026-12-07T16:27:37.766108Z",
-  "cdn_generated_at": "2026-12-07T16:27:37.766113Z"
+  "fetched_at": "2026-12-08T07:01:43.203570",
+  "cdn_generated_at": "2026-12-08T07:02:31.515967Z"
 }
