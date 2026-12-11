@@ -1,0 +1,493 @@
+{
+  "id": "80fe9a91-9dc4-4e18-b67e-a8d5bea1ad75",
+  "date": "2026-12-11",
+  "number": 33457,
+  "is_duplicate": false,
+  "source_url": "https://www.resmigazete.gov.tr",
+  "item_count": 19,
+  "items": [
+    {
+      "id": "c02e6771-d359-4841-90fe-0f44675c3587",
+      "issue_id": "80fe9a91-9dc4-4e18-b67e-a8d5bea1ad75",
+      "section": "YÜRÜTME VE İDARE BÖLÜMÜ",
+      "type": "CUMHURBAŞKANI KARARLARI",
+      "title": "Çorum İli, Alaca İlçesinde Bulunan Bazı Yerlerde Arazi Toplulaştırması ve Tarla İçi Geliştirme Hizmetleri Yapılması Hakkında Karar (Karar Sayısı: 12112)",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211-1.pdf",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "Çorum İli, Alaca İlçesinde Bulunan Bazı Yerlerde Arazi Toplulaştırması ve Tarla İçi Geliştirme Hizmetleri Yapılması Hakkında Karar (Karar Sayısı: 12112)",
+      "ai_summary": "Çorum İli, Alaca İlçesinde Bulunan Bazı Yerlerde Arazi Toplulaştırması ve Tarla İçi Geliştirme Hizmetleri Yapılması Hakkında Karar (Karar Sayısı: 12112) yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "7f49cc49d515fdca184fd15e07539809f8c81de7ed232e3bd88c91b5511c7760",
+      "tags": [],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-11T10:53:50.008395"
+    },
+    {
+      "id": "8311515b-6764-46e8-8070-2201c99926ce",
+      "issue_id": "80fe9a91-9dc4-4e18-b67e-a8d5bea1ad75",
+      "section": "YÜRÜTME VE İDARE BÖLÜMÜ",
+      "type": "CUMHURBAŞKANI KARARLARI",
+      "title": "Şanlıurfa İli, Eyyübiye İlçesi, Onikiler ve Şıhmaksut Mahalleleri Sınırları İçerisinde Bulunan Bazı Taşınmazlar ile Üzerlerindeki Muhdesatın, Eyyüp Peygamber Caddesinde Uygulama İmar Planına Göre Yapılacak Yol Genişletme Çalışmaları Kapsamında Şanlıurfa Büyükşehir Belediye Başkanlığı Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 12113)",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211-2.pdf",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "Şanlıurfa İli, Eyyübiye İlçesi, Onikiler ve Şıhmaksut Mahalleleri Sınırları İçerisinde Bulunan Bazı Taşınmazlar ile Üzerlerindeki Muhdesatın, Eyyüp Peygamber Caddesinde Uygulama İmar Planına Göre Yapılacak Yol Genişletme Çalışmaları Kapsamında Şanlıurfa Büyükşehir Belediye Başkanlığı Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 12113)",
+      "ai_summary": "Şanlıurfa İli, Eyyübiye İlçesi, Onikiler ve Şıhmaksut Mahalleleri Sınırları İçerisinde Bulunan Bazı Taşınmazlar ile Üzerlerindeki Muhdesatın, Eyyüp Peygamber Caddesinde Uygulama İmar Planına Göre Yapılacak Yol Genişletme Çalışmaları Kapsamında Şanlıurfa Büyükşehir Belediye Başkanlığı Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 12113) yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "3b5714f05d72963b461e0aeeecd7249375ed57e9b6acebeab2021c87570508d1",
+      "tags": [
+        {
+          "slug": "insaat",
+          "name_tr": "Insaat",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        },
+        {
+          "slug": "saglik",
+          "name_tr": "Saglik",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-11T10:54:01.000804"
+    },
+    {
+      "id": "2d038026-f73c-4120-90c0-ac726e57232f",
+      "issue_id": "80fe9a91-9dc4-4e18-b67e-a8d5bea1ad75",
+      "section": "YÜRÜTME VE İDARE BÖLÜMÜ",
+      "type": "CUMHURBAŞKANI KARARLARI",
+      "title": "Mersin İli, Toroslar İlçesi Resulköy Mahallesi Sınırları İçerisinde Bulunan Bazı Taşınmazların, “Mersin-Tarsus Projesi (Pamukluk)” Kapsamında Bulunan Mersin Pamukluk Barajı İçmesuyu İsale Hattının Gerçekleştirilmesi Amacıyla Mersin Su ve Kanalizasyon İdaresi Genel Müdürlüğü Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 12114)",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211-3.pdf",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "Mersin İli, Toroslar İlçesi Resulköy Mahallesi Sınırları İçerisinde Bulunan Bazı Taşınmazların, “Mersin-Tarsus Projesi (Pamukluk)” Kapsamında Bulunan Mersin Pamukluk Barajı İçmesuyu İsale Hattının Gerçekleştirilmesi Amacıyla Mersin Su ve Kanalizasyon İdaresi Genel Müdürlüğü Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 12114)",
+      "ai_summary": "Mersin İli, Toroslar İlçesi Resulköy Mahallesi Sınırları İçerisinde Bulunan Bazı Taşınmazların, “Mersin-Tarsus Projesi (Pamukluk)” Kapsamında Bulunan Mersin Pamukluk Barajı İçmesuyu İsale Hattının Gerçekleştirilmesi Amacıyla Mersin Su ve Kanalizasyon İdaresi Genel Müdürlüğü Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 12114) yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "9426acf594d942ad4f0c2efc18bf0a830a1401f3a27221ce4f230e50be0000f4",
+      "tags": [
+        {
+          "slug": "enerji",
+          "name_tr": "Enerji",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-11T10:54:17.337706"
+    },
+    {
+      "id": "8440d1f0-56dd-4520-bd76-b2de088cfd35",
+      "issue_id": "80fe9a91-9dc4-4e18-b67e-a8d5bea1ad75",
+      "section": "YÜRÜTME VE İDARE BÖLÜMÜ",
+      "type": "CUMHURBAŞKANI KARARLARI",
+      "title": "154 kV Emirgazi-Tuzgölü Enerji İletim Hattı Projesi Kapsamında Bazı Taşınmazların Türkiye Elektrik İletim Anonim Şirketi Genel Müdürlüğü Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 12115)",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211-4.pdf",
+      "full_text": "\u0018\r\f\u0018#\b\"\u0015\u001e\"\u0017\u0016!\u001e\"#\"#\u0016\n\u001e \u001b \u001b!\u000f \u001f\u001c\u0013\u001c\u0007!\u001d\u0005\u001d\u001d\u0006\n\u0003\u0013\u0016\u0017\u0010\r\u000f\u0011\u000e\u0016\u0014\u0013\u0014\u0004\n#\u0019\u0011\u0019\u001a!\u0010 \u001f\u001f\u0012\u001a!\u000b#\n\u000e\u0014\"\u0017\n\u0006\u0015\n\u0007\u0015\f\u0005\u0017\u0012\t\u0017\u000b\b\n\u000f\u000f\u0015\u0012\r\u0013\f\u0014\u000b\u0015\u0010\u0001\u0010\u0004\u0015\u0007\n\b\u0012 \u0015\u0015\u0015\u0015\u0015\u0015\u0015\u0015\u0015\u0015\u0015\u0015\u0015\u0015\u0015\u0015\u0015\u0015\u0015\u0015\u0015\u0015\u0015\u0015\u0015\u0015\u0015\u0015\u0004\f\u0007\u0006\n\u000b\u0003\u0005\t\f\b\f\u0016\u0016\u0016\u0016\u0016\u0016\u0016\u0016\u0016\u0016\u0016\u0016\u0016\u0016\u0016\u0016\u0016\u0016\u0016\u0016\u0016\u0016\u0016\u0016\u0016\u0016\u0016\u0016\u0016\u0016\u0016\u0016\u0016\u0016\u0016\u0016\u0016\u0016\u0016\u0016\t\u0013\u000e\u0014\u0015\u0006\u0015\u0011\u0011\u0002\u0003\u0005",
+      "text_extraction_status": "success",
+      "ai_title": "154 kV Emirgazi-Tuzgölü Enerji İletim Hattı Projesi Kapsamında Bazı Taşınmazların Türkiye Elektrik İletim Anonim Şirketi Genel Müdürlüğü Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 12115)",
+      "ai_summary": "154 kV Emirgazi-Tuzgölü Enerji İletim Hattı Projesi Kapsamında Bazı Taşınmazların Türkiye Elektrik İletim Anonim Şirketi Genel Müdürlüğü Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 12115) yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "b2e06eebc2b385f3dce4d9a41e97265c73bc9f3b000bb0864472d03fbfa7272a",
+      "tags": [
+        {
+          "slug": "ticaret",
+          "name_tr": "Ticaret",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-11T10:54:34.490838"
+    },
+    {
+      "id": "68a358b1-0000-49f6-831f-5cdef98689d8",
+      "issue_id": "80fe9a91-9dc4-4e18-b67e-a8d5bea1ad75",
+      "section": "YÜRÜTME VE İDARE BÖLÜMÜ",
+      "type": "CUMHURBAŞKANI KARARLARI",
+      "title": "Şanlıurfa İli, Haliliye İlçesi Sınırları İçerisinde Bulunan Bazı Taşınmazlar ile Üzerlerindeki Muhdesatın, Eyyübiye-Haliliye Hafif Raylı Sistem 1. Aşama Hattı ile Şanlıurfa Eğitim ve Araştırma Hastanesi Önü Katlı Kavşak Projesi Kapsamında Şanlıurfa Büyükşehir Belediye Başkanlığı Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 12116)",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211-5.pdf",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "Şanlıurfa İli, Haliliye İlçesi Sınırları İçerisinde Bulunan Bazı Taşınmazlar ile Üzerlerindeki Muhdesatın, Eyyübiye-Haliliye Hafif Raylı Sistem 1. Aşama Hattı ile Şanlıurfa Eğitim ve Araştırma Hastanesi Önü Katlı Kavşak Projesi Kapsamında Şanlıurfa Büyükşehir Belediye Başkanlığı Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 12116)",
+      "ai_summary": "Şanlıurfa İli, Haliliye İlçesi Sınırları İçerisinde Bulunan Bazı Taşınmazlar ile Üzerlerindeki Muhdesatın, Eyyübiye-Haliliye Hafif Raylı Sistem 1. Aşama Hattı ile Şanlıurfa Eğitim ve Araştırma Hastanesi Önü Katlı Kavşak Projesi Kapsamında Şanlıurfa Büyükşehir Belediye Başkanlığı Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 12116) yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "7b8f551d4bf5b0e15e3be6eda9579d495883ff7068355378557c818b93fa24bb",
+      "tags": [
+        {
+          "slug": "saglik",
+          "name_tr": "Saglik",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-11T10:54:35.138135"
+    },
+    {
+      "id": "49b131ee-ff47-4aee-8fb2-7e7f37163ceb",
+      "issue_id": "80fe9a91-9dc4-4e18-b67e-a8d5bea1ad75",
+      "section": "YÜRÜTME VE İDARE BÖLÜMÜ",
+      "type": "CUMHURBAŞKANI KARARLARI",
+      "title": "Polietilen Tereftalat Cips İthalatında Korunma Önlemi Uygulanmasına İlişkin Karar (Karar Sayısı: 12117)",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211-6.pdf",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "Polietilen Tereftalat Cips İthalatında Korunma Önlemi Uygulanmasına İlişkin Karar (Karar Sayısı: 12117)",
+      "ai_summary": "Polietilen Tereftalat Cips İthalatında Korunma Önlemi Uygulanmasına İlişkin Karar (Karar Sayısı: 12117) yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "2d19c61c2bff4cf530640fa11bf4a4eb6ad94bc10e1b6f1e028def59201194f3",
+      "tags": [
+        {
+          "slug": "gumruk",
+          "name_tr": "Gumruk",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-11T10:54:36.444851"
+    },
+    {
+      "id": "c17fc23b-b895-4076-8a8c-4dec96877c5b",
+      "issue_id": "80fe9a91-9dc4-4e18-b67e-a8d5bea1ad75",
+      "section": "YÜRÜTME VE İDARE BÖLÜMÜ",
+      "type": "CUMHURBAŞKANI KARARLARI",
+      "title": "Resmi İlan Fiyatlarının Ekli Tarifede Gösterildiği Şekilde Tespit Edilmesi ile 24/12/2025 Tarihli ve 10768 Sayılı Cumhurbaşkanı Kararının Yürürlükten Kaldırılması Hakkında Karar (Karar Sayısı: 12118)",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211-7.pdf",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "Resmi İlan Fiyatlarının Ekli Tarifede Gösterildiği Şekilde Tespit Edilmesi ile 24/12/2025 Tarihli ve 10768 Sayılı Cumhurbaşkanı Kararının Yürürlükten Kaldırılması Hakkında Karar (Karar Sayısı: 12118)",
+      "ai_summary": "YÜRÜTME VE İDARE BÖLÜMÜ kapsamında yayımlanan resmî bilgilendirme ve ilan metnidir.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 1,
+      "content_hash": "fbe94ac650f3a52b3858ccacae2f52302907d20771ab1b7b2f6ea80a280cf9e3",
+      "tags": [
+        {
+          "slug": "enerji",
+          "name_tr": "Enerji",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-11T10:54:37.604687"
+    },
+    {
+      "id": "948c0472-de28-4f79-bf88-88e0343a916d",
+      "issue_id": "80fe9a91-9dc4-4e18-b67e-a8d5bea1ad75",
+      "section": "YÜRÜTME VE İDARE BÖLÜMÜ",
+      "type": "ATAMA KARARLARI",
+      "title": "Cumhurbaşkanlığı Tarafından Yapılan Atamalar Hakkında Kararlar (Karar: 2026/415, 416, 417, 418, 419, 420, 421, 422, 423, 424, 425, 426, 427)",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211-8.pdf",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "Cumhurbaşkanlığı Tarafından Yapılan Atamalar Hakkında Kararlar (Karar: 2026/415, 416, 417, 418, 419, 420, 421, 422, 423, 424, 425, 426, 427)",
+      "ai_summary": "YÜRÜTME VE İDARE BÖLÜMÜ kapsamında yayımlanan resmî bilgilendirme ve ilan metnidir.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 1,
+      "content_hash": "0b75b610594ac30b455799327d3d729533b050560227ba0be373ba5821c2225e",
+      "tags": [],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-11T10:54:37.604828"
+    },
+    {
+      "id": "fa950c57-27f6-4bab-9587-542c76030693",
+      "issue_id": "80fe9a91-9dc4-4e18-b67e-a8d5bea1ad75",
+      "section": "YÜRÜTME VE İDARE BÖLÜMÜ",
+      "type": "YÖNETMELİKLER",
+      "title": "Araçların Satış, Devir ve Tescil Hizmetlerinin Yürütülmesi Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211-9.htm",
+      "full_text": "11 Aralık 2026 CUMA\n11 Aralık 2026 CUMA\nResmî Gazete\nSayı : 33457\nYÖNETMELİK\nAdalet Bakanlığı ile İçişleri Bakanlığından:\nARAÇLARIN SATIŞ,\r\n    DEVİR VE TESCİL HİZMETLERİNİN YÜRÜTÜLMESİ\nHAKKINDA YÖNETMELİKTE DEĞİŞİKLİK\nYAPILMASINA\r\n    DAİR YÖNETMELİK\nMADDE 1-\n31/1/2018\ntarihli ve 30318 sayılı Resmî Gazete’de yayımlanan\r\n    Araçların Satış, Devir ve Tescil Hizmetlerinin Yürütülmesi Hakkında Yönetmeliğin\r\n    17\nnci\nmaddesinin yedinci fıkrasında yer alan\r\n    “(Ek:5/L)” ibaresi “(EK-5/F)” şeklinde değiştirilmiştir.\nMADDE 2-\nAynı Yönetmeliğin 33 üncü maddesinin birinci\r\n    fıkrasının (b) bendi aşağıdaki şekilde değiştirilmiştir.\n“b) Ölçüleri:\n1) Tescil plakaları; motorlu bisiklet, motosiklet,\r\n    yük motosikletlerinde 15x24 santimetre, lastik tekerlekli traktörlerde\r\n    15x24 veya 11x52 santimetre en ve boyda olur.\n2) Otomobil, kamyonet, minibüs, kamyon, çekici ve\r\n    otobüslerde ön plaka 11x52, arka plaka 11x52 veya 21x32 santimetre; plaka\r\n    yerlerinin bu ölçülere uymaması halinde ölçüler 15x30 santimetre, römork ve\r\n    yarı römorklarda arka plaka 11x52 veya 21x32 santimetre en ve boyda olur.\n3) Harf ve rakam gruplarının\r\n    plaka üzerindeki yerleri ile genişlik, yükseklik, çizgi kalınlığı ve\r\n    aralıklarına ait ölçüler; EK-5, EK-5/A, EK-5/B, EK-5/B1, EK-5/B2, EK-5/B3,\r\n    EK-5/B4, EK-5/B5, EK-5/B6, EK-5/C, EK-5/C1, EK-5/C2, EK-5/C3, EK-5/C4,\r\n    EK-5/C5, EK-5/C6, EK-5/D, EK-5/D1, EK-5/D2, EK-5/D3, EK-5/D4, EK-5/D5,\r\n    EK-5/D6, EK-5/E, EK-5/E1, EK-5/E2, EK-5/E3, EK-5/E4, EK-5/E5, EK-5/E6,\r\n    EK-5/F, EK-5/G ve EK-5/\nH’de\nyer alan şekillerde\r\n    gösterilmiştir.\n4) Bu Yönetmelikte santimetre cinsinden ifade\r\n    edilen plaka ölçüleri, bu Yönetmelik eklerinde milimetre cinsinden\r\n    gösterilmiştir.”\nMADDE 3-\nAynı Yönetmeliğin 35 inci maddesinin birinci\r\n    fıkrasında yer alan “(Ek-7, 7/A, 7/B, 7/C)” ibaresi “EK-7, EK-7/A, EK-7/B,\r\n    EK-7/C” şeklinde ve aynı maddenin ikinci ve üçüncü fıkraları aşağıdaki\r\n    şekilde değiştirilmiştir.\n“(2) Her plakada, ülkemizin uluslararası tanıtım\r\n    işaretini taşıyan ve (EK-7, EK-7/A, EK-7/B, EK-7/C)’de belirlenen renge\r\n    uygun nitelikleri haiz ve EK-5/B, EK-5/C, EK-5/D ve EK-5/\nE’de\nplaka üzerinde yerleri ile ölçüleri gösterilen\r\n    (TR) rumuzu bulunur. (TR) rumuzu, mavi bir dikdörtgen kutu içine yerleşmiş\nreflektif\ntabakanın imalat aşamasında işlenmiş, fiziksel\r\n    veya kimyasal yolla plakaya zarar vermeden çıkarılamayacak niteliktedir.\n(3) Plastik dışındaki plakalar, tabakasında 10x10\r\n    milimetrelik bir alana sığacak şekilde yatay 100 milimetre ve dikey 50\r\n    milimetre aralıkla tekrar eden kare kutucuklar içinde ay ve yıldız ve TR\r\n    güvenlik işaretleri bulunan (EK-5/G) yansıtıcılı folyo ile kaplanır. Ayrıca\r\n    plakaya ait bilgilerin doğrulanmasını sağlamak üzere EK-5/B, EK-5/C, EK-5/D\r\n    ve EK-5/\nE’de\nplaka üzerinde yerleri belirtilen\r\n    15x15 milimetre ebadında\nkarekod\nve plakanın\r\n    basıldığı yıl ile başlayan 12 puntoda 12 haneli seri numarası yer alır\r\n    (EK-5/H). Güvenlik işaretleri, tescil plakalarının sahtelerinin veya\r\n    kopyalarının yapılmasına engel olmak amacıyla\nreflektif\nüst tabakanın imalatı aşamasında reflektif tabakanın içinde ayrılmaz bir\r\n    bütün olarak imal edilir. Güvenlik işaretleri; fiziksel ve kimyasal\r\n    yollarla çıkarılamayacak fotoğraf, fotokopi, baskı, hologram ve diğer\r\n    görüntü işlemleri ile benzer şekilde üretilemeyecek, güvenlik işaretleri\r\n    takılı tescil plakası üzerinde aracın yaklaşık\n1.8\nmetre önünde veya arkasında ayakta durulduğunda ve 30 derecelik bir açı ile\r\n    bakıldığında görülebilir, 1 metreden fazla yaklaşıldığında ya da 4 metreden\r\n    fazla uzaklaşıldığında EK-8 ve EK-8/\nA’da\nşema ile\r\n    gösterildiği şekilde görülemeyecek nitelikte olmak zorundadır.”\nMADDE 4-\nAynı Yönetmeliğin 48 inci maddesinin birinci\r\n    fıkrasının (b) bendinin (4) numaralı alt bendi aşağıdaki şekilde ve aynı\r\n    fıkranın (ç) bendinde yer alan “ayrıntılar” ibaresi “diğer güvenlik\r\n    özellikleri” şeklinde değiştirilmiştir.\n“4) Plaka basımında kullanılacak\r\n    kalıplar; harf ve rakam gruplarının plaka üzerinde EK-5, EK-5/A, EK-5/B,\r\n    EK-5/B1, EK-5/B2, EK-5/B3, EK-5/B4, EK-5/B5, EK-5/B6, EK-5/C, EK-5/C1,\r\n    EK-5/C2, EK-5/C3, EK-5/C4, EK-5/C5, EK-5/C6, EK-5/D, EK-5/D1, EK-5/D2,\r\n    EK-5/D3, EK-5/D4, EK-5/D5, EK-5/D6, EK-5/E, EK-5/E1, EK-5/E2, EK-5/E3,\r\n    EK-5/E4, EK-5/E5, EK-5/E6, EK-5/F, EK-5/G ve EK-5/\nH’de\nbelirlenen yerler ile genişlik, yükseklik, çizgi kalınlığı ve aralıklarına\r\n    ait ölçülere uygun olacak şekilde Türkiye Şoförler ve Otomobilciler\r\n    Federasyonu tarafından üretilir/ürettirilir ve bağlı kuruluşlarına\r\n    dağıtılır.\nTürkiye Şoförler ve\r\n    Otomobilciler Federasyonu, bağlı kuruluşlarınca geçerli kalıpların\r\n    kullanımına yönelik gerekli tedbirleri alır.”\nMADDE 5-\nAynı Yönetmeliğe aşağıdaki geçici madde\r\n    eklenmiştir.\n“Tescil plakaları\nGEÇİCİ MADDE 12- (1) Bu maddenin yürürlüğe girdiği\r\n    tarihten önce bu maddeyi ihdas eden Yönetmeliğin 6\nncı\nmaddesi ile yürürlükten kaldırılan eklere ve değiştirilen eklerin\r\n    değişiklikten önceki hükümlerine göre basılmış olan tescil plakaları,\r\n    yeniden tescil plakası basılmasını gerektiren bir işlem yapılmadığı sürece\r\n    geçerliliğini korur.”\nMADDE 6-\nAynı Yönetmeliğin;\na) Ekinde yer alan EK-5/A1,\r\n    EK-5/F1, EK-5/G1, EK-5/G2, EK-5/H1, EK-5/H2, EK-5/J, EK-5/J1, EK-5/J2,\r\n    EK-5/K, EK-5/K1, EK-5/K2, EK-5/L, EK-5/M, EK-5/N ve Ek-5/O yürürlükten\r\n    kaldırılmıştır.\nb) Ekinde yer alan EK-5, EK-5/A, EK-5/B, EK-5/B1,\r\n    EK-5/C, EK-5/C1, EK-5/D, EK-5/D1, EK-5/E, EK-5/E1, EK-5/F, EK-5/G, EK-5/H\r\n    ve EK-11 ekteki şekliyle değiştirilmiştir.\nc) Ekinde yer alan EK-5/B1’den\r\n    sonra gelmek üzere EK-5/B2, EK-5/B3, EK-5/B4, EK-5/B5 ve EK-5/B6 eklenmiş,\r\n    EK-5/C1’den sonra gelmek üzere EK-5/C2, EK-5/C3, EK-5/C4, EK-5/C5 ve\r\n    EK-5/C6 eklenmiş, EK-5/D1’den sonra gelmek üzere EK-5/D2, EK-5/D3, EK-5/D4,\r\n    EK-5/D5 ve EK-5/D6 eklenmiş, EK-5/E1’den sonra gelmek üzere EK-5/E2,\r\n    EK-5/E3, EK-5/E4, EK-5/E5 ve EK-5/E6 eklenmiştir.\nMADDE 7-\nBu Yönetmelik\n1/1/2027\ntarihinde yürürlüğe girer.\nMADDE 8-\nBu Yönetmelik hükümlerini Adalet Bakanı ile\r\n    İçişleri Bakanı birlikte yürütür.\nEkleri için tıklayınız",
+      "text_extraction_status": "success",
+      "ai_title": "Araçların Satış, Devir ve Tescil Hizmetlerinin Yürütülmesi Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
+      "ai_summary": "Araçların Satış, Devir ve Tescil Hizmetlerinin Yürütülmesi Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": {
+        "has_diff": true,
+        "old_rule": "Önceki Yönetmelik Hükmü",
+        "new_rule": "Güncellenen Yeni Hüküm",
+        "comparison_text": "Değişen Madde Hükmü: 31/1/2018 tarihli ve 30318 sayılı Resmî Gazete’de yayımlanan Araçların Satış, Devir ve Tescil Hizmetlerinin Yürütülmesi "
+      },
+      "effective_date": "2027-01-01",
+      "importance": 3,
+      "content_hash": "4a6dc5b618dcc847722f671ea9c46b0a6f775060254c2bcd06e3607333d92603",
+      "tags": [
+        {
+          "slug": "enerji",
+          "name_tr": "Enerji",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-11T10:54:37.604907"
+    },
+    {
+      "id": "17d18f4c-8547-47d1-8cd4-778791497e42",
+      "issue_id": "80fe9a91-9dc4-4e18-b67e-a8d5bea1ad75",
+      "section": "YÜRÜTME VE İDARE BÖLÜMÜ",
+      "type": "YÖNETMELİKLER",
+      "title": "Motorlu Araç Sigortalarında Hasar ve Tazminat İşlemlerine İlişkin Yönetmelik",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211-10.htm",
+      "full_text": "11 Aralık 2026 CUMA\n11 Aralık 2026 CUMA\nResmî Gazete\nSayı : 33457\nYÖNETMELİK\nSigortacılık ve Özel Emeklilik Düzenleme ve\r\n    Denetleme Kurumundan:\nMOTORLU ARAÇ\r\n    SİGORTALARINDA HASAR VE TAZMİNAT\nİŞLEMLERİNE İLİŞKİN YÖNETMELİK\nBİRİNCİ BÖLÜM\nBaşlangıç\r\n    Hükümleri\nAmaç\nMADDE 1-\n(1) Bu Yönetmeliğin amacı, hak sahiplerinin\r\n    menfaatlerinin korunmasını ve tazminat taleplerinin etkin, şeffaf ve\r\n    izlenebilir şekilde sonuçlandırılmasını teminen motorlu araç sigortalarında\r\n    hasar ve tazminat işlemlerinin yürütülmesinde uygulanacak asgari standartları\r\n    belirlemek ve bu işlemlere ilişkin kayıtların tutulması ile muhafazasına\r\n    yönelik usul ve esasları düzenlemektir.\nKapsam\nMADDE 2-\n(1) Bu Yönetmelik, Türkiye’de karayolları motorlu\r\n    araçlar zorunlu mali sorumluluk sigortası, motorlu kara taşıtları ihtiyari\r\n    mali sorumluluk sigortası ve kara araçları kasko sigortası branşlarında\r\n    faaliyet gösteren sigorta şirketleri tarafından söz konusu branşların genel\r\n    şartlarında yer alan teminatlar uyarınca yürütülen hasar ve tazminat\r\n    işlemlerini kapsar.\n(2) Güvence Hesabının karayolları motorlu araçlar\r\n    zorunlu mali sorumluluk sigortası kapsamında yürüttüğü işlemler ile Türkiye\r\n    Motorlu Taşıt Bürosunun Yeşil Kart Sigortası kapsamındaki işlemleri bu\r\n    Yönetmelik hükümlerine tabidir. Bu Yönetmelikte şirketler için öngörülen\r\n    hükümler, Güvence Hesabı ve Türkiye Motorlu Taşıt Bürosu hakkında da\r\n    uygulanır.\nDayanak\nMADDE 3-\n(1) Bu Yönetmelik, 3/6/2007 tarihli ve 5684 sayılı\r\n    Sigortacılık Kanunu ile 47 sayılı Sigortacılık ve Özel Emeklilik Düzenleme\r\n    ve Denetleme Kurumunun Teşkilat ve Görevleri Hakkında Cumhurbaşkanlığı Kararnamesinin\r\n    18 inci maddesi hükümlerine dayanılarak hazırlanmıştır.\nTanımlar\nMADDE 4-\n(1) Bu Yönetmelikte yer alan;\na) Ağır hasarlı araç: Aracın onarımının mümkün\r\n    olduğu ilgili mevzuat çerçevesinde eksper raporu ile tespit edilen ve\r\n    31/1/2018 tarihli ve 30318 sayılı Resmî Gazete’de yayımlanan Araçların\r\n    Satış, Devir ve Tescil Hizmetlerinin Yürütülmesi Hakkında Yönetmeliğin 43\r\n    üncü maddesine göre işlem yapılması gereken araçları,\nb) Anlaşmalı kuruluş: Şirket ile akdedilen sözleşme\r\n    çerçevesinde, hasar süreçlerinde yedek parça tedariki, aracın onarımı gibi\r\n    konularda ayni yardım sağlayan kuruluşları,\nc) Başvuru sahibi: Kanunda düzenlenen, sigortacılık\r\n    yapan kurum veya kuruluşlardan ya da Hesaptan talep edilecek tazminat\r\n    alacağını takip ile yetkili olan kişileri,\nç) Bilirkişi: Hukuki değerlendirme dışında çözümü\r\n    için uzmanlık, özel ve teknik bilgi gerektiren olaylarda, görüşüne\r\n    başvurulmak amacıyla bilirkişi listesine kayıtlı veya zorunlu hallerde\r\n    liste dışından atanacak gerçek veya tüzel kişileri,\nd) Dosya: Başvuru sahibinin tazminat talebi üzerine\r\n    şirket nezdinde talebin alınması, incelenmesi, değerlendirilmesi ve\r\n    sonuçlandırılması süreçlerine ilişkin tüm bilgi, belge ve kayıtların\r\n    tutulduğu, bilgi güvenliği ve arşivleme standartlarına uygun olarak fiziki\r\n    veya elektronik ortamda tutulan klasörü,\ne) Dosya karar tarihi: Dosya tamamlandıktan sonra\r\n    tazminatın ödenip ödenmemesine dair şirket yetkilileri tarafından verilen\r\n    nihai karara ilişkin tarihi,\nf) Eksper: Kanunun 2 nci maddesinin birinci\r\n    fıkrasının (n) bendinde tanımı yapılan sigorta eksperlerini,\ng) Hasar: Sigorta teminatı kapsamında rizikonun\r\n    gerçekleşmesi sonucu ortaya çıkan zararı,\nğ) Hasar yönetim şirketi: Hasar ihbarının alınarak\r\n    sistem üzerinden dosya açılması, başvuru sahibinden bilgi ve belge talep\r\n    edilmesi ile tazminat talebinin değerlendirilmesi hizmetlerinin tamamını\r\n    sunan şirketi,\nh) Hesap: Güvence Hesabını,\nı) Kalıcı veri saklayıcısı: Başvuru sahibinin\r\n    gönderdiği ya da kendisine gönderilen bilgiyi, bu bilginin amacına uygun\r\n    olarak makul bir süre içinde incelemesine elverecek şekilde kaydedilmesini\r\n    ve değiştirilmeden kopyalanmasını sağlayan ve bu bilgiye aynen ulaşılmasına\r\n    imkân veren kısa mesaj, elektronik posta, internet, mobil uygulama, disk,\r\n    CD, DVD, hafıza kartı ile Sigorta Bilgi ve Gözetim Merkezi üzerinden veya\r\n    e-Devlet üzerinden kurulacak yapı ve benzeri her türlü araç veya ortamı,\ni) Kanun: 3/6/2007 tarihli ve 5684 sayılı\r\n    Sigortacılık Kanununu,\nj) KDV: Katma değer vergisini,\nk) Kurum: Sigortacılık ve Özel Emeklilik Düzenleme\r\n    ve Denetleme Kurumunu,\nl) Merkez: Sigorta Bilgi ve Gözetim Merkezini,\nm) Sigorta suistimali: 30/4/2011 tarihli ve 27920\r\n    sayılı Resmî Gazete’de yayımlanan Yanlış Sigorta Uygulamalarının Tespiti,\r\n    Bildirimi, Kaydı ve Bu Uygulamalarla Mücadele Usul ve Esasları Hakkında\r\n    Yönetmelik kapsamında, sigorta ilişkisi içerisindeki taraflardan ya da bu\r\n    ilişkide rol oynayan kişilerden bir veya birkaçına haksız menfaat sağlamaya\r\n    yönelik her türlü fiili,\nn) Şirket: Türkiye'de kurulmuş sigorta şirketleri\r\n    ile yabancı ülkelerde kurulmuş sigorta şirketlerinin Türkiye'deki\r\n    şubelerini,\no) Tahkim: Kanun ile kurulan Sigorta Tahkim\r\n    Komisyonunu,\nö) Tam hasarlı araç: Aracın onarım kabul etmez bir\r\n    hale geldiği ilgili mevzuat çerçevesinde eksper raporu ile tespit edilen ve\r\n    Araçların Satış, Devir ve Tescil Hizmetlerinin Yürütülmesi Hakkında\r\n    Yönetmeliğin 44 üncü maddesine göre işlem yapılması gereken araçları,\nifade eder.\nİKİNCİ BÖLÜM\nHasar ve Tazminat Kayıt Sistemi\nHasar ve\r\n    tazminat işlemleri prosedürlerinin oluşturulması\nMADDE 5-\n(1) Şirket, hasarın gerçekleştiğinin ihbar\r\n    edilmesiyle başlayan ve tazminat ödemesinin yapılması ya da talebin\r\n    reddedilmesiyle sona eren hasar ve tazminat işlemlerine ilişkin prosedür\r\n    ile iş akış şemasını hazırlamakla yükümlüdür.\n(2) Hazırlanan prosedür ve iş akış şeması, şirket\r\n    yönetim kurulu tarafından onaylanır ve ilgili personele tebliğ edilir.\n(3) Söz konusu prosedür ile iş akış şeması asgari\r\n    olarak aşağıdaki konuları içerir:\na) Hasar ihbarının alınmasına ilişkin süreçleri.\nb) Hasarın gerçekleşmesi halinde talep edilecek\r\n    bilgi ve belgelerin branş bazında belirlenmesini.\nc) Talebin değerlendirilmesine ve hasar tespitine\r\n    ilişkin aşamaları.\nç) Ödeme veya ret kararına ilişkin süreçleri.\nd) Ödeme ve ret işlemlerine ilişkin yetki limitleri\r\n    ve sorumluları.\ne) Tam ve ağır hasarlı araçların satışında\r\n    izlenecek usul ve esasları.\nf) Lütuf ödemesinin yapılabileceği hâlleri, bu\r\n    ödemelere ilişkin usul ve esaslar ile onay mercilerini.\n(4) Hazırlanan prosedür mevzuatta meydana gelen\r\n    değişiklikler dikkate alınarak periyodik olarak gözden geçirilir ve\r\n    güncellenir.\n(5) Hasar ve tazminat dosyalarına ilişkin\r\n    değerlendirme yapan şirket personeline, ilgili mevzuat hükümleri ile\r\n    şirketin hasar ve tazminat işlemleri prosedürlerini kapsayacak şekilde, en\r\n    geç üç yılda bir eğitim verilir. Verilen eğitimlere katılan personele\r\n    ilişkin bilgiler, denetime hazır şekilde muhafaza edilir. Söz konusu\r\n    eğitimler, şirket bünyesinde verilebileceği gibi dışarıdan hizmet alımı\r\n    yoluyla da gerçekleştirilebilir.\n(6) Hasar işlemlerinin hasar yönetim şirketlerince\r\n    yürütülmesi halinde söz konusu işlemler şirket tarafından hazırlanan ve\r\n    onaylanan prosedürlere uygun olarak gerçekleştirilir.\n(7) Tazminat tutarının ödenmesine esas yetki\r\n    limitleri, tazminat ödenmesini geciktirmeyecek şekilde belirlenir.\nBilgi\r\n    işlem sistemine ilişkin gereklilikler\nMADDE 6-\n(1) Şirket ihbar ve şikâyetlerin alınmasını\r\n    teminen; kurumsal internet sitesi, mobil uygulama ve benzeri sistemler\r\n    üzerinden erişilebilir bir başvuru ekranı, kesintisiz şekilde ulaşılabilir\r\n    bir telefon hattı ve kurumsal e-posta adresi oluşturmakla yükümlüdür.\r\n    Şirketin kurumsal internet sitesinin, mobil uygulamasının ve benzeri\r\n    sistemlerinin, gerekli belgelerin elektronik ortamda yüklenebilmesine,\r\n    hasar dosyalarının güncel durumunun sorgulanabilmesine, eksper ve aktüeryal\r\n    hesaplama raporlarının görüntülenebilmesine imkân sağlayacak nitelikte\r\n    olması gerekir.\n(2) Şirketlerin bilgi işlem sistemleri, hasar ve\r\n    tazminat işlemlerinin etkin, kesintisiz ve güvenli şekilde yürütülmesini\r\n    sağlayacak nitelikte olmak zorundadır. Hasar ve tazminat işlemlerinin\r\n    dışarıdan hizmet alınmak suretiyle yürütülmesi hâlinde şirket, söz konusu\r\n    işlemlerin mevzuata uygun şekilde yürütülmesini ve yapılan işlemlerin\r\n    şirket bilgi işlem sistemine eş zamanlı olarak aktarılmasını sağlamakla\r\n    yükümlüdür.\n(3) Şirket hasar yönetimine ilişkin olarak sistemde\r\n    yer alan verilerin günlük olarak yedeklenmesini sağlamak ve sistemde\r\n    meydana gelebilecek kesinti veya veri kayıpları durumunda, yedeklenen\r\n    verileri en geç bir iş günü içerisinde erişilebilir ve kullanılabilir hale\r\n    getirmekle yükümlüdür.\n(4) Bilgi işlem sistemi dosya bazında\r\n    gerçekleştirilen tüm işlemlerin yürütülmesine, sonradan izlenmesine ve\r\n    denetlenmesine imkân verecek nitelikte olmak zorundadır. Şirket, hasar\r\n    dosyalarının elektronik ortamda kayıt altına alınmasına ve saklanmasına ilişkin\r\n    Kurum tarafından belirlenecek usul ve esaslara uygun olmak kaydıyla, fiziki\r\n    dosya tutmaksızın yalnızca elektronik dosya tutabilir.\nKaydedilecek\r\n    asgari bilgiler\nMADDE 7-\n(1) Hasarın gerçekleştiğine dair ihbarın\r\n    yapılmasından itibaren dosyaya ilişkin tüm süreç ve aşamalar, şirketin\r\n    kendi sunucularında muhafaza edilir.\n(2) Dosya üzerinde gerçekleştirilen işlemlere\r\n    ilişkin olarak işlemin yapıldığı tarih ve saat, işlemi yapan personele ait\r\n    bilgiler ile yapılan değişikliğin mahiyetini gösteren iz kayıtları tutulur.\r\n    Hasar dosyaları kapatılmış olsa dahi söz konusu bilgi ve kayıtların\r\n    erişilebilir ve dosyanın tüm aşamalarının izlenebilir olması sağlanır.\n(3) Bilgi işlem sisteminde, her bir hasar dosyasına\r\n    ilişkin olarak asgari aşağıdaki bilgiler kayıt altına alınır:\na) Poliçe numarası.\nb) Hasar dosya numarası.\nc) Başvuru sahibinin ve hak sahibinin adı, soyadı\r\n    veya tüzel kişi ünvanı.\nç) Başvuru sahibinin ve hak sahibinin Türkiye Cumhuriyeti\r\n    kimlik numarası veya vergi kimlik numarası; yabancı uyruklu başvuru\r\n    sahipleri bakımından pasaport numarası veya yabancı kişilere verilen geçici\r\n    kimlik numarası.\nd) Başvuru sahibinin ve hak sahibinin adres ve\r\n    iletişim bilgileri.\ne) Dain-i mürtehin bilgisi.\nf) Kurum tarafından belirlenen branş ve alt branş\r\n    kodu.\ng) Hasar tarihi ve ihbar tarihi.\nğ) İl/ilçe detayında hasarın meydana geldiği yer.\nh) Hasar türü (maddi/bedeni/manevi).\nı) İhbarın kaynağı (başvuru sahibi, onarım servisi,\r\n    diğer şirketler).\ni) Dosyanın niteliği veya hukuki aşaması (doğrudan\r\n    başvuru, dava, tahkim, icra).\nj) Bilirkişi, uzman, eksper veya aktüer tarafından\r\n    hazırlanan ön ve kesin rapor tarihi.\nk) Dosyanın tamamlanması için gereken evraklar.\nl) Evrakların talep tarihi.\nm) Talep edilen belgelerin şirkete ulaşma tarihi.\nn) Dosya tamamlanma tarihi.\no) Dosya karar tarihi.\nö) Ödeme türü (tazminat, eksper ücreti, aktüer\r\n    ücreti, bilirkişi ücreti, avukatlık ücreti, arabuluculuk ücreti, yargılama\r\n    giderleri, faiz ve ilgili diğer giderler).\np) Ödeme tutarı.\nr) Ödeme tarihi.\ns) Ödemenin yapıldığı taraf (hak sahibi, hak sahibi\r\n    vekili, anlaşmalı kuruluş, sigorta şirketi).\nş) Talebin reddedilmesi halinde ret gerekçesi, ret\r\n    tarihi ve ilgililere bildirim tarihi.\nt) Dosyanın güncel durumuna ilişkin açıklama.\n(4) Yeni evrak taleplerinde her bir talep tarihinin\r\n    ve evrakların şirkete ulaşma tarihinin bilgi işlem sisteminde kayıtlı\r\n    olması gerekir.\n(5) Dosyaya ilişkin genel açıklamada dosyanın\r\n    tazminat ödemesi ile sonuçlanıp sonuçlanmadığı, dosyanın henüz\r\n    sonuçlandırılmamış olması hâlinde buna ilişkin gerekçe ile tazminat\r\n    talebinin reddedilmesi hâlinde ret nedenleri belirtilir.\n(6) Hasar dosyası kapsamındaki talep ve şikâyetler;\r\n    incelemeyi gerçekleştiren personel, inceleme sonucu ve başvuru sahibine\r\n    yapılan bilgilendirmenin tarihi dâhil olmak üzere, ilgili dosyayla\r\n    ilişkilendirilerek bilgi işlem sisteminde kayıt altına alınır.\nÜÇÜNCÜ BÖLÜM\nHasar ve Tazminat Ödeme Süreci\nHasar\r\n    ihbarının alınması\nMADDE 8-\n(1) Şirket, hasar ihbarının zamanında ve eksiksiz\r\n    alınmasını teminen gerekli bilgi işlem altyapısını kurmak ve yeterli sayıda\r\n    personel bulundurmakla yükümlüdür.\n(2) Şirket, hasar ihbarının alınması akabinde\r\n    yapılması gereken işlemler hakkında başvuru sahiplerine bilgi verilmesi\r\n    amacıyla, 7/24 kesintisiz şekilde ulaşılabilir bir çağrı merkezi oluşturmak\r\n    zorundadır. Çağrı merkezi hizmetinin, şirket bünyesinde oluşturulan bir\r\n    birim aracılığıyla sunulması veya dışarıdan hizmet alımı yoluyla\r\n    yürütülmesi mümkündür.\n(3) Çağrı merkezi hizmetinin uluslararası\r\n    standartlara uygun şekilde sunulması ve kesintisiz erişilebilirliğinin\r\n    sağlanması gerekmekte olup hizmette meydana gelen kesintilerden kaynaklanan\r\n    zarardan şirket sorumludur.\n(4) Şirket, hasar ihbarlarının çağrı merkezi,\r\n    kurumsal internet sitesi, elektronik posta, posta ve bu nitelikteki diğer\r\n    iletişim araçları veya Merkez nezdinde kurulan ortak ihbar platformları\r\n    üzerinden gerçekleştirilebilmesi için gerekli altyapıyı sağlar.\n(5) Hasar ihbarı başvuru sahibi veya sigorta\r\n    sözleşmesinden menfaat sağlayan kişiler tarafından şirkete doğrudan veya\r\n    acenteleri aracılığıyla yapılabilir. İhbarın acenteye yapılması halinde,\r\n    acente ihbara ilişkin bilgi ve belgeleri aynı gün içerisinde şirketlere\r\n    iletir.\n(6) Hasar ihbarını alan veya hasar ile ilgili bilgi\r\n    sahibi olan kişi veya kuruluşlar, hasara ilişkin temin ettikleri veya\r\n    öğrendikleri bilgi ve belgeleri Kanunda bulunan sır saklama yükümlülüğü\r\n    kapsamında, kanunen açıkça yetkili kılınan mercilerden başkasına\r\n    açıklayamaz, kendilerinin veya başkalarının yararlarına kullanamaz. Söz\r\n    konusu sır saklama yükümlülüğüne uymayan kişi veya kuruluşlar için Kanunda\r\n    belirtilen müeyyideler uygulanır.\n(7) Hasar ihbarı sırasında, başvuru sahibinin ve\r\n    hak sahibinin adı, soyadı, tüzel kişi ise kuruluş adı veya ticaret ünvanı,\r\n    iletişim bilgileri ile gerçekleşen riske ilişkin bilgiler alınır. İhbarın\r\n    bu kişiler dışındaki kişiler tarafından yapılması hâlinde, ihbarı yapan\r\n    kişinin adı, soyadı, tüzel kişi ise kuruluş adı veya ticaret ünvanı,\r\n    iletişim bilgileri ve hasarla bağlantısına ilişkin bilgiler de alınır.\n(8) Hasar ihbarının alınması sırasında, hak\r\n    sahibine ait mobil veya sabit telefon bilgilerini içeren iletişim bilgilerinin\r\n    doğruluğu şirket tarafından teyit edilir.\n(9) Hasar ihbarının alınması sırasında veya ihbarın\r\n    alınmasını müteakip yapılacak ilk bilgilendirme kapsamında başvuru\r\n    sahibine; kaza tespit tutanağının tutulması, kusur oranlarının tespiti,\r\n    ekspertiz işlemleri, tahmini onarım süresi, araç hasarı ile birlikte şartların\r\n    oluşması halinde değer kaybı hesaplamasının da yapılabileceği ile tazminat\r\n    alacağının Kanunun ek 6 ncı maddesinde sayılanlar haricinde yetkisiz\r\n    kişilerce takip ve tahsil edilemeyeceği hususlarında bilgilendirme yapılır.\n(10) Çağrı merkezi üzerinden alınan ihbarlarda,\r\n    24/3/2016 tarihli ve 6698 sayılı Kişisel Verilerin Korunması Kanununa uygun\r\n    olmak kaydıyla ses kaydı alınır; bu kayıtlar poliçe numarası, dosya\r\n    numarası, arayan kişinin adı, soyadı ve telefon numarası ile\r\n    ilişkilendirilerek saklanır. Ses kayıtlarının ihtilaf hâlinde ispata\r\n    elverişli nitelikte olması esastır.\nDosya\r\n    açılması\nMADDE 9-\n(1) Şirkete intikal eden hasar ihbarları için en\r\n    geç ihbarın yapıldığı günü takip eden ilk iş günü içinde, Merkezden alınan\r\n    referans numarası ile hasar dosyası açılır. Oluşturulan hasar dosya\r\n    numarası başvuru sahibine bildirilir.\nBilgi ve\r\n    belge talebi\nMADDE 10-\n(1) İlgili mevzuattaki hükümler\r\n    saklı kalmak kaydıyla hasarın ve tazminatın tespiti ve ödenmesi için\r\n    gerekli olan belgeler, ihbarın yapılması sırasında veya en geç ihbarı\r\n    izleyen iş günü içerisinde başvuru sahibine yazılı olarak veya kalıcı veri\r\n    saklayıcısı aracılığıyla bildirilir. Şirket, söz konusu bildirimin süresi\r\n    içerisinde yapıldığını ve başvuru sahibine gönderildiğini ispatla\r\n    yükümlüdür.\n(2) Şirket birinci fıkra kapsamındaki bilgi ve\r\n    belgeleri ek bir ihtiyaç doğmadıkça ilk talebinde ve topluca istemekle\r\n    yükümlüdür. İlave bilgi ve belgeye ihtiyaç duyulması halinde, belgenin\r\n    sonradan talep edilmesine ilişkin gerekçe bilgi işlem sisteminde kayıt\r\n    altına alınır. Bilgi ve belge taleplerinin zamana yayılması suretiyle\r\n    tazminat ödemesinin geciktirilmesi iyiniyet kurallarına aykırılık olarak\r\n    değerlendirilir.\n(3) Şirket tazminatın tespiti, değerlendirilmesi ve\r\n    ödenmesi için gerekli olan belgeler ile tazminat talebinin sigorta\r\n    suistimaline konu olup olmadığının tespitine yönelik belgeler dışında\r\n    başvuru sahibinden bilgi ve belge talep edemez. Şirketin hasar ve tazminat\r\n    ödemesiyle yahut sigorta suistimali incelemesiyle ilgisi bulunmayan bilgi\r\n    ve belgeleri talep etmesi nedeniyle tazminat ödemesinin geciktirilmesi\r\n    iyiniyet kurallarına aykırılık olarak değerlendirilir.\n(4) Şirket temin edilen bilgi ve belgelerden hasar\r\n    ve tazminatın tespitine yönelik olanları eş zamanlı olarak bilgi işlem\r\n    altyapısı üzerinden ilgili eksperin veya bedeni zararlar kapsamında ilgili\r\n    aktüer ve yardımcı aktüerin erişimine açar.\n(5) Başvuru sahibinin hasar dosyasında mevcut olan\r\n    belgelere ilişkin talepte bulunması hâlinde, 6698 sayılı Kanun hükümlerine\r\n    uygun olmak kaydıyla, hasar dosyasına ilişkin şirket içi değerlendirmeler\r\n    ve sigorta suistimali incelemesine konu olan belgeler hariç, söz konusu\r\n    belgelerin bir örneği başvuru veya hak sahibine en geç takip eden iş günü\r\n    içerisinde verilir; ancak hasar dosyasına ilişkin sigorta suistimali\r\n    incelemesine konu olan belgeler, belge paylaşımı kapsamı dışında tutulur.\n(6) Şirket tarafından gerekli bilgi ve belgelerin\r\n    talep edilmemesi nedeniyle tazminat ödemesinin geciktirilmesi iyiniyet\r\n    kurallarına aykırılık olarak değerlendirilir.\nMuallak\r\n    tazminat karşılığı ayrılması\nMADDE 11-\n(1) Şirket tarafından hasar\r\n    ihbarının alınmasını müteakip tazminat tutarının kesin olarak tespit\r\n    edilebilmesi hâlinde tespit edilen tutar üzerinden, kesin olarak tespit\r\n    edilememesi hâlinde ise ilgili branş ve teminat türü itibarıyla geçmiş\r\n    dönem hasar istatistiklerine dayalı en iyi tahmin üzerinden ilgili mevzuat\r\n    hükümleri çerçevesinde muallak tazminat kaydı oluşturulur.\nHasar ve\r\n    tazminatın tespiti\nMADDE 12-\n(1) Hasar ihbarını müteakip\r\n    yapılacak değerlendirme sonrasında, ilgili mevzuat hükümleri kapsamında\r\n    eksper ataması yapılır.\n(2) İlgili mevzuat kapsamında, eksper atama\r\n    zorunluluğu bulunmayan hasarlar için eksper ataması yapılıp yapılmayacağına\r\n    ilişkin kriterler; branş, hasarın tutarı, nedeni, ihbarın kaynağı ve\r\n    benzeri hususlar dikkate alınmak suretiyle şirket yönetim kurulu tarafından\r\n    belirlenir.\n(3) Eksper raporu iki bölümden oluşur. İlk bölümde,\r\n    mutabakatlı kıymet tespiti, ön ekspertiz, hasar nedeni ve kapsamının\r\n    tespiti, tazminat tutarı bulunur. İkinci bölümde, onarım sürecinin gözetimi\r\n    kapsamında kullanılan parçaların ilgili mevzuatta belirtilen nitelikte olup\r\n    olmadığı ve onarımın uygun şekilde gerçekleştirilip gerçekleştirilmediği\r\n    hususlarına yer verilir.\n(4) Üçüncü fıkra kapsamında, eksper raporunda,\r\n    onarımın uygun şekilde gerçekleştirilmediği veya kullanılan parçaların\r\n    ilgili mevzuatta belirtilen nitelikte olmadığı hususlarının bulunması\r\n    halinde, sorumlular hakkında ilgili mevzuatta yer alan müeyyideler saklı\r\n    kalmak üzere, şirket tespit edilen aykırılıkların giderilmesi ve onarımın\r\n    eksper raporuna uygun hale getirilmesi için gerekli tedbirleri alır.\n(5) Eksperler, belge temini ve takibi, parça\r\n    tedarik sürecinin yürütülmesi ve benzeri nitelikteki operasyonel işlerde\r\n    bulunamaz.\n(6) Destekten yoksun kalma tazminatı ile sakatlanma\r\n    tazminatına ilişkin hesaplamalar 15/8/2007 tarihli ve 26614 sayılı Resmî\r\n    Gazete’de yayımlanan Aktüerler Yönetmeliği kapsamında, Kurum nezdinde\r\n    tutulan sicile kayıtlı aktüerler ve listeye kayıtlı yardımcı aktüerler\r\n    tarafından yapılır.\nParça\r\n    tedariki\nMADDE 13-\n(1) Parça tedarikinin şirket\r\n    tarafından sağlandığı hasar dosyalarında, şirket tarafından, tedarik sürecinin\r\n    zamanında, tedarik edilen parçanın niteliğine uygun ve izlenebilir şekilde\r\n    yürütülmesini teminen gerekli tedbirler alınır.\n(2) Parça tedarik talebi, sevk, teslim, iade,\r\n    değişim, iptal ve gecikme dâhil olmak üzere tedarik sürecine ilişkin işlem\r\n    adımları, şirket kayıtlarından dosya bazında izlenebilir şekilde kayıt\r\n    altına alınır.\n(3) Tedarik sürecine ilişkin kayıtlarda işlem\r\n    tarihi, işlemi gerçekleştiren kişi veya birim, tedarikçi bilgisi ve parçaya\r\n    ilişkin bilgiler yer alır.\n(4) İlgili mevzuat kapsamında eşdeğer parça\r\n    kullanılması halinde Sanayi ve Teknoloji Bakanlığı tarafından belirlenen\r\n    usul ve esaslara göre orijinale eşdeğerliği belgelendirilmiş parçaların\r\n    kullanılması zorunludur.\n(5) İlgili mevzuat kapsamında yeniden\r\n    kullanılabilir parça kullanılması halinde Çevre, Şehircilik ve İklim Değişikliği\r\n    Bakanlığı tarafından belirlenen usul ve esaslara göre yeniden\r\n    kullanılabilirliği belgelendirilmiş parçaların kullanılması zorunludur.\n(6) Onarımın anlaşmalı kuruluşlar dışında\r\n    yapılmasına rağmen parça tedarikinin şirket tarafından sağlandığı hâllerde\r\n    aslına uygun parça kullanılması ile parçanın makul bir sürede tedarik\r\n    edilmesinden şirket sorumludur.\n(7) Şirket, zararın doğmasına veya artmasına\r\n    kusuruyla neden olan servis, anlaşmalı kuruluş, parça tedarikçisi veya\r\n    diğer ilgililere genel hükümlere göre rücu edebilir.\nDosyanın\r\n    tamamlanması ve değerlendirme\nMADDE 14-\n(1) Tazminat değerlendirme\r\n    sürecinde gereken tüm bilgi ve belgeler ile varsa ödenecek tazminat\r\n    tutarını tespit amacıyla düzenlenen eksper raporunun veya aktüeryal\r\n    hesaplama raporunun şirkete ulaşma tarihi dosya tamamlanma tarihi olarak\r\n    kabul edilir.\n(2) Dosyanın tamamlanmasını müteakip, şirket ilgili\r\n    mevzuatta öngörülen süreler içerisinde dosya hakkında değerlendirme yaparak\r\n    tazminat ödemesi yapılıp yapılmayacağına karar verir. Dosya hakkında\r\n    verilen nihai kararın tarihi ile karar gerekçesi, bilgi işlem sisteminde\r\n    kayıt altına alınır.\n(3) Dosyanın tamamlanmasına rağmen ilgili mevzuatta\r\n    öngörülen süreler içinde değerlendirme yapılmaması suretiyle tazminat\r\n    ödemesinin geciktirilmesi iyiniyet kurallarına aykırılık olarak\r\n    değerlendirilir.\nTazminatın\r\n    ödenmesi\nMADDE 15-\n(1) 13/1/2011 tarihli ve 6102\r\n    sayılı Türk Ticaret Kanununun 1427 nci maddesi çerçevesinde, meydana gelen\r\n    zarar şirket tarafından nakden tazmin edilir. Ancak sözleşmede aynen\r\n    tazmine ilişkin hüküm bulunması hâlinde, maddi hasara konu malın veya\r\n    parçanın hasar öncesi durumuna getirilmesini teminen onarım yoluyla tazmin\r\n    sağlanabilir.\n(2) Gerçek zararın giderilmesi ilkesi kapsamında\r\n    nakit tazminat KDV dâhil tutar üzerinden ödenir.\n(3) Tazminatın nakden ödenmesi halinde ödemenin tek\r\n    seferde yapılması esastır. Ancak işin niteliği veya zorunlu hâllerin\r\n    varlığı durumunda tazminat kısmi ödemeler şeklinde yapılabilir. Tazminat\r\n    ödemesinin kısmi ödemeler şeklinde yapılması durumunda her bir ödeme tarihi\r\n    bilgi işlem sisteminde kayıt altına alınır.\n(4) Tazminat tutarında kanun, ilgili mevzuat veya\r\n    sözleşme hükümlerine uygun olarak indirim yapılması durumunda, indirimin\r\n    gerekçeleri ile hukuki dayanakları dosyada belirtilir ve bu durum hak\r\n    sahibine yazılı olarak veya kalıcı veri saklayıcısı aracılığıyla\r\n    bildirilir.\n(5) Tazminat ödemesi hak sahibine ve ilgili mevzuat\r\n    kapsamında yetkili kişi ve kuruluşlar dışındakilere yapılmaz.\n(6) Tazminat, poliçe limitleri dahilinde doğrudan\r\n    şirket tarafından ödenir. Şirket tazminatın tamamının veya bir kısmının\r\n    rücu borçlusu, sovtaj firması veya diğer kişi ve kuruluşlardan talep\r\n    edilmesi hususunda hak sahibini yönlendiremez; hak sahibini tespit edilen\r\n    tazminat tutarından daha düşük bir bedeli kabul etmeye zorlayamaz.\nTazminat\r\n    ödemesinin geciktirilmesine ilişkin hususlar\nMADDE 16-\n(1) Tazminat ilgili sigorta branşı\r\n    itibarıyla yürürlükte bulunan mevzuatta öngörülen süreler içerisinde\r\n    ödenir.\n(2) Şirketler hasar dosyasına ilişkin inceleme ve\r\n    değerlendirme süreçlerini iyiniyet kurallarına aykırı şekilde yürüterek\r\n    sigorta tazminatının ödenmesini geciktiremez.\n(3) Tazminatın mevzuatta öngörülen süreler\r\n    geçtikten sonra ödenmesi halinde, gecikmenin iyiniyet kurallarına aykırılık\r\n    teşkil edip etmediği; gecikmenin nedeni ve süresi ile şirketin tazminat\r\n    ödeme sürecindeki tutum ve davranışları birlikte değerlendirilerek tespit\r\n    edilir.\n(4) Hasar dosyasına ilişkin teknik inceleme,\r\n    değerlendirme, onay veya ödeme süreçlerinin reasürör nezdinde yürütülmesi\r\n    ya da reasürör görüşüne başvurulması, sigorta şirketinin hak sahiplerine\r\n    karşı ilgili mevzuat ve sigorta sözleşmesinden doğan yükümlülüklerini\r\n    ortadan kaldırmaz. Bu süreçler gerekçe gösterilerek hasar dosyasının sonuçlandırılması\r\n    veya hak sahiplerine yapılacak ödeme, ilgili mevzuatta öngörülen süreleri\r\n    aşacak şekilde geciktirilemez.\nTazminat\r\n    talebinin reddi\nMADDE 17-\n(1) Yapılan inceleme sonucunda\r\n    tazminat talebinin reddine karar verilmesi hâlinde; ret nedenleri, hukuki\r\n    dayanakları ve kullanılabilecek yasal haklar açıkça belirtilmek suretiyle\r\n    başvuru sahipleri en kısa sürede yazılı olarak veya kalıcı veri saklayıcısı\r\n    aracılığıyla bilgilendirilir.\n(2) Şirket ret gerekçesini, ret tarihini ve\r\n    ilgililere yapılan bildirimin tarihini bilgi işlem sistemine kaydeder.\n(3) Ret gerekçelerinin asgari olarak aşağıdaki\r\n    başlıklar itibarıyla bilgi işlem sisteminde kayıt altına alınması\r\n    zorunludur:\na) Kaza tespit tutanağının geçersiz olması.\nb) Talebin teminat kapsamında bulunmaması.\nc) Poliçe teminat limitinin aşılmış olması.\nç) Hasar tarihinde geçerli bir poliçenin\r\n    bulunmaması.\nd) İşletenin kusurunun bulunmaması.\ne) Talebin genel veya özel şartlara aykırı olması.\nf) Poliçe priminin ödenmemiş olması nedeniyle\r\n    poliçe teminatının yürürlükte olmaması.\ng) Mükerrer tazminat talebinde bulunulmuş olması.\nğ) Sigorta sahteciliği tespiti yapılması.\nh) Yanlış poliçe üzerinden başvuru yapılması.\nı) Beyan yükümlülüğünün ihlali.\ni) Hakkın zamanaşımına uğraması.\nj) Hesaplanan tazminatın muafiyet kapsamında\r\n    olması.\n(4) Reddedilerek kapatılmış bir hasar dosyasına\r\n    ilişkin olarak başvuru sahibi tarafından dosyanın yeniden incelenmesini\r\n    gerektirecek nitelikte ek belge sunulması veya mahkemeye ya da tahkime\r\n    başvurulması hâllerinde, dosya yeniden açılarak önceki dosya numarası\r\n    üzerinden takip edilir.\nDosyanın\r\n    kapatılması\nMADDE 18-\n(1) Açılan dosyalar tazminatın\r\n    ödenmesi, talebin reddedilmesi, zamanaşımına uğraması veya başvuru\r\n    sahibinden talebinden vazgeçtiğine dair alınacak yazılı beyana istinaden\r\n    kapatılabilir. Başvuru sahibinin talebinden vazgeçtiğine ilişkin beyanın\r\n    kalıcı veri saklayıcısı aracılığıyla alınması mümkündür.\n(2) Dosyanın kapatılması bilgi işlem sistemine açık\r\n    ve gerekçeli şekilde kaydedilir. Kapatma gerekçesine ispat teşkil eden\r\n    belge türü bilgi işlem sisteminde kayıt altına alınır.\nTakip\r\n    edilmeyen dosyalar\nMADDE 19-\n(1) Eksik veya hatalı belge\r\n    nedeniyle dosyanın değerlendirilememesi hâlinde, eksik veya hatalı olan\r\n    belgeler başvuru sahibinin bildirdiği iletişim bilgileri üzerinden ilk\r\n    bildirim dâhil en az dört kez talep edilir; bildirimler arasında en az on\r\n    beş gün bulunur. Bildirimlere rağmen başvuru sahibinden geri dönüş\r\n    alınamayan dosyalar, takip edilmeyen dosya olarak izlenir. Takip edilmeyen\r\n    dosyalarda zamanaşımı süresi dolana kadar başvuru sahibine en az altı ayda\r\n    bir bildirim yapılır.\n(2) Şirket tarafından başvuru sahibinin iletişim\r\n    adresine belirli bir süre içerisinde gerekli işlemlerin tamamlanmaması\r\n    hâlinde dosyanın kapatılacağına ilişkin bildirim gönderilmesi dosyanın\r\n    kapatılmasına gerekçe teşkil etmez.\nAğır ve\r\n    tam hasar işlemleri\nMADDE 20-\n(1) Hasarlı aracın tam hasarlı\r\n    veya ağır hasarlı olduğunun tespitine esas teşkil edecek rapor eksper\r\n    tarafından düzenlenir.\n(2) Poliçe ve ilgili mevzuat hükümleri saklı kalmak\r\n    kaydıyla, şirket, onarımı mümkün olmayan aracın hasar tarihi itibarıyla\r\n    rayiç değerini tazmin etmekle yükümlüdür.\n(3) Hak sahibi tam veya ağır hasarlı malın\r\n    kendisine bırakılmasını veya bu mala ilişkin satış, ihale ya da sovtaj\r\n    işlemlerini yürütmeye zorlanamaz.\n(4) Hak sahibinin aracın hasarlı haliyle kendisine\r\n    terk edilmesine onay vermesi halinde aracın hasar tarihindeki rayiç değeri\r\n    ile sovtaj değeri arasındaki tutar aşağıdaki esaslar çerçevesinde ödenir:\na) Karayolları motorlu araçlar zorunlu mali\r\n    sorumluluk sigortasında poliçe limitleri dahilinde ödenir.\nb) Motorlu kara taşıtları ihtiyari mali sorumluluk\r\n    sigortasında, karayolları motorlu araçlar zorunlu mali sorumluluk sigortası\r\n    limitlerinin üzerindeki kısım poliçe limitleri dahilinde ödenir.\nc) Kara araçları kasko sigortasında söz konusu\r\n    tutarın tamamı ödenir.\n(5) Tam hasarlı aracın şirketin uhdesinde kalması\r\n    halinde aracın mülkiyeti, tazminat tutarının ödenmesini müteakip şirkete\r\n    geçer.\n(6) Tazminatın ödenmesi, kullanılamaz hale gelen\r\n    aracın satılması veya ihale süreçlerinin tamamlanması şartına bağlanamaz.\n(7) Tam veya ağır hasarlı aracın ihale veya ihale\r\n    dışı yöntemlerle satışına ilişkin tüm işlemler ve alınan teklifler bilgi\r\n    işlem sisteminde kayıt altına alınır.\n(8) Tam veya ağır hasarlı aracın, şirket tarafından\r\n    veya şirket adına satış işlemlerini yürütmekle yetkilendirilmiş kişi ya da\r\n    kuruluşlar eliyle ihale yoluyla satılması hâlinde; ihale şartları ihale\r\n    tarihinden önce katılımcıların yeterli şekilde bilgilendirilmesini teminen,\r\n    şirketin kurumsal internet sitesinde açıkça ilan edilir.\n(9) İhale işlemlerinin şirket dışındaki kuruluşlar\r\n    tarafından gerçekleştirilmesi halinde hak sahibi, ihale işlemlerini yürüten\r\n    kuruluşa herhangi bir hizmet bedeli, komisyon veya benzeri ad altında ödeme\r\n    yapmaya zorlanamaz.\n(10) Şirket tam ve ağır hasarlı araçları,\r\n    emsallerine göre düşük bedellerle; şirket ortaklarına, yöneticilerine, çalışanlarına,\r\n    acentelerine, birlikte çalıştığı brokerlere veya eksperlere ya da bunların\r\n    ikinci dereceye kadar kan ve kayın hısımlarına devredemez, satamaz veya\r\n    satışlarına aracılık edemez.\nRücu\r\n    işlemleri\nMADDE 21-\n(1) Şirket hasar ödemesinin\r\n    yapılmasını müteakip, diğer sigorta şirketleri ile üçüncü kişilere karşı\r\n    yöneltebileceği ve kendisine yöneltilen rücu taleplerini dosya bazında\r\n    bilgi işlem sistemi üzerinden takip eder. Şirket, sigorta şirketlerine\r\n    yönelteceği rücu taleplerine ilişkin olarak karşılıklı usul ve esasların\r\n    belirlenmesi amacıyla protokol düzenleyebilir.\n(2) Rücu taleplerine ilişkin iş ve işlemlerin\r\n    şirket tarafından yürütülmesi esastır. Şirket, rücu işlemlerinin takibi ve\r\n    tahsili amacıyla dış hizmet alımı yapabilir. Dış hizmet alımı, şirketin\r\n    rücu sürecine ilişkin sorumluluğunu ortadan kaldırmaz.\n(3) Rücu isteminin yöneltildiği taraftan şirketçe\r\n    ödenen tazminat tutarı, buna ilişkin faiz, şirketçe üstlenilen\r\n    belgelendirilebilir masraflar ile rücu talebinin tahsili amacıyla yasal\r\n    yollara başvurulması hâlinde doğacak yargılama giderleri ve vekâlet ücreti\r\n    dışında herhangi bir bedel talep edilemez. Rücu işlemlerinin takibi veya\r\n    tahsili amacıyla hizmet alınan kişi ya da kuruluşlar, rücu muhatabından\r\n    ücret, komisyon, hizmet bedeli veya benzeri ad altında ayrıca bedel talep\r\n    edemez.\n(4) Katılım sigorta şirketleri bakımından rücu\r\n    alacaklarının tahsili, katılım finans esaslarına uygun olarak gerçekleştirilir;\r\n    bu kapsamda rücu alacağına katılım finans esaslarına aykırı herhangi bir\r\n    ilave getiri uygulanamaz.\nHasar\r\n    işlemleri yönetiminin dışarıdan hizmet alımı yoluyla temini\nMADDE 22-\n(1) Şirketlere hasar işlemlerinin\r\n    yönetimine ilişkin hizmet sunan hasar yönetim şirketleri, 28/8/2015 tarihli\r\n    ve 29459 sayılı Resmî Gazete’de yayımlanan Sigortacılık Destek Hizmetleri\r\n    Hakkında Yönetmelik hükümleri çerçevesinde faaliyet gösterir.\n(2) Alınan hizmetin kesintisiz ve mevzuata uygun\r\n    şekilde yürütülebilmesini teminen şirket; gerekli önlemleri almak, hizmetin\r\n    ifasını sürekli olarak izlemek ve denetlemekle yükümlüdür.\n(3) Şirket ile hasar yönetim şirketi arasında\r\n    akdedilecek sözleşmede; bilgi güvenliği, kişisel verilerin korunması, iş\r\n    sürekliliği ve erişim yetkilerinin sınırlandırılmasına ilişkin hükümler\r\n    asgari olarak yer alır.\n(4) Hizmetin sona ermesi, hasar yönetim şirketinin\r\n    faaliyet izninin geçici olarak askıya alınması veya iptali hâllerinde hasar\r\n    ve tazminat süreçlerinin kesintiye uğramaması amacıyla, şirketler iş\r\n    sürekliliği ve geçiş planlarını hazır bulundurmakla ve gerektiğinde\r\n    gecikmeksizin uygulamakla yükümlüdür.\nDÖRDÜNCÜ BÖLÜM\nHasar ve Tazminat Ödeme İşlemlerinde Temel İlkeler\r\n    ve Yükümlülükler\nTazminat\r\n    sürecine ilişkin temel ilkeler\nMADDE 23-\n(1) Şirket tazminat tutarının\r\n    doğru, tam ve süresi içinde belirlenebilmesini teminen gerekli her türlü\r\n    özeni göstermekle yükümlüdür. Bu kapsamda, gerekli araştırma yapılmaksızın\r\n    tazminat talebi reddedilemez.\n(2) Şirket eksper, bilirkişi, aktüer, hasar araştırmacısı\r\n    ve benzeri kişi veya kuruluşların görevlerini tarafsızlık ve bağımsızlık\r\n    ilkeleri çerçevesinde yerine getirebilmeleri için gerekli şartları sağlar\r\n    ve bu kişilerin irade ve kanaatlerini etkileyebilecek her türlü tutum ve\r\n    davranıştan kaçınır.\n(3) Tazminatın hesaplanması ve değerlendirilmesi\r\n    süreçlerinde görev alan kişi ve kuruluşlar, görevlerini objektif kriterler\r\n    çerçevesinde, tarafsızlık ve eşitlik ilkelerine uygun olarak yerine\r\n    getirmekle yükümlüdür.\n(4) Şirket hasar ve tazminat talebine ilişkin sürecin\r\n    önemli aşamaları hakkında başvuru sahibini veya ödemeye ilişkin aşamada hak\r\n    sahibini yazılı olarak veya kalıcı veri saklayıcısı aracılığıyla\r\n    bilgilendirir. Bu kapsamda asgari olarak hasar dosyasının açılması, bilgi\r\n    ve belge talebi, eksper veya aktüeryal hesaplama raporunun düzenlenmesi,\r\n    tazminatın ödenmesi veya talebin reddine karar verilmesi aşamalarında\r\n    bilgilendirme yapılır. Başvuru sahibinden belge veya hak sahibinden onay\r\n    beklenmesi hâlinde, bilgilendirmede bu hususa da yer verilir. Tazminat talebinin\r\n    sonuçlandırılmasını geciktiren bir durumun ortaya çıkması hâlinde,\r\n    gecikmenin nedeni ile sürecin hangi aşamada olduğu başvuru sahibine\r\n    bildirilir.\nTazminat\r\n    sürecinin izlenmesi ve iyileştirilmesine ilişkin yükümlülükler\nMADDE 24-\n(1) Şirket hasar ve tazminat\r\n    süreçlerinde gecikmeye yol açan işlemler ile mevzuata uygun yürütülmeyen\r\n    işlemlerin tespit edilmesi, izlenmesi ve raporlanması amacıyla gerekli veri\r\n    üretim ve raporlama altyapısını kurmak ve işletmekle yükümlüdür.\n(2) Birinci fıkra kapsamında tespit edilen\r\n    işlemlerin nedenleri belirlenir ve gerekli düzeltici tedbirler alınır. Bu\r\n    tespit ve tedbirler, benzer gecikme ve mevzuata aykırılıkların tekrarını\r\n    önlemek amacıyla iç kontrol ve iç denetim faaliyetlerinde dikkate alınır.\n(3) Şirket hasar ve tazminat süreçlerinde sigorta\r\n    suistimali risklerinin yönetilmesine yönelik yeterli kontrol, izleme ve\r\n    değerlendirme mekanizmalarını kurmakla yükümlüdür. Şüpheli hasar\r\n    taleplerine ilişkin gerekli inceleme yapılır ve sigorta suistimali niteliği\r\n    taşıdığı değerlendirilen işlemler hakkında ilgili mercilere bildirimde\r\n    bulunulur.\nBelgelerin\r\n    saklanması\nMADDE 25-\n(1) Şirket hasar ve tazminat\r\n    süreçlerine ilişkin her türlü belge, kayıt ve yazışmayı talep edilmesi\r\n    hâlinde yetkili mercilere ibraz edilebilecek şekilde, 6698 sayılı Kanun\r\n    hükümlerine uygun olarak ve ceza ile dava zamanaşımı süreleri saklı kalmak\r\n    kaydıyla en az on yıl süreyle muhafaza etmekle yükümlüdür.\nBilgilerin\r\n    gizliliği ve güvenliği\nMADDE 26-\n(1) Şirketler ile eksperler,\r\n    acenteler, bilirkişiler, aktüer ve yardımcı aktüerler, hasar araştırmacısı,\r\n    hasar yönetim şirketleri ve bunların çalışanları, görevleri sırasında\r\n    edindikleri her türlü bilgiyi, görevleri sona ermiş olsa dahi Kanun ve\r\n    diğer özel kanunlar uyarınca yetkili merciler dışında hiçbir kişi veya\r\n    kuruluşa açıklayamaz; bu bilgi ve belgeleri üçüncü kişilerle paylaşamaz,\r\n    kendilerinin veya başkalarının yararına kullanamaz.\nBEŞİNCİ BÖLÜM\nÇeşitli ve Son Hükümler\nYetki\nMADDE 27-\n(1) Bu Yönetmeliğin uygulanmasına\r\n    ilişkin usul ve esaslar Kurum tarafından belirlenir.\nYürürlük\nMADDE 28-\n(1) Bu Yönetmeliğin;\na) 5 inci, 6 ncı, 7 nci, 8 inci maddeleri ile 10\r\n    uncu maddesinin ikinci ve dördüncü fıkraları, 12 nci maddesinin üçüncü\r\n    fıkrası, 13 üncü maddesinin birinci, ikinci ve üçüncü fıkraları, 14 üncü\r\n    maddesinin ikinci fıkrası, 15 inci maddesinin üçüncü fıkrası, 17 nci\r\n    maddesinin ikinci ve üçüncü fıkraları, 18 inci maddesinin ikinci fıkrası,\r\n    20 nci maddesinin yedinci ve sekizinci fıkraları, 21 inci maddesinin\r\n    birinci fıkrası ve 24 üncü maddesinin birinci fıkrası yayımı tarihinden 6\r\n    ay sonra,\nb) Diğer hükümleri yayımı tarihinde,\nyürürlüğe girer.\nYürütme\nMADDE 29-\n(1) Bu Yönetmelik hükümlerini\r\n    Sigortacılık ve Özel Emeklilik Düzenleme ve Denetleme Kurumu Başkanı\r\n    yürütür.",
+      "text_extraction_status": "success",
+      "ai_title": "Motorlu Araç Sigortalarında Hasar ve Tazminat İşlemlerine İlişkin Yönetmelik",
+      "ai_summary": "Motorlu Araç Sigortalarında Hasar ve Tazminat İşlemlerine İlişkin Yönetmelik yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "64c3e58ef41d5b97f312dbd9f29a8373d7f04d6edb776600358e90ced7b0e85a",
+      "tags": [
+        {
+          "slug": "enerji",
+          "name_tr": "Enerji",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-11T10:54:56.287540"
+    },
+    {
+      "id": "22360aff-2b59-4b40-88d6-43fa8d7a167d",
+      "issue_id": "80fe9a91-9dc4-4e18-b67e-a8d5bea1ad75",
+      "section": "YÜRÜTME VE İDARE BÖLÜMÜ",
+      "type": "YÖNETMELİKLER",
+      "title": "Karayolu Altyapı Güvenlik Yönetimi Hakkında Yönetmelik",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211-11.htm",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "Karayolu Altyapı Güvenlik Yönetimi Hakkında Yönetmelik",
+      "ai_summary": "Karayolu Altyapı Güvenlik Yönetimi Hakkında Yönetmelik yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "6127977588acc163fed74804b4a67a1fb2b25f890660cda179af73e5f0ec8a22",
+      "tags": [],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-11T10:54:57.772685"
+    },
+    {
+      "id": "7ee06435-5c65-45f2-8165-58641ea91f9d",
+      "issue_id": "80fe9a91-9dc4-4e18-b67e-a8d5bea1ad75",
+      "section": "YÜRÜTME VE İDARE BÖLÜMÜ",
+      "type": "TEBLİĞLER",
+      "title": "Gemilerden Atık Alınması ve Atıkların Kontrolü Yönetmeliği Uyarınca Atık Alım Hizmetleri Kapsamında Uygulanacak Ücretler ve Esaslar Hakkında Tebliğ",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211-12.htm",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "Gemilerden Atık Alınması ve Atıkların Kontrolü Yönetmeliği Uyarınca Atık Alım Hizmetleri Kapsamında Uygulanacak Ücretler ve Esaslar Hakkında Tebliğ",
+      "ai_summary": "Gemilerden Atık Alınması ve Atıkların Kontrolü Yönetmeliği Uyarınca Atık Alım Hizmetleri Kapsamında Uygulanacak Ücretler ve Esaslar Hakkında Tebliğ yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "148c27244f516e19362a8e4f59550a9987c6b8919eff9717e8a7a9e01a056e4c",
+      "tags": [],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-11T10:54:59.507933"
+    },
+    {
+      "id": "6a3658ca-66cc-47ed-8acc-af99c2f30e64",
+      "issue_id": "80fe9a91-9dc4-4e18-b67e-a8d5bea1ad75",
+      "section": "YÜRÜTME VE İDARE BÖLÜMÜ",
+      "type": "TEBLİĞLER",
+      "title": "5300 Sayılı Tarım Ürünleri Lisanslı Depoculuk Kanununun 34 üncü Maddesine Göre 2027 Yılında Uygulanacak Olan İdari Para Cezalarına İlişkin Tebliğ",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211-13.htm",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "5300 Sayılı Tarım Ürünleri Lisanslı Depoculuk Kanununun 34 üncü Maddesine Göre 2027 Yılında Uygulanacak Olan İdari Para Cezalarına İlişkin Tebliğ",
+      "ai_summary": "5300 Sayılı Tarım Ürünleri Lisanslı Depoculuk Kanununun 34 üncü Maddesine Göre 2027 Yılında Uygulanacak Olan İdari Para Cezalarına İlişkin Tebliğ yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "b6c502f5c1d13a9b508abbcd712fe4e45122a5e188e3e65301d92a75453e8954",
+      "tags": [
+        {
+          "slug": "tarim",
+          "name_tr": "Tarim",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-11T10:55:04.983464"
+    },
+    {
+      "id": "c2632f09-6543-4d70-b31a-94ec9495d758",
+      "issue_id": "80fe9a91-9dc4-4e18-b67e-a8d5bea1ad75",
+      "section": "YÜRÜTME VE İDARE BÖLÜMÜ",
+      "type": "TEBLİĞLER",
+      "title": "İthalatta Korunma Önlemlerine İlişkin Tebliğ (No: 2026/7)",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211-14.htm",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "İthalatta Korunma Önlemlerine İlişkin Tebliğ (No: 2026/7)",
+      "ai_summary": "İthalatta Korunma Önlemlerine İlişkin Tebliğ (No: 2026/7) yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "940d161987abf0968540bd5808f117b5955487b7c8426dda9d062ef6eaa36157",
+      "tags": [
+        {
+          "slug": "gumruk",
+          "name_tr": "Gumruk",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-11T10:55:05.666301"
+    },
+    {
+      "id": "9d72ec3c-f8c1-408c-96f1-82b9e7cb63fe",
+      "issue_id": "80fe9a91-9dc4-4e18-b67e-a8d5bea1ad75",
+      "section": "YÜRÜTME VE İDARE BÖLÜMÜ",
+      "type": "TEBLİĞLER",
+      "title": "4054 Sayılı Rekabetin Korunması Hakkında Kanunun 16 ncı Maddesinin Birinci Fıkrasında Öngörülen İdari Para Cezası Alt Sınırının 31/12/2027 Tarihine Kadar Geçerli Olmak Üzere Artırılmasına İlişkin Tebliğ (No: 2027/1)",
+      "source_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211-15.htm",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "4054 Sayılı Rekabetin Korunması Hakkında Kanunun 16 ncı Maddesinin Birinci Fıkrasında Öngörülen İdari Para Cezası Alt Sınırının 31/12/2027 Tarihine Kadar Geçerli Olmak Üzere Artırılmasına İlişkin Tebliğ (No: 2027/1)",
+      "ai_summary": "4054 Sayılı Rekabetin Korunması Hakkında Kanunun 16 ncı Maddesinin Birinci Fıkrasında Öngörülen İdari Para Cezası Alt Sınırının 31/12/2027 Tarihine Kadar Geçerli Olmak Üzere Artırılmasına İlişkin Tebliğ (No: 2027/1) yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "0bda061cb885382c4e2c24ae231cd83b6f6cd3a064ea4d08d1971cc57ff047d5",
+      "tags": [],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-11T10:55:07.018931"
+    },
+    {
+      "id": "6ba2b044-dedd-4fba-8a06-d84bbe7bcf0c",
+      "issue_id": "80fe9a91-9dc4-4e18-b67e-a8d5bea1ad75",
+      "section": "İLÂN BÖLÜMÜ",
+      "type": "GENEL",
+      "title": "a - Yargı İlânları",
+      "source_url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261211-2.htm",
+      "full_text": null,
+      "text_extraction_status": "failed",
+      "ai_title": "a - Yargı İlânları",
+      "ai_summary": "a - Yargı İlânları yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "541fa435f92fc0e94f107f83d72addfe93f3acf040a56153bc21e775681a73b4",
+      "tags": [],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-11T10:55:07.799657"
+    },
+    {
+      "id": "6a47d597-b5e0-44dc-9544-a987a510576a",
+      "issue_id": "80fe9a91-9dc4-4e18-b67e-a8d5bea1ad75",
+      "section": "İLÂN BÖLÜMÜ",
+      "type": "GENEL",
+      "title": "b - Artırma, Eksiltme ve İhale İlânları",
+      "source_url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261211-3.htm",
+      "full_text": "ARTIRMA, EKSİLTME VE İHALE İLÂNLARI\n11 Aralık 2026 CUMA\nResmî Gazete\nSayı : 33457\nARTIRMA, EKSİLTME VE İHALE\r\n  İLÂNLARI\n1 ADET BİNEK, 3 ADET ARAZİ BİNEK VE 46 ADET KAPALI KASA\r\n  KAMYONET TİPİ ARAÇ, ŞOFÖR VE AKARYAKIT HARİÇ İÇ PİYASADAN KİRALANACAKTIR\nDevlet Malzeme Ofisi Genel Müdürlüğünden:\nBAŞKENT KART EKOSİSTEMİNİN GELİR PAYLAŞIMI KARŞILIĞI\r\n  İŞLETİLMESİ İŞİ İHALE EDİLECEKTİR\nAnkara Büyükşehir Belediye Başkanlığından:\n12 KALEM TIBBİ CİHAZ/DEMİRBAŞ MALZEME ALIMI İHALE\r\n  EDİLECEKTİR\nAnkara İl Sağlık Müdürlüğü Ankara Bilkent Şehir Hastanesi Koordinatör\r\n  Başhekimliğinden:\nDİKİLİ AĞAÇ SATILACAKTIR\nAntalya Orman Bölge Müdürlüğü Antalya Orman İşletme Müdürlüğünden:\nREQUEST\nFOR\nEXPRESSIONS\nOF\nINTEREST\n(\nCONSULTING\nSERVICES\n–\nFIRMS\nSELECTION-LCS\n)\nMinistry\nof Environment,\nUrbanization\nand\nClimate\nChange\n(\nMOEUCC\n) General\nDirectorate\nof Construction\nAffairs\n(\nGDCA\n):\nHÜKÜMDEN DÜŞMÜŞ JEOTERMAL SAHALAR İHALE YOLU İLE ARAMAYA\r\n  AÇILACAKTIR\nAydın Valiliği Yatırım İzleme ve Koordinasyon Başkanlığından:\nTAŞINMAZLAR SATILACAKTIR\nİzmir İli Urla Belediye Başkanlığından:\nTAŞINMAZLAR SATILACAKTIR\nKonya Büyükşehir Belediye Başkanlığından:\nSAKATAT, DERİ VE BAĞIRSAK SATIŞI İHALE EDİLECEKTİR\nNiğde Açık Ceza İnfaz Kurumu\nİşyurdu\nMüdürlüğünden:",
+      "text_extraction_status": "success",
+      "ai_title": "b - Artırma, Eksiltme ve İhale İlânları",
+      "ai_summary": "İLÂN BÖLÜMÜ kapsamında yayımlanan resmî bilgilendirme ve ilan metnidir.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 1,
+      "content_hash": "5b93921a23e32a35dc414c81d30b77ec4da033e5f1e0df59a88f82cb0726306f",
+      "tags": [
+        {
+          "slug": "saglik",
+          "name_tr": "Saglik",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        },
+        {
+          "slug": "enerji",
+          "name_tr": "Enerji",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-11T10:55:08.344734"
+    },
+    {
+      "id": "7c082b6e-9dce-4549-9bc5-383039f5c842",
+      "issue_id": "80fe9a91-9dc4-4e18-b67e-a8d5bea1ad75",
+      "section": "İLÂN BÖLÜMÜ",
+      "type": "GENEL",
+      "title": "c - Çeşitli İlânlar",
+      "source_url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261211-4.htm",
+      "full_text": "ÇEŞİTLİ İLANLAR\n11 Aralık 2026 CUMA\nResmî Gazete\nSayı : 33457\nÇEŞİTLİ İLÂNLAR\nAdalet Bakanlığından:\nKültür ve Turizm Bakanlığı\r\n  Vakıflar Genel Müdürlüğünden:\nTürkiye Barolar Birliği\r\n  Başkanlığından:\nÇevre, Şehircilik ve İklim\r\n  Değişikliği Bakanlığı Yerel Yönetimler Genel Müdürlüğünden:\nGençlik ve Spor Bakanlığı\r\n  Yatırım ve İşletmeler Genel Müdürlüğünden:\nİçişleri Bakanlığı Emniyet\r\n  Genel Müdürlüğünden:\nMilli Eğitim Bakanlığı\r\n  Destek Hizmetleri Genel Müdürlüğünden:\nMilli Eğitim Bakanlığı Temel\r\n  Eğitim Genel Müdürlüğünden:\nSiirt Üniversitesi\r\n  Rektörlüğünden:\nTarım ve Orman Bakanlığı\r\n  Doğa Koruma ve Milli Parklar Genel Müdürlüğünden:\nTarım ve Orman Bakanlığı\r\n  Devlet Su İşleri Genel Müdürlüğünden:\nAntalya Belek Üniversitesi\r\n  Rektörlüğünden:\nÇanakkale\nOnsekiz\nMart Üniversitesi Rektörlüğünden:\nHazine ve Maliye\r\n  Bakanlığından:\nMarmara Üniversitesi\r\n  Rektörlüğünden:\nBoğaziçi Üniversitesi\r\n  Rektörlüğünden:\nSağlık Bilimleri\r\n  Üniversitesi Rektörlüğünden:\nTürk İşbirliği ve\r\n  Koordinasyon Ajansı Başkanlığından (TİKA):\nKocaeli Sağlık ve Teknoloji\r\n  Üniversitesi Rektörlüğünden:\nMudanya Üniversitesi\r\n  Rektörlüğünden:\nKültür ve Turizm\r\n  Bakanlığından:\nTürkiye Cumhuriyet Merkez\r\n  Bankasından:",
+      "text_extraction_status": "success",
+      "ai_title": "c - Çeşitli İlânlar",
+      "ai_summary": "İLÂN BÖLÜMÜ kapsamında yayımlanan resmî bilgilendirme ve ilan metnidir.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 1,
+      "content_hash": "c8e39db29da6e5a90d5e969056554753083a3565798345a3f923854744177e48",
+      "tags": [
+        {
+          "slug": "tarim",
+          "name_tr": "Tarim",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        },
+        {
+          "slug": "enerji",
+          "name_tr": "Enerji",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-11T10:55:08.345097"
+    },
+    {
+      "id": "31eaf4dd-0871-4674-85ea-4bc91ca4ec53",
+      "issue_id": "80fe9a91-9dc4-4e18-b67e-a8d5bea1ad75",
+      "section": "İLÂN BÖLÜMÜ",
+      "type": "GENEL",
+      "title": "T.C. Merkez Bankasınca Belirlenen Döviz Kurları ve Devlet İç Borçlanma Senetlerinin Günlük Değerleri",
+      "source_url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261211-5.htm",
+      "full_text": "MERKEZ BANKASI\n11 Aralık 2026 CUMA\nResmî Gazete\nSayı : 33457\nMERKEZ BANKASI\n▲\n▲",
+      "text_extraction_status": "success",
+      "ai_title": "T.C. Merkez Bankasınca Belirlenen Döviz Kurları ve Devlet İç Borçlanma Senetlerinin Günlük Değerleri",
+      "ai_summary": "T.C. Merkez Bankasınca Belirlenen Döviz Kurları ve Devlet İç Borçlanma Senetlerinin Günlük Değerleri yürürlüğe girmiş olup ilgili sektör ve meslek mensuplarının dikkatine sunulmuştur.",
+      "diff_summary": null,
+      "effective_date": null,
+      "importance": 3,
+      "content_hash": "ab93e80f064c18c42079434928422b4d9142cf67068b46f2bfb6f3f50419b8d8",
+      "tags": [
+        {
+          "slug": "enerji",
+          "name_tr": "Enerji",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        },
+        {
+          "slug": "finans",
+          "name_tr": "Finans",
+          "confidence": 1.0,
+          "reason": "Anahtar kelime ve mevzuat sınıflandırma kuralı"
+        }
+      ],
+      "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
+      "created_at": "2026-12-11T10:55:08.345247"
+    }
+  ],
+  "fetched_at": "2026-12-11T10:53:50.008238",
+  "cdn_generated_at": "2026-12-11T10:55:08.947932Z"
+}
