@@ -1,14 +1,14 @@
 {
-  "id": "b6315728-65df-4b49-8520-769061374948",
-  "date": "2026-12-12",
+  "id": "d41d1f74-3320-4daf-a60e-4e8988c35c8c",
+  "date": "2026-12-13",
   "number": 32700,
   "is_duplicate": false,
-  "source_url": "https://www.resmigazete.gov.tr/12.12.2026",
+  "source_url": "https://www.resmigazete.gov.tr/13.12.2026",
   "item_count": 3,
   "items": [
     {
-      "id": "9f2f6b4f-e990-4658-a830-c70b7b3c8a8c",
-      "issue_id": "b6315728-65df-4b49-8520-769061374948",
+      "id": "648a1923-0859-49f0-ac13-937c12722319",
+      "issue_id": "d41d1f74-3320-4daf-a60e-4e8988c35c8c",
       "section": "YÜRÜTME VE İDARE BÖLÜMÜ",
       "type": "Tebliğ",
       "title": "Katma Değer Vergisi Genel Uygulama Tebliğinde Değişiklik Yapılmasına Dair Tebliğ (Seri No: 52)",
@@ -23,7 +23,7 @@
         "new_rule": "Beyanname süresi: Takip eden ayın 28. günü",
         "comparison_text": "Eski: Takip eden ayın 26. günü -> Yeni: Takip eden ayın 28. günü (+2 gün ilave süre)"
       },
-      "effective_date": "2026-12-12",
+      "effective_date": "2026-12-13",
       "importance": 5,
       "content_hash": "sample_hash_kdv_52",
       "tags": [
@@ -41,11 +41,11 @@
         }
       ],
       "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
-      "created_at": "2026-12-12T20:15:01.679459"
+      "created_at": "2026-12-13T09:00:28.559936"
     },
     {
-      "id": "48aa9ea3-d9f3-403f-8d2f-776eb10ca43c",
-      "issue_id": "b6315728-65df-4b49-8520-769061374948",
+      "id": "0ba1c088-de81-4a11-b91d-aab12e9b0ce4",
+      "issue_id": "d41d1f74-3320-4daf-a60e-4e8988c35c8c",
       "section": "YÜRÜTME VE İDARE BÖLÜMÜ",
       "type": "Yönetmelik",
       "title": "Sosyal Sigorta İşlemleri Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
@@ -78,11 +78,11 @@
         }
       ],
       "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
-      "created_at": "2026-12-12T20:15:01.679475"
+      "created_at": "2026-12-13T09:00:28.559955"
     },
     {
-      "id": "bb428a9e-1af1-48f3-a8aa-5ca21cee9db6",
-      "issue_id": "b6315728-65df-4b49-8520-769061374948",
+      "id": "2f9809a5-e767-43b0-a056-6461ead069b4",
+      "issue_id": "d41d1f74-3320-4daf-a60e-4e8988c35c8c",
       "section": "İLAN BÖLÜMÜ",
       "type": "İhale İlanı",
       "title": "Devlet Su İşleri Genel Müdürlüğü Tarafından Yapılacak Gölet İnşaatı İhalesi",
@@ -110,9 +110,9 @@
         }
       ],
       "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
-      "created_at": "2026-12-12T20:15:01.679487"
+      "created_at": "2026-12-13T09:00:28.559969"
     }
   ],
-  "fetched_at": "2026-12-12T20:15:01.679499Z",
-  "cdn_generated_at": "2026-12-12T20:15:01.679503Z"
+  "fetched_at": "2026-12-13T09:00:28.559980Z",
+  "cdn_generated_at": "2026-12-13T09:00:28.559983Z"
 }
