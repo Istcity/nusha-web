@@ -1,5 +1,5 @@
 {
-  "id": "f1d18e4c-e785-4958-a4b3-c9b5fee57849",
+  "id": "2ac0fb6c-b13e-401e-9d4b-ad5bcacb232b",
   "date": "2026-12-16",
   "number": 32700,
   "is_duplicate": false,
@@ -7,8 +7,8 @@
   "item_count": 3,
   "items": [
     {
-      "id": "adae7e26-b2c0-45ab-9398-1b4590b2f4a8",
-      "issue_id": "f1d18e4c-e785-4958-a4b3-c9b5fee57849",
+      "id": "e63d07ad-3968-4750-8784-473ccbf555eb",
+      "issue_id": "2ac0fb6c-b13e-401e-9d4b-ad5bcacb232b",
       "section": "YÜRÜTME VE İDARE BÖLÜMÜ",
       "type": "Tebliğ",
       "title": "Katma Değer Vergisi Genel Uygulama Tebliğinde Değişiklik Yapılmasına Dair Tebliğ (Seri No: 52)",
@@ -41,11 +41,11 @@
         }
       ],
       "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
-      "created_at": "2026-12-16T00:49:02.067561"
+      "created_at": "2026-12-16T09:27:57.723319"
     },
     {
-      "id": "5abf3d69-8a18-4cb9-aec4-b14ef64ca78c",
-      "issue_id": "f1d18e4c-e785-4958-a4b3-c9b5fee57849",
+      "id": "212591df-0b81-4464-a8f7-9ddbf48402b8",
+      "issue_id": "2ac0fb6c-b13e-401e-9d4b-ad5bcacb232b",
       "section": "YÜRÜTME VE İDARE BÖLÜMÜ",
       "type": "Yönetmelik",
       "title": "Sosyal Sigorta İşlemleri Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
@@ -78,11 +78,11 @@
         }
       ],
       "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
-      "created_at": "2026-12-16T00:49:02.067591"
+      "created_at": "2026-12-16T09:27:57.723354"
     },
     {
-      "id": "90186c8c-9f46-4e9d-b315-1eb1d9045866",
-      "issue_id": "f1d18e4c-e785-4958-a4b3-c9b5fee57849",
+      "id": "bd6dac3c-1231-415c-b455-4630ced614b6",
+      "issue_id": "2ac0fb6c-b13e-401e-9d4b-ad5bcacb232b",
       "section": "İLAN BÖLÜMÜ",
       "type": "İhale İlanı",
       "title": "Devlet Su İşleri Genel Müdürlüğü Tarafından Yapılacak Gölet İnşaatı İhalesi",
@@ -110,9 +110,9 @@
         }
       ],
       "disclaimer": "Resmi nitelik taşımaz, özet bilgilendirme amaçlıdır. Hukuki işlemlerde orijinal metin esastır.",
-      "created_at": "2026-12-16T00:49:02.067614"
+      "created_at": "2026-12-16T09:27:57.723378"
     }
   ],
-  "fetched_at": "2026-12-16T00:49:02.067631Z",
-  "cdn_generated_at": "2026-12-16T00:49:02.067636Z"
+  "fetched_at": "2026-12-16T09:27:57.723398Z",
+  "cdn_generated_at": "2026-12-16T09:27:57.723414Z"
 }
